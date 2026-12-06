@@ -1,6 +1,831 @@
 {
-  "last_updated": "2026-12-06T05:00:33.309715+00:00",
+  "last_updated": "2026-12-06T14:16:48.368665+00:00",
   "articles": [
+    {
+      "title": "Candidato à Câmara, Orleans vê apoio a Motta como traição ao eleitor",
+      "url": "https://www.poder360.com.br/poder-congresso/candidato-a-camara-orleans-ve-apoio-a-motta-como-traicao-ao-eleitor/",
+      "summary": "Deputado, que lançou candidatura à presidência da Casa Baixa, reforçou apoio à articulação política de Flávio Bolsonaro nos EUA",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/justice,law?lock=203",
+      "published_at": "2026-12-06T14:00:16+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "Le Pen to meet Meloni: Can Europe’s far right unite?",
+      "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
+      "summary": "The French politician’s visit to Rome comes ahead of crucial elections in France and Italy next year.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b155a83ebdaa-1796561539.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-06T13:56:54+00:00",
+      "region": "Europa",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Gana e África do Sul avançam na repescagem e sonham com Copa Feminina",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/gana-e-africa-do-sul-avancam-na-repescagem-e-sonham-com-copa-feminina/",
+      "summary": "Seleções africanas encerraram a primeira fase da Repescagem Internacional com as melhores campanhas e garantiram vaga na segunda etapa da classificatória",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/gana-africa-do-sul-repescagem-copa-feminina-e1796564958980.webp?w=512&h=288&crop=1",
+      "published_at": "2026-12-06T13:49:53+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Trabalhadores de centro de Ebola são atacados e morrem no Congo, diz OMS",
+      "url": "https://www.cnnbrasil.com.br/internacional/trabalhadores-de-centro-de-ebola-sao-atacados-e-morrem-no-congo-diz-oms/",
+      "summary": "Vítimas levavam suprimentos de higiene para centro de tratamento na fronteira quando foram mortas em posto de controle",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/surto-ebola-congo.jpeg.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-06T13:47:53+00:00",
+      "region": "América do Sul",
+      "theme": "Saúde"
+    },
+    {
+      "title": "STF forma maioria para declarar Lei da Dosimetria constitucional",
+      "url": "https://www.cnnbrasil.com.br/politica/stf-forma-maioria-para-declarar-lei-da-dosimetria-constitucional/",
+      "summary": "Ministro Flávio Dino acompanhou Moraes, mas com ressalvas na dosimetria",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/Plenario-do-STF.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-06T13:46:31+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+      "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
+      "summary": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b15577cabbe4-1796560764.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-06T13:40:49+00:00",
+      "region": "América do Norte",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Israel anuncia morte de chefe militar do Hamas em Gaza",
+      "url": "https://www.poder360.com.br/poder-internacional/israel-anuncia-morte-de-chefe-militar-do-hamas-em-gaza/",
+      "summary": "Bombardeio a prédio residencial deixou 6 mortos, incluindo uma criança e um adolescente, segundo autoridades locais",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/military?lock=740",
+      "published_at": "2026-12-06T13:35:19+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Ataque israelense mata chefe militar do Hamas em Gaza",
+      "url": "https://www.dw.com/pt-br/ataque-israelense-mata-chefe-militar-do-hamas-em-gaza/a-80152855?maca=bra-rss-br-all-1030-xml-mrss",
+      "summary": "Nafez Sabih, chefe das Brigadas Al-Qassam, é morto em ataque aéreo que atingiu prédio de apartamentos na cidade de Gaza.",
+      "source": "Deutsche Welle",
+      "origin": "internacional",
+      "image": "https://static.dw.com/image/80152133_6.jpg",
+      "published_at": "2026-12-06T13:32:00+00:00",
+      "region": "Oriente Médio",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Tottenham Hotspur vs Arsenal – Premier League",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league?traffic_source=rss",
+      "summary": "Follow updates from the north London derby, including the build-up, analysis and live text commentary of the game.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b153bdc-1796553692.jpg?resize=1706%2C1080",
+      "published_at": "2026-12-06T13:30:00+00:00",
+      "region": "Europa",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Análise: Vitórias surpreendentes nas Midterms podem indicar virada em 2028",
+      "url": "https://www.cnnbrasil.com.br/internacional/analise-vitorias-surpreendentes-nas-midterms-podem-indicar-virada-em-2028/",
+      "summary": "Triunfos em áreas metropolitanas da região sul dos Estados Unidos fortalecem Partido Democrata em disputas estaduais e federais",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/james-talarico.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-06T13:24:46+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+      "published_at": "2026-12-06T13:24:41+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Pesquisadores propõem instituto de pesquisa sobre a população negra",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pesquisadores-propoem-instituto-de-pesquisa-sobre-populacao-negra",
+      "summary": "\n                    \n\t\t\t\tA criação de um instituto nacional dedicado à produção, análise e organização de dados sobre a população negra brasileira é fundamental para políticas de igualdade racial. A avaliação é de pesquisadores que defendem a criação de uma nova instância vinculada ao Ministério da...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-06T13:24:00+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "Vídeo: Helicóptero cai e pega fogo em Gabriel Monteiro, no interior de SP",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-helicoptero-cai-e-pega-fogo-em-gabriel-monteiro-no-interior-de-sp/",
+      "summary": "De acordo com a Defesa Civil estadual, três vítimas foram socorridas, todas conscientes e orientadas; aeronave bateu em rede de alta tensão enquanto realizava serviços de manutenção e caiu",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/OPERACAO-FIAT-LUX-1.png?w=1200&h=630&crop=1",
+      "published_at": "2026-12-06T13:18:33+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Deputado federal José Rocha é encontrado após se perder em trilha na Bahia",
+      "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/deputado-federal-jose-rocha-e-encontrado-apos-se-perder-em-trilha-na-bahia/",
+      "summary": "Equipe do parlamentar comunicou nas redes sociais que equipes de busca o localizaram na zona rural do município de Coribe, no oeste do estado",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/deputado-jose-rocha-ba-e1796561325258.jpg?w=958&h=540&crop=1",
+      "published_at": "2026-12-06T13:12:41+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+      "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+      "summary": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-06T13:08:52+00:00",
+      "region": "Oriente Médio",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Drone atinge pessoas perto de árvore de Natal na Ucrânia; veja vídeo",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/drone-atinge-pessoas-perto-de-arvore-de-natal-na-ucrania-veja-video.shtml",
+      "summary": "Um ataque com drone atribuído à Rússia atingiu um grupo que estava ao lado de uma árvore de Natal gigante em uma praça na cidade de Zaporíjia, no sul da Ucrânia. Segundo as autoridades ucranianas, cinco pessoas ficaram feridas, incluindo duas crianças. Todas, aparentemente, estavam desarmadas.\nLeia ...",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/06/17965583746b154e26a2e37_1796558374_3x2_rt.jpg",
+      "published_at": "2026-12-06T13:07:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+      "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-Israel-Deadline-01-tqfp/06int-Israel-Deadline-01-tqfp-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-06T13:05:48+00:00",
+      "region": "América do Norte",
+      "theme": "Saúde"
+    },
+    {
+      "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+      "summary": "Nafez Sabih&#039;s assassination exposes how Israel uses Gaza &#039;truce&#039; to hunt Hamas leaders and sway domestic politics.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15463283b3-1796556338.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-06T13:05:38+00:00",
+      "region": "América do Norte",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Greek PM: ‘Trump was right’ to tell Europe to pay for own security",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/greek-pm-trump-was-right-to-tell-europe-to-pay-for-own-security?traffic_source=rss",
+      "summary": "Greek Prime Minister Mitsotakis said ‘Trump was right’ to push Europeans to take responsibility for their own security.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796562302.jpg?resize=1920%2C1080&quality=80",
+      "published_at": "2026-12-06T13:05:09+00:00",
+      "region": "América do Norte",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Australia remembers Bondi shooting victims, almost one year on",
+      "url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
+      "summary": "Nearly a year after attackers killed 15 people, Australia&#039;s spy agency warns of risk of &#039;copycat&#039; attacks.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T102645Z_1640520539_RC292PATE9W3_RTRMADP_3_AUSTRALIA-CRIME-BONDI-1796558565.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-06T13:02:54+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Como lavar fantasias com brilho e adereços: o que a etiqueta permite",
+      "url": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/como-lavar-fantasias-com-brilho-e-aderecos-o-que-a-etiqueta-permite/",
+      "summary": "Saiba quando a lavagem em casa é permitida, quais produtos usar e quais passos seguir para uma limpeza adequada e conservação das peças",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/beautiful-caucasian-smiling-hipster-brunette-woman-model-bright-shinny-reflecting-summer-stylish-jacket-green-dress-posing-gray-showing-peace-sign.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-06T13:00:59+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Saiba como funciona o SkyNet, sistema de vigilância da China",
+      "url": "https://www.poder360.com.br/poder-china/saiba-como-funciona-o-skynet-sistema-de-vigilancia-da-china/",
+      "summary": "País possui rede interconectada, a nível nacional, de câmeras equipadas com IA que monitoram até onde a pessoa faz mercado",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/economy?lock=164",
+      "published_at": "2026-12-06T13:00:49+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "Fim de ano seguro: veja como identificar e evitar os golpes mais comuns",
+      "url": "https://www.cnnbrasil.com.br/economia/money/negocios/fim-de-ano-seguro-veja-como-identificar-e-evitar-os-golpes-mais-comuns/",
+      "summary": "Com aumento de compras e transações digitais, criminosos intensificam tentativas de fraude; saiba como reconhecer abordagens suspeitas, proteger seus dados e pagar com segurança",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/fim-de-ano-seguro-magnific.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-06T13:00:48+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "E-commerce deve movimentar mais de R$ 30 bi durante o Natal, diz associação",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/e-commerce-deve-movimentar-mais-de-r-30-bi-durante-o-natal-diz-associacao/",
+      "summary": "Avanço na expectativa de faturamento e vendas contrasta com uma queda no ticket médio; pessoas devem gastar cerca de R$ 664,30 na data comemorativa",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/12/natal-presente.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-06T13:00:24+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Como abrir um chamado de assistência técnica: o que ajuda no processo",
+      "url": "https://www.cnnbrasil.com.br/economia/money/negocios/como-abrir-um-chamado-de-assistencia-tecnica-o-que-ajuda-no-processo/",
+      "summary": "Saiba quais dados, imagens e vídeos incluir no registro para contribuir com a triagem técnica e entenda as etapas do atendimento após a abertura do protocolo",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/acionar-assistencia-tecnica.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-06T13:00:09+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Pequim é a cidade com mais câmeras de vigilância no mundo",
+      "url": "https://www.poder360.com.br/poder-china/pequim-e-a-cidade-com-mais-cameras-de-vigilancia-no-mundo/",
+      "summary": "Capital chinesa declara 1,2 milhão de aparelhos e IA treinada para achar pessoas em 7 minutos até pelo jeito de andar; China pode ter 70% das câmeras do planeta",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/news?lock=38",
+      "published_at": "2026-12-06T13:00:06+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+      "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+      "summary": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b154c8ac8-1796557962.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-06T12:49:19+00:00",
+      "region": "Global",
+      "theme": "Saúde"
+    },
+    {
+      "title": "Carro-bomba foi usado em ataque a mina no Paquistão, diz ministro",
+      "url": "https://www.cnnbrasil.com.br/internacional/carro-bomba-foi-usado-em-ataque-a-mina-no-paquistao-diz-ministro/",
+      "summary": "Grupo armado usou explosivos para invadir jazida de cobre e ouro mantendo cidadãos de diversos países de reféns",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/07/GettyImages-1440163919.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-06T12:49:05+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says",
+      "url": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm",
+      "summary": "Europe has no intention of imposing a blockade on the Russian exclave of Kaliningrad, French Minister Jean-Noël Barrot said Sunday during a visit to neighbouring Lithuania. He dismissed allegations that the French and British leaders had voiced hopes of Russia losing the Baltic Sea exclave in a phon...",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/699b389e-f171-11f1-844c-7347ce762d59/w:1024/p:16x9/AFP-20261205-D9KT2JA-v1-HighRes-EstoniaFranceDiplomacyNatoDefence.jpg",
+      "published_at": "2026-12-06T12:45:25+00:00",
+      "region": "América do Norte",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/como-a-china-mantem-sua-influencia-na-america-latina-em-plena-disputa-geopolitica-com-os-eua.ghtml",
+      "summary": "     A presidente do México, Claudia Sheinbaum, figura entre os líderes latino-americanos que se reuniram recentemente com o presidente chinês, Xi Jinping.\nAFP/Getty Images via BBC\nO Equador vem acelerando seu comércio com a China. A Argentina renovou um pacto cambial com o país asiático, no valor d...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/Gye3_pRlzvKhhqPRsmN6mIGr3-I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/j/lz5S2ORvGqYfhr8VVEhQ/design-sem-nome-2026-12-06t094300.275.jpg",
+      "published_at": "2026-12-06T12:45:06+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Incêndio em supermercado de BH é finalizado após mais de 50 horas",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/incendio-em-supermercado-de-bh-e-finalizado-apos-mais-de-50-horas/",
+      "summary": "Fogo começou na tarde de quinta-feira (3) em uma academia ao lado do supermercado; um corpo foi encontrado carbonizado e 14 pessoas precisaram ser hospitalizadas",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/supermercado-bh-1.png?w=1200&h=630&crop=1",
+      "published_at": "2026-12-06T12:42:13+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "No Peru, Porto de Chancay conecta a região com mercado asiático",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/no-peru-porto-de-chancay-conecta-regiao-com-mercado-asiatico",
+      "summary": "\n                    \n\t\t\t\tO porto de Chancay, no Peru, é um terminal de alta capacidade a cerca de 70 quilômetros ao norte da capital Lima. Começou a ser construído em 2018 por uma empresa chinesa, que detém 60% das ações, e outra peruana, com 40%. As operações comerciais tiveram início em 2025.  \n\n...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-06T12:41:00+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão?",
+      "url": "https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Matemático diz ter resolvido a hipótese de Riemann, um dos problemas mais famosos da matemática, com a ajuda do Claude, IA da Anthropic. Agora, instituto não sabe se ele deve receber o prêmio de US$ 1 milhão.",
+      "source": "BBC News Brasil",
+      "origin": "brasil",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg",
+      "published_at": "2026-12-06T12:35:25+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "A corrida espacial agora é armada e está acelerando, diz especialista",
+      "url": "https://www.cnnbrasil.com.br/internacional/a-corrida-espacial-agora-e-armada-e-esta-acelerando-diz-especialista/",
+      "summary": "Testes envolvendo satélites equipados com armas nucleares vêm sendo noticiados nos últimos meses, mas, segundo pesquisadora, o espaço já é um elemento da guerra moderna faz tempo",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Forca-Espacial-dos-Estados-UNidos.jpg?w=960&h=540&crop=1",
+      "published_at": "2026-12-06T12:30:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Produtores de Rondônia defendem ferrovia para aumentar exportações",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes",
+      "summary": "\n                    \n\t\t\t\tO estado de Rondônia se destaca pela produção rural, em especial a pecuária. Com aproximadamente 18 milhões de cabeças de gado, é o maior rebanho da região Norte e o quinto maior exportador de carne do país. A possibilidade de a futura ferrovia Transoceânica passar por Rond...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-06T12:26:00+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "Irã ficará sem receita do petróleo até o fim do mês, diz CIA",
+      "url": "https://www.poder360.com.br/poder-internacional/ira-ficara-sem-receita-do-petroleo-ate-o-fim-do-mes-diz-cia/",
+      "summary": "John Ratcliffe também afirmou que o regime seria forçado a fazer concessões por causa do bloqueio naval dos EUA",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/economy?lock=164",
+      "published_at": "2026-12-06T12:21:24+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "Papa Leão XIV condena ataques à Ucrânia e pede ajuda para Gaza",
+      "url": "https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-condena-ataques-a-ucrania-e-pede-ajuda-para-gaza/",
+      "summary": "Pontífice reforça que nenhuma razão justifica violência contra civis e manifesta solidariedade às pessoas deslocadas por inundações",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/papa-gaza-guerra-da-ucrania.jpeg.jpg?w=960&h=540&crop=1",
+      "published_at": "2026-12-06T12:19:04+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/nvidia-alice-huang-chefe-da-cia.ghtml",
+      "summary": "     Presidente da Nvidia reconhece contrabando de chips para a China\nO diretor da Agência Central de Inteligência dos Estados Unidos (CIA, na sigla em inglês), John Ratcliffe, afirmou neste sábado (5) que cidadãos chineses são obrigados pela legislação do país a compartilhar informações com os serv...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/6nmHijKmc_bUSOO-Cylf5VvUvx4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/D/oR21DxRBunT0TO42aHYQ/fotojet-44-.jpg",
+      "published_at": "2026-12-06T12:18:37+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
+      "published_at": "2026-12-06T12:17:02+00:00",
+      "region": "Oriente Médio",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "CIA cita suspeita de espionagem chinesa envolvendo CEO da Nvidia",
+      "url": "https://www.poder360.com.br/poder-internacional/cia-cita-suspeita-de-espionagem-chinesa-envolvendo-ceo-da-nvidia/",
+      "summary": "Diretor diz que agências rastrearam contatos de Alice Huang; Jensen Huang nega ter repassado dados sigilosos",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/military?lock=740",
+      "published_at": "2026-12-06T12:12:13+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
+      "url": "https://www.bbc.com/portuguese/articles/cm3wgl6zj2pvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Livro de João Goulart Filho e do jornalista Alex Solnik reúne indícios de que Jango teria sido envenenado em uma ação da ditadura brasileira com apoio de regimes vizinhos.",
+      "source": "BBC News Brasil",
+      "origin": "brasil",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6da0/live/ddc8de80-f043-11f1-bd18-4187ecd1a42d.jpg",
+      "published_at": "2026-12-06T12:11:57+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg",
+      "published_at": "2026-12-06T12:09:52+00:00",
+      "region": "Global",
+      "theme": "Saúde"
+    },
+    {
+      "title": "Atendimento e praticidade na experiência de quem usa a Loovi",
+      "url": "https://www.cnnbrasil.com.br/economia/atendimento-e-praticidade-na-experiencia-de-quem-usa-a-loovi/",
+      "summary": "Com jornada digital e canais para cada necessidade, a insurtech busca facilitar o uso do seguro e o relacionamento com o cliente",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/atendimento-praticidade-loovi.png?w=740&h=493&crop=1",
+      "published_at": "2026-12-06T12:00:53+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Novos biomarcadores podem prever riscos individuais de doenças",
+      "url": "https://www.poder360.com.br/poder-saude/novos-biomarcadores-podem-prever-riscos-individuais-de-doencas/",
+      "summary": "Pesquisas com células-tronco ajudam a identificar diferenças genéticas que influenciam a reação do organismo a infecções e tratamentos",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/health?lock=91",
+      "published_at": "2026-12-06T12:00:29+00:00",
+      "region": "América do Sul",
+      "theme": "Saúde"
+    },
+    {
+      "title": "Conheça os caminhos para a política climática, depois da COP31",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/conheca-os-caminhos-para-politica-climatica-depois-da-cop31",
+      "summary": "\n                    \n\t\t\t\tA falta de um acordo climático final na 31ª Conferência das Nações Unidas sobre Mudança do Clima (COP31), terminada em novembro, na Turquia, abalou o multilateralismo já enfraquecido por guerras e ações unilaterais, segundo especialistas ouvidos pela Agência Brasil. Com iss...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-06T11:56:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Temperatura global bate recorde e supera média histórica em 1,34°C",
+      "url": "https://www.poder360.com.br/poder-sustentavel/temperatura-global-bate-recorde-e-supera-media-historica-em-134c/",
+      "summary": "El Niño e aquecimento causado por atividades humanas contribuem para novos picos; 2027 pode ser ainda mais quente",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/nature,climate?lock=738",
+      "published_at": "2026-12-06T11:50:02+00:00",
+      "region": "América do Sul",
+      "theme": "Meio Ambiente e Clima"
+    },
+    {
+      "title": "O caminho da AfD para chegar ao poder no estado da Saxônia-Anhalt",
+      "url": "https://www.dw.com/pt-br/o-caminho-da-afd-para-chegar-ao-poder-no-estado-da-saxônia-anhalt/a-80152416?maca=bra-rss-br-all-1030-xml-mrss",
+      "summary": "Depois de vencer a eleição de setembro, partido da ultradireita alemã tentará eleger seu candidato ao governo estadual, Ulrich Siegmund, mesmo sem a maioria absoluta no parlamento.",
+      "source": "Deutsche Welle",
+      "origin": "internacional",
+      "image": "https://static.dw.com/image/79662352_6.jpg",
+      "published_at": "2026-12-06T11:49:00+00:00",
+      "region": "Global",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Aids: diagnósticos caem, mas país ainda registra 26 mortes por dia",
+      "url": "https://www.poder360.com.br/poder-saude/aids-diagnosticos-caem-mas-pais-ainda-registra-26-mortes-por-dia/",
+      "summary": "No Brasil, cerca de um em cada 4 novos casos de Aids é identificado quando a contagem de células CD4, que mede a imunidade, já está abaixo de 200",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/brasil,politics?lock=863",
+      "published_at": "2026-12-06T11:30:45+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Pesquisadores brasileiros descrevem nova espécie de dinossauro",
+      "url": "https://www.poder360.com.br/poder-internacional/pesquisadores-brasileiros-descrevem-nova-especie-de-dinossauro/",
+      "summary": "Fóssil foi descoberto em 2001, mas descrito somente agora. O animal era jovem, tinha 1,5 tonelada e entre 4 e 5 metros de comprimento",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/justice,law?lock=203",
+      "published_at": "2026-12-06T11:20:59+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
+      "url": "https://www.bbc.com/portuguese/articles/c6rrgqner9zpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Pequim conseguiu manter uma presença marcante na América Latina, muitas vezes de forma discreta, apesar das tentativas dos EUA de limitá-la.",
+      "source": "BBC News Brasil",
+      "origin": "brasil",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cbb3/live/7ac62aa0-f16e-11f1-b77b-cf755c7e0b43.jpg",
+      "published_at": "2026-12-06T11:00:38+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Premier League: Chelsea impress in victory over 10-man Liverpool",
+      "url": "https://www.france24.com/en/tv-shows/sports/20261206-premier-league-chelsea-impress-in-victory-over-10-man-liverpool",
+      "summary": "Chelsea registered successive Premier League wins for the first time since mid-October by beating 10-man Liverpool at Stamford Bridge (3-0).",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/70192edc-f118-11f1-8f4d-39135063a4e7/w:1024/p:16x9/CHELSEA-1-1.jpg",
+      "published_at": "2026-12-06T10:51:55+00:00",
+      "region": "Global",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
+      "published_at": "2026-12-06T10:51:18+00:00",
+      "region": "América do Norte",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "France to halve number of tourist visas to Russians says officials",
+      "url": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials",
+      "summary": "France will halve the number of tourist visas it issues to Russians next year compared to 2025 in the latest measure over Russia's war in Ukraine, its foreign minister said Saturday.",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/ec8b3a5c-f157-11f1-9cf7-bb901a9e300d/w:1024/p:16x9/EN-20261206-081454-081648-CS.jpg",
+      "published_at": "2026-12-06T10:37:46+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Meloni meets Le Pen : the rise of far-right parties in Europe",
+      "url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
+      "summary": "Richard Werly, France & Europe correspondent for swiss media Blick, is our guest.",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/28d5d034-f159-11f1-9a52-bb901a9e300d/w:1024/p:16x9/EN-20261206-090708-091537-CS.jpg",
+      "published_at": "2026-12-06T10:35:23+00:00",
+      "region": "Europa",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "VÍDEO: drone russo atinge pessoas perto de árvore de Natal gigante na Ucrânia; ataque 'vil e brutal' deixou crianças feridas, diz Zelensky",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/video-drone-russo-atinge-pessoas-perto-arvore-de-natal-gigante-ucrania.ghtml",
+      "summary": "     Drone russo atinge pessoas perto de árvore de natal gigante na Ucrânia e deixa feridos\nUm drone russo atingiu um grupo de pessoas que estava perto de uma árvore de Natal gigante em uma praça em Zaporizhzhia, no sudeste da Ucrânia, no sábado (5). O ataque, chamado de \"vil, brutal e cínico\" pelo ...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/myN1CmXm8wa7c2kUitCnecbYDZQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/5/WUsCtIQWqZVL8eElSH0A/design-sem-nome-2026-12-06t075022.029.jpg",
+      "published_at": "2026-12-06T10:32:15+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
+      "url": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
+      "summary": "Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from the shooting there that killed 15 at a Hanukkah celebration.",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/08667e3e-f159-11f1-a479-bb901a9e300d/w:1024/p:16x9/EN-20261206-090121-090624-CS.jpg",
+      "published_at": "2026-12-06T10:29:52+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Navio-petroleiro pega fogo após atingir mina perto do Estreito de Ormuz, diz Irã",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/navio-petroleiro-pega-fogo-apos-atingir-mina-perto-do-estreito-de-ormuz-diz-ira.ghtml",
+      "summary": "     O nadador Lewis Pugh cruza o Estreito de Ormuz\nLewis Pugh Foundation/AFP\nUm navio-petroleiro pegou fogo após atingir uma mina naval a leste do Estreito de Ormuz, informou o Exército do Irã neste domingo (6), segundo a agência de notícias iraniana ISNA.\n✅ Siga o canal de notícias internacionais ...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/kiHTxuj6blp37TOiG8HnPKPkVug=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/c/vvzAnFRuicSV07okEnjQ/afp-20261121-d89a3mn-v3-midres-topshotwariranusisraelomanenvironmentswim.jpg",
+      "published_at": "2026-12-06T10:18:21+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "France's Le Pen meets Meloni with eye on new European alliances",
+      "url": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
+      "summary": "French presidential election frontrunner Marine Le Pen meets Italian Prime Minister Giorgia Meloni on Sunday as she looks to build key alliances in Europe in case of victory.",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/cc99be5c-f15d-11f1-90d7-dbc46eed09f8/w:1024/p:16x9/2026-11-17T111614Z-1653632237-RC2NPOAADBWG-RTRMADP-3-FRANCE-POLITICS-LEPEN.jpg",
+      "published_at": "2026-12-06T10:16:44+00:00",
+      "region": "Europa",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
+      "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
+      "summary": "Crowds gathered at Bondi Beach in Sydney on Sunday during the Jewish festival of Hanukkah to mark the first anniversary of the deadly shooting there that left 16 people dead and dozens injured. Police said a 32-year-old man was arrested hours before the event, without providing further details.",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/e183d3d0-f15c-11f1-b8d9-6f4f4903fd92/w:1024/p:16x9/2026-12-06T100213Z-575360585-RC2A2PACYDA7-RTRMADP-3-AUSTRALIA-CRIME-BONDI.jpg",
+      "published_at": "2026-12-06T10:12:51+00:00",
+      "region": "Europa",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Jair Bolsonaro tem alta e regressa à prisão domiciliar",
+      "url": "https://www.dw.com/pt-br/jair-bolsonaro-tem-alta-e-regressa-à-prisão-domiciliar/a-80152211?maca=bra-rss-br-all-1030-xml-mrss",
+      "summary": "Ex-presidente passou 16 dias internado devido a uma obstrução intestinal e a uma pneumonia e ficará sob cuidados médicos em casa.",
+      "source": "Deutsche Welle",
+      "origin": "internacional",
+      "image": "https://static.dw.com/image/75426988_6.jpg",
+      "published_at": "2026-12-06T10:08:00+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "Menos sexo, menos filhos: qual o papel da tecnologia nessa mudança",
+      "url": "https://www.dw.com/pt-br/menos-sexo-menos-filhos-qual-o-papel-da-tecnologia-nessa-mudança/a-80119669?maca=bra-rss-br-all-1030-xml-mrss",
+      "summary": "Pesquisadores observam queda da frequência sexual e da taxa de natalidade em vários países, enquanto pornografia, realidade virtual e bonecas sexuais ganham espaço na vida íntima.",
+      "source": "Deutsche Welle",
+      "origin": "internacional",
+      "image": "https://static.dw.com/image/80060954_6.jpg",
+      "published_at": "2026-12-06T10:03:00+00:00",
+      "region": "Global",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "The week in pictures: Sanchez defeated, Nvidia boss in Congress, Léon Marchand on another level",
+      "url": "https://www.france24.com/en/europe/20261206-the-week-in-pictures-sanchez-defeated-jensen-huang-in-congress-leon-marchand-on-another-level",
+      "summary": "FRANCE 24 looks back at some of the week’s most striking images, from Spain's lurch to the right in a snap election that ended the Pedro Sanchez era to Nvidia boss Jensen Huang's grilling in Congress and French swimming superstar Léon Marchand's four world records at the short course championships i...",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/3e78510e-f0ba-11f1-b171-7347ce762d59/w:1024/p:16x9/AP26336282607293.jpg",
+      "published_at": "2026-12-06T10:00:18+00:00",
+      "region": "Global",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Israel diz ter matado chefe militar do Hamas em Gaza",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/israel-diz-ter-matado-chefe-militar-hamas-gaza.ghtml",
+      "summary": "     Israel diz ter matado chefe militar do Hamas em Gaza\nO Exército de Israel afirmou neste domingo (6) que matou o chefe militar do grupo terrorista Hamas, Nafez Sbeih, em um bombardeio noturno na Faixa de Gaza.\n✅ Siga o canal de notícias internacionais do g1 no WhatsApp\nEm uma declaração conjunta...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/KOniRVAAUf-ifq_LfGWuUC3ze6s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/x/SHv3r5RbOigcWdz4B0TQ/2026-12-06t064727z-718040176-rc252pah4o63-rtrmadp-3-israel-palestinians-gaza.jpg",
+      "published_at": "2026-12-06T09:43:09+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "São Nicolau é o bispo da antiguidade que inspirou o Papai Noel",
+      "url": "https://www.dw.com/pt-br/são-nicolau-é-o-bispo-da-antiguidade-que-inspirou-o-papai-noel/a-2262339?maca=bra-rss-br-all-1030-xml-mrss",
+      "summary": "Em 6 de dezembro, comemora-se em muitos países da Europa o dia de São Nicolau, o bom velhinho trajado de bispo e de longas barbas brancas que traz chocolates e presentes aos que se comportaram bem durante o ano.",
+      "source": "Deutsche Welle",
+      "origin": "internacional",
+      "image": "https://static.dw.com/image/55786462_6.jpg",
+      "published_at": "2026-12-06T09:33:00+00:00",
+      "region": "Europa",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Nova corrida espacial: por que países estão posicionando armas em órbita e como isso representa um risco para o mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/nova-corrida-espacial-por-que-paises-estao-posicionando-armas-em-orbita-e-como-isso-representa-um-risco-para-o-mundo.ghtml",
+      "summary": "     EUA dizem ter colocado uma arma espacial em órbita\nChina, Estados Unidos e Rússia estão testando ou já posicionaram armas no espaço, de acordo com informações de autoridades publicadas pela imprensa internacional na última semana. Os relatos elevaram o alerta na comunidade internacional e evide...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/-s4wLAJ_6p0apfAgwvUxd90gC4U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/Q/3/yAjb9ERmi2iz1dyOEgtw/iss059e006521.jpg",
+      "published_at": "2026-12-06T09:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea33/live/50c52980-efdf-11f1-a14b-41252eb5a417.jpg",
+      "published_at": "2026-12-06T08:58:29+00:00",
+      "region": "África",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Israel diz ter matado chefe militar do Hamas em ataque na Faixa de Gaza",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/israel-diz-ter-matado-chefe-militar-do-hamas-em-ataque-na-faixa-de-gaza.shtml",
+      "summary": "O governo de Israel anunciou neste domingo (6) que seu exército matou o chefe do braço armado do grupo terrorista palestino Hamas em um ataque durante a noite na Faixa de Gaza.\nLeia mais (12/06/2026 - 05h13)",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/06/17965449736b1519cd9c359_1796544973_3x2_rt.jpg",
+      "published_at": "2026-12-06T08:13:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+      "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+      "summary": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-06T08:05:30+00:00",
+      "region": "Global",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "'Remigração': o que a nova exigência da  direita radical significa para os brasileiros que vivem na Espanha",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/remigracao-o-que-a-nova-exigencia-da-direita-radical-significa-para-os-brasileiros-que-vivem-na-espanha.ghtml",
+      "summary": "     Apoiadores do líder do Partido Popular (PP), Alberto Núñez Feijóo, da oposição espanhola, reagem às pesquisas de boca de urna em frente à sede do partido, no dia da eleição geral em Madri, Espanha, em 29 de novembro de 2026.\nREUTERS/Juan Medina\nNo dia seguinte às eleições gerais de 29 de novemb...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/9_cA_F5O3RR9TZ_5fSQAsIm6ANY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/X/ysQksURxSjBv15sNEfoA/2026-11-29t212645z-1399694094-rc2xxoaaa4sk-rtrmadp-3-spain-election.jpg",
+      "published_at": "2026-12-06T08:00:01+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no país",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml",
+      "summary": "     Caso Ueno Bank: Polícia tenta abrir porta blindada escondida em casa de Santiago Peña\nQuando se mudou para o Paraguai, em 2005, a enfermeira e empresária Grecyane de Souza buscava melhores condições de vida para a família e para os negócios. \nHoje, mora em Ciudad del Este, onde tem uma fábrica ...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/1AxfXhiSxuccUSK-KGno_MbqTis=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/s/bZo6vIR4KAYYMGhtWsNQ/80134394-906-1-.jpg",
+      "published_at": "2026-12-06T08:00:01+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Veterano de guerra, conselheiro afastado: quem é Michael Waltz, novo porta-voz da Casa Branca",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/veterano-de-guerra-conselheiro-afastado-quem-e-michael-waltz-novo-porta-voz-da-casa-branca.ghtml",
+      "summary": "     Deputado Michael Waltz discursa durante convenção nacional republicana, em julho de 2024.\nREUTERS/Mike Segar/File Photo\nO presidente dos Estados Unidos, Donald Trump, anunciou no sábado (5) que Michael Waltz, atual embaixador dos EUA na Organização das Nações Unidas (ONU), será seu novo secretá...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/riMdgEtVGBl_qo3-h-Cc9aEsxIU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/4/A/tXMMCgQRS8xpecrcMaGw/2024-11-12t002444z-1276354277-rc2dx8abcjh8-rtrmadp-3-usa-trump-waltz.jpg",
+      "published_at": "2026-12-06T08:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "O que é a remigração, polêmica proposta de partido de direita radical na Espanha que avança na Europa",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-que-e-a-remigracao-polemica-proposta-de-partido-de-direita-radical-na-espanha-que-avanca-na-europa.shtml",
+      "summary": "\"Facilitar o retorno aos países de origem dos estrangeiros que não contribuem ou vivem de benefícios públicos aos quais os espanhóis não têm acesso.\"\nLeia mais (12/06/2026 - 04h00)",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/05/17965205026b14ba36c22c2_1796520502_3x2_lg.jpg",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Surfista é atacado por tubarão no leste da Austrália; restos mortais são encontrados",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/surfista-e-atacado-por-tubarao-no-leste-da-australia-restos-mortais-sao-encontrados.shtml",
+      "summary": "Um tubarão atacou um surfista neste domingo (6) em uma praia no leste da Austrália. Segundo a polícia, restos mortais foram encontrados durante as buscas pelo jovem desaparecido.\nLeia mais (12/06/2026 - 02h18)",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/06/17965344586b14f0bae2b69_1796534458_3x2_rt.jpg",
+      "published_at": "2026-12-06T05:18:00+00:00",
+      "region": "América do Sul",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
+      "url": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+      "summary": "The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/08/25/world/00int-india-guns-promo/00int-india-guns-promo-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-06T05:01:11+00:00",
+      "region": "América do Norte",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+      "url": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+      "summary": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/04/world/04Int-Stockholm-bar-dispatch-top-art/04Int-Stockholm-bar-dispatch-top-art-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-06T05:01:10+00:00",
+      "region": "América do Norte",
+      "theme": "Saúde"
+    },
     {
       "title": "La relevancia de los partidos árabes expande el discurso racista en Israel",
       "url": "https://elpais.com/internacional/2026-12-06/la-relevancia-de-los-partidos-arabes-expande-el-discurso-racista-en-israel.html",
@@ -46,28 +871,6 @@
       "theme": "Política Internacional"
     },
     {
-      "title": "Albanian prosecutors probe former defence minister for corruption",
-      "url": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
-      "summary": "Prosecutors suspect that funds for a public event were channelled to Olta Xhacka&#039;s husband using fake invoices.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230223__339V6TX__v2__HighRes__UnDiplomacyUkraineRussiaConflict-1796525591.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-06T04:11:53+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
-      "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
-      "summary": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago&#039;s largest island.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b14c6b77fc1-1796523703.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-06T03:40:01+00:00",
-      "region": "Global",
-      "theme": "Meio Ambiente e Clima"
-    },
-    {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
@@ -79,17 +882,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "Luigi Mangione pede desculpas por assassinar CEO da UnitedHealthcare",
-      "url": "https://www.poder360.com.br/poder-internacional/luigi-mangione-pede-desculpas-por-assassinar-ceo-da-unitedhealthcare/",
-      "summary": "Norte-americano confessou ter matado Brian Thompson em 2024; escreveu carta à juíza que definirá sua pena em 18 de dezembro",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2024/12/luigi-magione.jpg",
-      "published_at": "2026-12-06T03:09:10+00:00",
-      "region": "América do Sul",
-      "theme": "Saúde"
-    },
-    {
       "title": "O que se sabe sobre execução por fuzilamento de ex-major nos EUA",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/06/o-que-se-sabe-sobre-execucao-por-fuzilamento-de-ex-major-nos-eua.ghtml",
       "summary": "     EUA executam por fuzilamento ex-major condenado por atentado a base militar\nO Exército dos Estados Unidos executou por fuzilamento o ex-major Nidal Hasan, condenado à morte por matar 13 pessoas em um atentado contra a base militar de Fort Hood, no Texas, em 2009. A pena foi aplicada neste sábad...",
@@ -99,94 +891,6 @@
       "published_at": "2026-12-06T03:00:00+00:00",
       "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-      "summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-02.45.05-1796525179.png?resize=1200%2C675",
-      "published_at": "2026-12-06T02:51:02+00:00",
-      "region": "América do Norte",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "CCXP 2026: anúncios de “Vought: A Origem” e “Frisco King” dominam 3º dia",
-      "url": "https://www.cnnbrasil.com.br/pop/ccxp-2026-anuncios-de-vought-a-origem-e-frisco-king-dominam-3o-dia/",
-      "summary": "Neste sábado (5), a feira internacional contou com a presença de Jensen Ackles, Aya Cash e Samuel L. Jackson; quarto dia será o último da 13º edição",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/jensen-ackles-1.png?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T02:29:16+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
-      "summary": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b14b04f-1796517967.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-06T02:28:16+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Mesmo proibidas, bets podem anunciar na Copa do Mundo Feminina",
-      "url": "https://www.poder360.com.br/poder-sportsmkt/mesmo-proibidas-bets-podem-anunciar-na-copa-do-mundo-feminina/",
-      "summary": "Governo manteve artigo de lei que autoriza a divulgação de sites de apostas desde que não haja oferta dos serviços no Brasil",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2023/03/sites-apostas-online.jpg",
-      "published_at": "2026-12-06T02:23:00+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-      "summary": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796523590.jpg?resize=1920%2C1080&quality=80",
-      "published_at": "2026-12-06T02:19:56+00:00",
-      "region": "Global",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "Cidade do Pará tem mais de 400 internações por fumaça; 42 nas últimas 24h",
-      "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/cidade-do-para-tem-mais-de-400-internacoes-por-fumaca-42-nas-ultimas-24h/",
-      "summary": "Santarém foi classificada com o Índice de Qualidade do Ar (IQAr) em 99, nível considerado \"ruim\";  pacientes são pessoas entre 20 e 59 anos",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Op-Para-Oeste-2026-118.jpg.jpeg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T02:18:40+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
-    },
-    {
-      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-      "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-      "summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/AFP__20251207__87CG36X__v1__HighRes__DrcongoConflict-1765273220.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-06T02:02:16+00:00",
-      "region": "Global",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
-      "summary": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-01.56.51-1796522341.png?resize=1200%2C675",
-      "published_at": "2026-12-06T02:00:38+00:00",
-      "region": "Oriente Médio",
-      "theme": "Outros / Multitemático"
     },
     {
       "title": "Irã confisca bens de famílias para punir críticos ao regime no exterior",
@@ -211,149 +915,6 @@
       "theme": "Comércio e Finanças"
     },
     {
-      "title": "Sem Sylvester Stallone, Samuel L. Jackson é ovacionado por fãs na CCXP 26",
-      "url": "https://www.cnnbrasil.com.br/pop/streaming/sem-sylvester-stallone-samuel-l-jackson-e-ovacionado-por-fas-na-ccxp-26/",
-      "summary": "Presença de astro de “Rocky, Um Lutador” foi cancelada na última sexta-feira (4) em razão de conflitos de agenda envolvendo as gravações da 5º temporada de “Tulsa King”",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/samuel-.-jackson.png?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T01:34:56+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "France to slash Russian tourist visas by half in 2027",
-      "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
-      "summary": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261205__D9KT2HK__v1__HighRes__EstoniaFranceDiplomacyNatoDefence-1796516725.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-06T01:31:54+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Jensen Ackles leva fãs da CCXP26 à loucura na 1ª visita: ‘Obrigado, Brasil’",
-      "url": "https://www.cnnbrasil.com.br/pop/streaming/jensen-ackles-leva-fas-da-ccxp26-a-loucura-na-1a-visita-obrigado-brasil/",
-      "summary": "Ator protagonista veio ao Brasil para promover novo spin-off de “The Boys”; Jake Gyllenhaal, protagonista de “Matador de Aluguel 2”, também esteve presente no evento",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/jensen-ackles.png?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T01:31:47+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Governo prepara nova etapa do ajuste fiscal com corte de emendas",
-      "url": "https://www.cnnbrasil.com.br/economia/money/governo-prepara-nova-etapa-do-ajuste-fiscal-com-corte-de-emendas/",
-      "summary": "Proposta deve começar a tramitar no Senado na segunda-feira (7) e prevê redução de emendas parlamentares e mecanismos de contenção de despesas obrigatórias",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/LULA-e1793037197887.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T01:24:05+00:00",
-      "region": "América do Sul",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Hackers chineses teriam usado IA para invadir sistemas do FBI",
-      "url": "https://www.poder360.com.br/poder-internacional/hackers-chineses-teriam-usado-ia-para-invadir-sistemas-do-fbi/",
-      "summary": "Agência de inteligência norte-americana e Departamento de Agricultura também teriam sido alvos",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/11/ataque-hacker-unsplash-1200x675.jpg",
-      "published_at": "2026-12-06T01:20:59+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Operação resgata quase 400 animais silvestres no oeste da Bahia",
-      "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/operacao-resgata-quase-400-animais-silvestres-no-oeste-da-bahia/",
-      "summary": "Ação faz parte da Operação Libertas 2026 que atuou em 12 municípios baianos para combater o tráfico ilegal na região; Ação cumpriu mais de 140 mandados judiciais, oito prisões e resgatou 1.071 animais",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Design-sem-nome-7-1.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T01:08:07+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Ataque a tiros deixa um morto e três feridos na Zona Norte de SP",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/ataque-a-tiros-deixa-um-morto-e-tres-feridos-na-zona-norte-de-sp/",
-      "summary": "Criminoso na garupa de uma moto atirou contra quatro pessoas em uma praça na Vila Penteado; motivação do ataque segue desconhecida",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/praca-zona-norte-ataque-tiros.jpeg?w=1200&h=611&crop=1",
-      "published_at": "2026-12-06T00:58:31+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Santarém tem 42 casos de intoxicação por fumaça em 1 dia",
-      "url": "https://www.poder360.com.br/poder-brasil/santarem-tem-42-casos-de-intoxicacao-por-fumaca-em-1-dia/",
-      "summary": "Município do Pará soma 434 notificações em 2026 e enfrenta qualidade do ar ruim por causa das queimadas na região",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/incendio-santarem-pa-1200x675.png",
-      "published_at": "2026-12-06T00:52:32+00:00",
-      "region": "América do Sul",
-      "theme": "Meio Ambiente e Clima"
-    },
-    {
-      "title": "O que é 'a criança que se afoga', um dos experimentos mentais mais influentes da filosofia contemporânea",
-      "url": "https://www.bbc.com/portuguese/articles/cx4gn883j4qno?at_medium=RSS&at_campaign=rss",
-      "summary": "Diante do que parece ser um dilema com uma decisão óbvia, o filósofo Peter Singer mudou a forma como milhões de pessoas pensam sobre ajudar os outros.",
-      "source": "BBC News Brasil",
-      "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7262/live/f006c3f0-6a4c-11f1-9742-4f68b41a569d.jpg",
-      "published_at": "2026-12-06T00:31:46+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Caso Havan: regra muda no meio do jogo e gera insegurança, diz especialista",
-      "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ma/caso-havan-regra-muda-no-meio-do-jogo-e-gera-inseguranca-diz-especialista/",
-      "summary": "No CNN Prime Time, Luciana Yeung aponta divergência entre órgãos, critérios subjetivos e demora judicial como fatores que afetam investimentos no país",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/HYvKvykWIAAWdTO.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T00:11:44+00:00",
-      "region": "América do Sul",
-      "theme": "Comércio e Finanças"
-    },
-    {
-      "title": "Renato vê Palmeiras superior, mas aponta “algo a mais” do Grêmio para final",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final/",
-      "summary": "Técnico do Grêmio destacou a pressão após clube se salvar do rebaixamento na Série A e o fator psicológico para a final da Copa do Brasil contra o Palmeiras",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-abel-ferreira-gremio-palmeiras-final-3-e1796514681580.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-05T23:58:11+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Bolsonaro seguirá com medicação oral e fisioterapia em casa",
-      "url": "https://www.poder360.com.br/poder-gente/bolsonaro-seguira-com-medicacao-oral-e-fisioterapia-em-casa/",
-      "summary": "Médico do ex-presidente destacou a necessidade de recuperação pulmonar depois de 4 episódios de pneumonia em 15 meses",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2025/02/bolsonaro-leo-dias-1200x675.png",
-      "published_at": "2026-12-05T23:56:47+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Lei proíbe venda de mamadeiras e chupetas com composto químico; entenda",
-      "url": "https://www.cnnbrasil.com.br/saude/lei-proibe-venda-de-mamadeiras-e-chupetas-com-composto-quimico-entenda/",
-      "summary": "Substância presente no plástico pode causar danos ao sistema imunológico e aumentar o risco de câncer quando aquecida; medida foi publicada na última sexta-feira (4)",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/baby-formula-with-mom-baby-background.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-05T23:54:59+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
       "title": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
       "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
       "summary": "\n                    \n\t\t\t\tO ex-presidente Jair Bolsonaro recebeu alta neste sábado (5) do Hospital DF Star, em Brasília, onde estava internado por conta de uma obstrução intestinal e uma pneumonia. De acordo com nota divulgada pelo hospital, ele deverá seguir acompanhamento domiciliar com uma equipe...",
@@ -363,61 +924,6 @@
       "published_at": "2026-12-05T23:54:00+00:00",
       "region": "América do Sul",
       "theme": "Política Brasileira"
-    },
-    {
-      "title": "Guatemala realiza operações preventivas após alerta dos EUA sobre ataques",
-      "url": "https://www.cnnbrasil.com.br/internacional/guatemala-realiza-operacoes-preventivas-apos-alerta-dos-eua-sobre-ataques/",
-      "summary": "Embaixada americana no país informou sobre planos de agressões violentas de gangues contra bares e casas noturnas da capital",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/02/GettyImages-1228539199-e1739203586504.jpg?w=1024&h=577&crop=1",
-      "published_at": "2026-12-05T23:52:52+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Copa do Brasil: Abel exalta Renato antes de final e manda recado à CBF",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf/",
-      "summary": "Técnicos de Palmeiras e Grêmio falaram em entrevista coletiva conjunta antes da decisão da Copa do Brasil; Grêmio e Palmeiras se enfrentam neste domingo (6) pela taça",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-abel-ferreira-gremio-palmeiras-final-2-e1796514669626.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-05T23:52:13+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "PEC quer proibir agressores de mulheres de assumirem cargos públicos",
-      "url": "https://www.cnnbrasil.com.br/politica/pec-proibe-agressores-de-mulheres-de-assumirem-cargos-publicos/",
-      "summary": "Texto mira os casos em que houver trânsito em julgado, quando não cabe mais recurso ao condenado; a interdição deve validade depois de 8 anos do cumprimento ou extinção da pena",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/plenario_do_senado-1.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-05T23:44:57+00:00",
-      "region": "América do Sul",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "Centrais sindicais pedem permanência de Marinho no Lula 4",
-      "url": "https://www.poder360.com.br/poder-governo/centrais-sindicais-pedem-permanencia-de-marinho-no-lula-4/",
-      "summary": "Carta enviada ao presidente reúne 8 entidades que defendem a continuidade do ministro do Trabalho em 2027",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/10/luiz-marinho-1-1200x675.jpg",
-      "published_at": "2026-12-05T23:36:57+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Manifesto no Brasil pede apoio diplomático às mulheres do Afeganistão",
-      "url": "https://www.cnnbrasil.com.br/nacional/brasil/manifesto-no-brasil-pede-apoio-diplomatico-as-mulheres-do-afeganistao/",
-      "summary": "Documento com mais de 170 mil assinaturas cobra posicionamento oficial do Itamaraty contra medidas repressivas impostas pelo regime Talibã",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM1Q14L-BASEIMAGE.jpg?w=800&h=533&crop=1",
-      "published_at": "2026-12-05T23:33:52+00:00",
-      "region": "América do Sul",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
     },
     {
       "title": "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ",
@@ -442,61 +948,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "RJ soma 634 casos de mpox; nova variante predomina em exames",
-      "url": "https://www.poder360.com.br/poder-saude/rio-soma-634-casos-de-mpox-nova-variante-predomina-em-exames/",
-      "summary": "Pesquisa da UFRJ identificou linhagem do vírus em 77% das amostras analisadas; Estado registrou duas mortes em 2026",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/10/vacina-malasia-agencia-brasil-1200x675.png",
-      "published_at": "2026-12-05T23:31:10+00:00",
-      "region": "América do Sul",
-      "theme": "Saúde"
-    },
-    {
-      "title": "Bolsonaro deverá fazer fisioterapia intensiva após alta, diz médico",
-      "url": "https://www.cnnbrasil.com.br/politica/bolsonaro-devera-fazer-fisioterapia-intensiva-apos-alta-diz-medico/",
-      "summary": "Segundo o médico Brasil Caiado, o ex-presidente fará sessões de fisioterapia quase diárias e seguirá com medicação oral; equipe estima que este tenha sido o quarto episódio de pneumonia em 15 meses",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportEntertainmentNews/tagreuters.com2026binary_LYNXMPEM4E14Y-BASEIMAGE.jpg?w=800&h=533&crop=1",
-      "published_at": "2026-12-05T23:30:52+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Cleitinho diz que será “pior que Bukele” e vai “matar o criminoso”",
-      "url": "https://www.poder360.com.br/poder-seguranca-publica/cleitinho-diz-que-sera-pior-que-bukele-e-vai-matar-o-criminoso/",
-      "summary": "No entanto, o governador eleito de Minas defendeu a expansão de unidades prisionais humanitárias para condenados que queiram ser ressocializados",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/07/Design-sem-nome-41.jpg",
-      "published_at": "2026-12-05T23:25:56+00:00",
-      "region": "América do Sul",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
-      "title": "Bolsonaro tem alta hospitalar após 15 dias internado em Brasília",
-      "url": "https://www.poder360.com.br/poder-brasil/bolsonaro-tem-alta-hospitalar-apos-15-dias-internado-em-brasilia/",
-      "summary": "Ex-presidente tratou suboclusão intestinal e broncopneumonia no Hospital DF Star, na capital federal",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/11/jair-bolsonaro-internado-21nov2026-1-1200x675.jpg",
-      "published_at": "2026-12-05T22:54:04+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Éden Valadares nega convite à Secom; Gleisi é a favorita",
-      "url": "https://www.poder360.com.br/poder-governo/eden-valadares-nega-convite-a-secom-gleisi-e-a-favorita/",
-      "summary": "Secretário de Comunicação do PT diz que não houve conversas sobre cargos; ex-ministra ganha força para substituir Sidônio Palmeira",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/eden-valadares-gleisi-hoffmann-1200x675.png",
-      "published_at": "2026-12-05T22:40:49+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
       "title": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
       "url": "https://www.bbc.com/portuguese/articles/cwx2e4kk2re6o?at_medium=RSS&at_campaign=rss",
       "summary": "A proliferação de novas churrascarias sinaliza o surgimento de uma classe consumidora e a recuperação da economia na Coreia do Norte. Mas de onde vem esse movimento?",
@@ -517,17 +968,6 @@
       "published_at": "2026-12-05T22:10:00+00:00",
       "region": "América do Sul",
       "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-05T22:08:11+00:00",
-      "region": "Global",
-      "theme": "Geopolítica e Segurança"
     },
     {
       "title": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
@@ -640,17 +1080,6 @@
       "theme": "Meio Ambiente e Clima"
     },
     {
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
-      "published_at": "2026-12-05T20:16:36+00:00",
-      "region": "Global",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/05/nao-ha-como-se-preparar-os-relatos-de-americanos-que-testemunharam-execucoes-por-fuzilamento.ghtml",
       "summary": "Esta história contém detalhes que podem ser perturbadores.\nRicky Sims usava um par de botas que tinha ganhado dos avós quando viu, a cerca de 4,5 metros de distância, o homem condenado pelo assassinato deles morrer fuzilado.\n\"Não perdi um minuto de sono por isso\", diz Sims, de 42 anos, à BBC. Desde ...",
@@ -660,28 +1089,6 @@
       "published_at": "2026-12-05T20:04:43+00:00",
       "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Arte de Mundano reivindica regularização da profissão de brigadista",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/arte-de-mundano-reivindica-regularizacao-da-profissao-de-brigadista",
-      "summary": "\n                    \n\t\t\t\tO novo mural do artista e ativista Mundano, inaugurado na sede do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), em Brasília, retrata a imagem de três brigadistas pintados com pigmentos das cinzas dos incêndios na Amazônia, para reivindica...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-05T20:00:00+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Seleção feminina sofre virada do Japão em último compromisso do ano",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-feminina-sofre-virada-do-japao-em-ultimo-compromisso-do-ano",
-      "summary": "\n                    \n\t\t\t\tA seleção brasileira feminina de futebol perdeu de virada para o Japão, por 4 a 3, nos minutos finais do último amistoso do ano, disputado neste sábado (5) no JFE Stadium Harenokuni, em Okayama. A Amarelinha abriu o placar aos cinco minutos com Priscila, mas as anfitriãs vi...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-05T19:55:00+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
     },
     {
       "title": "EUA executam por fuzilamento o autor de massacre contra soldados",
@@ -706,17 +1113,6 @@
       "theme": "Outros / Multitemático"
     },
     {
-      "title": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
-      "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-      "summary": "",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://loremflickr.com/800/450/military?lock=845",
-      "published_at": "2026-12-05T19:40:17+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "Ex-major fuzilado nos EUA cometeu atentado contra base militar em 2009",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/05/ex-major-fuzilado-nos-eua-atentado-base-militar-2009.ghtml",
       "summary": "     Nidal Hasan em foto não datada\nHora 1/ TV Globo\nO Exército dos Estados Unidos executou por fuzilamento neste sábado (5) o ex-major Nidal Hasan. A informação foi confirmada por um porta-voz do Exército norte-americano.\nO homem foi condenado à morte por matar 13 pessoas em um atentado contra a ba...",
@@ -726,17 +1122,6 @@
       "published_at": "2026-12-05T19:35:53+00:00",
       "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Food fighters & the French feast police",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
-      "summary": "The “Giant Banquet that makes France Dance” is the strap line of the Canon Francais,  a french touring banquet company that goes up and down the country organising feasts for thousands of people.\n \nThey sit at long tables sharing regional food, wear berets and sing old chansons. It is constantly sol...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/0a61bf5c-f0df-11f1-a37c-6f4f4903fd92/w:1024/p:16x9/DLS-PHOTO-SPLEET-POLICE-VANNES-V2-0-00-00-00.png",
-      "published_at": "2026-12-05T19:27:20+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
     },
     {
       "title": "EUA fuzilam ex-militar cuja execução governo Trump queria transmitir ao vivo",
@@ -761,17 +1146,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-      "published_at": "2026-12-05T19:04:15+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
       "title": "Como o desaparecimento de Agatha Christie se tornou seu maior mistério",
       "url": "https://www.bbc.com/portuguese/articles/c6n4k285ez35o?at_medium=RSS&at_campaign=rss",
       "summary": "Em dezembro de 1926, a escritora britânica Agatha Christie desapareceu por 11 dias, até ser encontrada em um hotel no norte da Inglaterra. Os motivos que levaram ao desaparecimento geram discussão até hoje.",
@@ -781,72 +1155,6 @@
       "published_at": "2026-12-05T19:01:41+00:00",
       "region": "América do Sul",
       "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "'Bife de tartaruga' é vendido em mercados de Cuba; falta de combustível paralisou fiscalização de comércio ilegal",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/05/bife-de-tartaruga-e-vendido-em-mercados-de-cuba.ghtml",
-      "summary": "     Pacotes com a etiqueta \"Bistec de caguama\", nome dado em Cuba ao bife de tartaruga marinha, expostos no freezer de um mercado em Havana, em 25 de setembro de 2026.\nREUTERS/Ricardo Arduengo\nOs indícios da captura e da venda ilegal de tartarugas marinhas se tornaram comuns em Cuba. Ossos desses a...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/0sAYPZH1wsY0DiLWHa8Gx9-1Cv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/p/6imYnUTuyDQBBuKAMHwQ/2026-12-05t130637z-2028682180-rc2iqnaaxuui-rtrmadp-3-cuba-crisis-sea-turtles.jpg",
-      "published_at": "2026-12-05T18:55:11+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
-    },
-    {
-      "title": "Hezbollah says it is launching political campaign to defend its existence",
-      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
-      "published_at": "2026-12-05T18:55:01+00:00",
-      "region": "Oriente Médio",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "Arqueólogos descobrem tumbas reais maias intactas na Guatemala",
-      "url": "https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml",
-      "summary": "     Arqueólogos descobrem tumbas reais maias intactas na Guatemala\nFRANCISCO ESTRADA-BELLI / AFP\nArqueólogos na Guatemala descobriram duas tumbas reais maias intactas e uma fossa ritual contendo restos mortais de pelo menos 90 pessoas em dois sítios arqueológicos no norte do país, informou o Minist...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/aAyvyNExQzj5wmBYjn1t-WnMf10=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/U/dg7e42Q6AdXRAD0yt5zw/afp-20261203-d9er2cq-v1-midres-guatemalaarchaeologytombsmaya.jpg",
-      "published_at": "2026-12-05T18:34:25+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Moraes pede vista em julgamento sobre escolas cívico-militares em SP",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
-      "summary": "\n                    \n\t\t\t\tO julgamento da Ação Direta de Inconstitucionalidade 7662, que questiona no Supremo Tribunal Federal (STF) a Lei 1.398/2024, de criação do Programa Escola-Cívico Militar no estado de São Paulo, foi suspenso após o pedido de vista do ministro Alexandre de Moraes, neste sábad...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-05T18:27:00+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "O experimento que tentou criar um 'supercão' — e por que fracassou",
-      "url": "https://www.bbc.com/portuguese/articles/c37029d7qkr2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Na década de 1940, no Estado americano do Maine, um grupo de cientistas construiu uma Escola de Cachorros — uma enorme instalação destinada a criar um \"supercão\". Mas os planos não saíram conforme o previsto.",
-      "source": "BBC News Brasil",
-      "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9300/live/7ac342e0-c2a7-11f1-861c-5f95363279e3.jpg",
-      "published_at": "2026-12-05T18:18:08+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul-neste-fim-de-semana",
-      "summary": "O Instituto Nacional de Meteorologia (Inmet) prevê chuvas e tempestades para diversas áreas do Brasil neste fim de semana e na segunda-feira (7). \n\nSegundo o órgão, a atuação de cavados em diferentes níveis da atmosfera deverá favorecer a formação de novas áreas de instabilidade, com possibilidade d...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1711424&amp;o=rss",
-      "published_at": "2026-12-05T18:10:00+00:00",
-      "region": "América do Sul",
-      "theme": "Meio Ambiente e Clima"
     },
     {
       "title": "Música pop saudita floresce sob tutela de regime autoritário",
@@ -871,17 +1179,6 @@
       "theme": "Saúde"
     },
     {
-      "title": "Fuzilamento nos EUA: defesa de ex-major faz último apelo à Suprema Corte horas antes da sentença",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/05/fuzilamento-nos-eua-defesa-de-ex-major-recorre-a-suprema-corte-horas-antes-da-sentenca.ghtml",
-      "summary": "     Imagem de Hasan divulgada pelas autoridades em 2012\nBell County Sheriff's Office/Reuters\nA defesa do ex-major norte-americano Nidal Hasan, condenado ao fuzilamento por cometer um atentado a uma base militar dos Estados Unidos, tentou neste sábado (5) um último apelo à Suprema Corte dos EUA para...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/J2ktclpF_zxoqE54YSrvskewi94=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/V/ZpbSHNSAA4K1B46X2eCg/2431ba60-c171-11f1-a64c-550be9e3c66b.jpg-1-.jpg",
-      "published_at": "2026-12-05T17:46:32+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "Os americanos que testemunharam execuções por fuzilamento: 'Não há como se preparar para isso'",
       "url": "https://www.bbc.com/portuguese/articles/cm702k99n1e4o?at_medium=RSS&at_campaign=rss",
       "summary": "A execução por fuzilamento do autor do ataque em Fort Hood, marcada para sábado, será a primeira execução militar por fuzilamento desde 1945.",
@@ -891,17 +1188,6 @@
       "published_at": "2026-12-05T17:33:31+00:00",
       "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Trump renames California forest after film star John Wayne",
-      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
-      "published_at": "2026-12-05T16:59:38+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
     },
     {
       "title": "Piloto que lançou panfletos contra ditadura em Cuba é canadense, diz polícia dos EUA",
@@ -915,61 +1201,6 @@
       "theme": "Política Internacional"
     },
     {
-      "title": "Cientistas recriam ritual de evocar mortos para estudar paranormais",
-      "url": "https://www.dw.com/pt-br/cientistas-recriam-ritual-de-evocar-mortos-para-estudar-paranormais/a-80150869?maca=bra-rss-br-all-1030-xml-mrss",
-      "summary": "Em sala à meia-luz, 30 pessoas olharam para espelho por 45 minutos, enquanto aparelhos mediam sua pulsação e campos eletromagnéticos. Ao saírem, 24 disseram ter sentido que não estavam a sós.",
-      "source": "Deutsche Welle",
-      "origin": "internacional",
-      "image": "https://static.dw.com/image/80118461_6.jpg",
-      "published_at": "2026-12-05T16:40:00+00:00",
-      "region": "Global",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Emmanuel Macron defends his legacy",
-      "url": "https://www.france24.com/en/tv-shows/a-week-in-france/20261205-emmanuel-macron-defends-his-legacy",
-      "summary": "French President Emmanuel Macron is constitutionally barred from a third consecutive term in office, but he said in a recent interview with Time Magazine that he might consider running again in five years’ time. I discussed his legacy and impact with our guest Vivienne Walt. She’s interviewed the pr...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/16d6855e-f0c8-11f1-a80b-bb901a9e300d/w:1024/p:16x9/capture-9f015bd1.jpg",
-      "published_at": "2026-12-05T16:39:25+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Como você pode desenvolver alergias depois de adulto",
-      "url": "https://www.bbc.com/portuguese/articles/cwm25jv1r3vdo?at_medium=RSS&at_campaign=rss",
-      "summary": "É comum pensarmos que as alergias são resultado de falta de sorte na infância ou até antes do nascimento. Mas \"qualquer pessoa, em qualquer momento da vida, pode desenvolver uma nova alergia\", diz a alergista Kelly Colas.",
-      "source": "BBC News Brasil",
-      "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1e91/live/3e759010-eefb-11f1-a5b4-fff2d6983830.jpg",
-      "published_at": "2026-12-05T16:33:12+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
-      "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
-      "summary": "An F-16 fighter jet that crashed Friday near the Strait of Hormuz appears to have been the victim of friendly fire. Initially, the Iranian military had claimed to have shot down the aircraft, but it now says it was shot down by mistake by another US F-16. US Central Command has not yet confirmed thi...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/caaf7e7e-f0c7-11f1-8cbf-7347ce762d59/w:1024/p:16x9/EN-20261205-160415-160945-CS.jpg",
-      "published_at": "2026-12-05T16:25:48+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
-      "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-      "summary": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists.  Several people were killed and around two dozen more Pakistani and foreign nationals have been taken hostage. Balochistan's top official said that around 950...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/a7fd8656-f0c6-11f1-81bb-7347ce762d59/w:1024/p:16x9/EN-20261205-160156-160341-CS.jpg",
-      "published_at": "2026-12-05T16:24:29+00:00",
-      "region": "Global",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "Vitória da direita na Espanha terá impacto contraditório na América Latina",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/sylvia-colombo/2026/12/vitoria-da-direita-na-espanha-tera-impacto-contraditorio-na-america-latina.shtml",
       "summary": "Javier Milei foi um dos primeiros a comemorar a vitória da direita nas eleições da Espanha. Para o presidente argentino, a derrota de Pedro Sánchez abriu a possibilidade de encontrar em Madri um governo ideologicamente próximo. Mas a festa esconde uma contradição: os interesses da Argentina e de out...",
@@ -981,61 +1212,6 @@
       "theme": "Política Internacional"
     },
     {
-      "title": "O objetivo do Kremlin com a falsa conversa entre Macron e Burnham",
-      "url": "https://www.dw.com/pt-br/o-objetivo-do-kremlin-com-a-falsa-conversa-entre-macron-e-burnham/a-80150470?maca=bra-rss-br-all-1030-xml-mrss",
-      "summary": "Rússia age como se suposta transcrição de uma conversa entre o presidente francês e o primeiro-ministro britânico fosse autêntica.",
-      "source": "Deutsche Welle",
-      "origin": "internacional",
-      "image": "https://static.dw.com/image/75181055_6.jpg",
-      "published_at": "2026-12-05T16:07:00+00:00",
-      "region": "Europa",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
-      "url": "https://www.france24.com/en/unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moroccan-tensions",
-      "summary": "UNESCO has added Algeria’s zellige mosaic art to its intangible heritage list. A form of glazed ceramic mosaic art known for its intricate geometric patterns, Zellige has adorned monuments, palaces, and traditional homes across North Africa for centuries. While Algeria's ambassador to the UN hailed ...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/def95be0-f0c0-11f1-97e0-39135063a4e7/w:1024/p:16x9/EN-20261204-215257-215417-CS.jpg",
-      "published_at": "2026-12-05T15:57:18+00:00",
-      "region": "África",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
-      "url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
-      "summary": "France and Britain have dismissed as a \"crude forgery\" a transcript of a purported phone call between their leaders about the need to keep the war in Ukraine going, accusing Russia of a \"new low\" aimed at distracting from peace efforts in Ukraine. The European Union has described the alleged transcr...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/b8af1d14-f0c3-11f1-9bbd-7347ce762d59/w:1024/p:16x9/2026-12-05T153042Z-947168927-RC2R1PAXWEVM-RTRMADP-3-RUSSIA-PUTIN-ICEBREAKER.jpg",
-      "published_at": "2026-12-05T15:55:18+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Comboio da líder da oposição venezuelana María Corina Machado é alvo de pedradas e garrafadas",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/05/comboio-da-lider-da-oposicao-venezuelana-maria-corina-machado-e-alvo-de-pedradas-e-garrafadas.ghtml",
-      "summary": "     Comboio de María Corina Machado é atacado na Venezuela\nPedras, garrafas e outros objetos foram arremessados contra o comboio da líder da oposição venezuelana María Corina Machado neste sábado (5), enquanto a comitiva percorria o oeste da Venezuela.\nAparentemente, ninguém ficou ferido, e o combo...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/0iiRXHxmMDwEw0MMgmk_5sRQWXY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/Z/egsz5PSWymkzz3fdActA/2026-12-05t152240z-421035388-rc2p1palwqxr-rtrmadp-3-venezuela-politics.jpg",
-      "published_at": "2026-12-05T15:27:04+00:00",
-      "region": "América do Sul",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
-      "url": "https://www.bbc.com/portuguese/articles/cmlywdjn8j5wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Em poucos anos, a empresa fabricante de chips cresceu até se tornar uma das empresas de tecnologia mais importantes do mundo. A BBC detalha como tudo isso aconteceu.",
-      "source": "BBC News Brasil",
-      "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
-      "published_at": "2026-12-05T15:08:29+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Brasileira"
-    },
-    {
       "title": "França reduzirá pela metade vistos de turismo para russos em retaliação à guerra na Ucrânia",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/franca-reduzira-pela-metade-vistos-de-turismo-para-russos-em-retaliacao-a-guerra-na-ucrania.shtml",
       "summary": "A França reduzirá pela metade, a partir do ano que vem, o número de vistos de turismo concedidos a russos em comparação com 2025, na mais recente medida adotada em resposta à Guerra da Ucrânia, afirmou neste sábado (5) o ministro das Relações Exteriores, Jean-Noël Barrot.\nLeia mais (12/05/2026 - 11h...",
@@ -1044,50 +1220,6 @@
       "image": "https://f.i.uol.com.br/fotografia/2026/12/05/17964800046b141c040b62a_1796480004_3x2_rt.jpg",
       "published_at": "2026-12-05T14:52:00+00:00",
       "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Quem é Nidal Hasan, ex-major que deve ser o 1º militar fuzilado pelas Forças Armadas dos EUA desde 1945",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/05/quem-e-nidal-hasan-ex-major-que-deve-ser-o-1o-militar-fuzilado-pelas-forcas-armadas-dos-eua-desde-1945.ghtml",
-      "summary": "     Imagem de Hasan divulgada pelas autoridades em 2012\nBell County Sheriff's Office/Reuters\nA execução por fuzilamento de Nidal Hasan, ex-major do Exército americano que matou 13 soldados na base de Fort Hood, no Texas, em 2009, deve acontecer neste sábado (5/12), depois que a Suprema Corte dos Es...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/tTncKtRM4pnMKpHblmk5Zyb4JKQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/8/GuwTfaRU2PxvdKTABQQw/hora-1-limpo-20261009-0345-frame-200705.jpeg",
-      "published_at": "2026-12-05T14:14:35+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Canadense sobrevoa Cuba com cachorro e joga panfletos pedindo eleições livres",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/05/canadense-sobrevoa-cuba-com-cachorro-e-joga-panfletos-pedindo-eleicoes-livres-em-cuba.ghtml",
-      "summary": "     Piloto canadense despeja panfletos em Havana contra regime cubano\nUm canadense sobrevoou Cuba na manhã de sexta-feira (4) com seu cachorro e jogou panfletos sobre a cidade de Havana, que reivindicavam direitos como eleições livres e liberdade de expressão.\n🗒️Tem alguma sugestão de reportagem? E...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/ATloGSIZKgulg-mhsfibndKCuL8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/G/WUHktqQkC9hhpYEa6X8Q/foto-1200x800-preta.png",
-      "published_at": "2026-12-05T14:12:53+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Planalto anuncia Roger Waters na posse de Lula",
-      "url": "https://www.dw.com/pt-br/planalto-anuncia-roger-waters-na-posse-de-lula/a-80150170?maca=bra-rss-br-all-1030-xml-mrss",
-      "summary": "Fundador do Pink Floyd tocará de graça na cerimônia, diz o governo federal. Confederação Israelita do Brasil lamenta escolha do artista, seguidamente acusado de antissemitismo.",
-      "source": "Deutsche Welle",
-      "origin": "internacional",
-      "image": "https://static.dw.com/image/75662565_6.jpg",
-      "published_at": "2026-12-05T14:10:00+00:00",
-      "region": "América do Norte",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Por que o incêndio em centro nuclear russo preocupa especialistas",
-      "url": "https://www.dw.com/pt-br/por-que-o-incêndio-em-centro-nuclear-russo-preocupa-especialistas/a-80149704?maca=bra-rss-br-all-1030-xml-mrss",
-      "summary": "Explosão seguida de incêndio em local altamente protegido e comunicação incomumente rápida das autoridades deixam especialistas intrigados. Mas eles descartam comparações com Chernobyl.",
-      "source": "Deutsche Welle",
-      "origin": "internacional",
-      "image": "https://static.dw.com/image/80141736_6.jpg",
-      "published_at": "2026-12-05T13:35:00+00:00",
-      "region": "América do Norte",
       "theme": "Geopolítica e Segurança"
     },
     {
@@ -1102,28 +1234,6 @@
       "theme": "Política Internacional"
     },
     {
-      "title": "O Brasileirão perdeu a graça?",
-      "url": "https://www.dw.com/pt-br/o-brasileirão-perdeu-a-graça/a-80132076?maca=bra-rss-br-all-1030-xml-mrss",
-      "summary": "Hegemonia de Flamengo e Palmeiras aproxima Brasileirão da realidade das ligas europeias, dominadas por poucas equipes. Profissionalização de clubes e desigualdade financeira ajudam a explicar perda da imprevisibilidade.",
-      "source": "Deutsche Welle",
-      "origin": "internacional",
-      "image": "https://static.dw.com/image/72942660_6.jpg",
-      "published_at": "2026-12-05T12:52:00+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "De Billie Holiday a mecânicos e boxeador que não pagou imposto: a extensa lista de perdoados por Trump",
-      "url": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/05/de-billie-holiday-a-condenados-por-trafico-sonegacao-fiscal-e-crimes-ambientais-a-extensa-lista-de-perdoados-por-trump.ghtml",
-      "summary": "     A cantora Billie Holiday\nReprodução: TV Globo\nNo novo lote de 63 indultos e comutações de penas assinados pelo presidente Donald Trump, há condenados por tráfico de drogas, crimes ambientais e sonegadores fiscais. Com isso, ele passa a ser o presidente americano que mais concedeu perdões, depoi...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/Fz2L0yWyxaUUzIcXXeQX6_3LQso=/s.glbimg.com/jo/g1/f/original/2015/04/07/untitled-1_5.jpg",
-      "published_at": "2026-12-05T12:29:35+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Brasileira"
-    },
-    {
       "title": "Incêndio em túnel mata 26 pessoas na China; veja vídeos",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/incendio-em-tunel-mata-26-pessoas-na-china-veja-videos.shtml",
       "summary": "Um incêndio em um túnel de uma rodovia no leste da China matou 26 pessoas na noite de sexta-feira (4), segundo a imprensa estatal.\nLeia mais (12/05/2026 - 09h25)",
@@ -1135,26 +1245,37 @@
       "theme": "Direito Internacional e Instituições"
     },
     {
-      "title": "Pelotão, 70 testemunhas, mesma base militar: como será o 1º fuzilamento nos EUA desde a 2ª Guerra Mundial",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/05/pelotao-testemunhas-mesma-base-militar-como-sera-o-1o-fuzilamento-nos-eua-desde-a-2a-guerra-mundial.ghtml",
-      "summary": "     Imagem de Hasan divulgada pelas autoridades em 2012\nBell County Sheriff's Office/Reuters\nO Exército dos Estados Unidos se preparava neste sábado (5) para executar o ex-major Nidal Hasan, no primeiro fuzilamento da história dos EUA desde a Segunda Guerra Mundial. A execução está programada para ...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/J2ktclpF_zxoqE54YSrvskewi94=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/V/ZpbSHNSAA4K1B46X2eCg/2431ba60-c171-11f1-a64c-550be9e3c66b.jpg-1-.jpg",
-      "published_at": "2026-12-05T11:15:33+00:00",
-      "region": "América do Sul",
+      "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+      "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
+      "source": "UN News",
+      "origin": "internacional",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-indonesia-HIV.png/image560x340cropped.jpg",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "region": "América do Norte",
+      "theme": "Saúde"
+    },
+    {
+      "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+      "summary": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.",
+      "source": "UN News",
+      "origin": "internacional",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_UNICEF_Burundi_Refugees_Busuma_Children.jpg/image560x340cropped.jpg",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "region": "América do Norte",
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "IA está acelerando guerras, diz chefe da inteligência britânica",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/05/ia-esta-acelerando-guerras-diz-chefe-da-inteligencia-britanica.ghtml",
-      "summary": "     Chefe da inteligência britânica diz que IA está acelerando guerras\nA chefe do serviço de inteligência britânico MI6 alertou, neste sábado (5), para \"tempos difíceis pela frente\", afirmando que a Rússia tem intensificado suas operações na Europa e que a Inteligência Artificial está acelerando co...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/cT9Wz8Eedb0SrzKvijJZHxIkdow=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/8/c1EvQoQqAxGeg6qZmmpQ/globo-canal-4-20261112-2000-frame-104175.jpeg",
-      "published_at": "2026-12-05T11:02:33+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
+      "title": "‘Paralysed’ Security Council stalls UN chief election",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+      "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
+      "source": "UN News",
+      "origin": "internacional",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image560x340cropped.jpg",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "region": "Global",
+      "theme": "Política Internacional"
     },
     {
       "title": "Brasil precisa de um Ministério do Idoso ou do Cuidado? Como governo Lula deve enfrentar o desafio do envelhecimento",
@@ -1162,21 +1283,10 @@
       "summary": "Proposta de Lula abre debate sobre como organizar políticas para a população idosa sem comprometer a Política Nacional de Cuidados. Especialistas apontam desafios de orçamento e coordenação.",
       "source": "BBC News Brasil",
       "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fab5/live/6dda1f70-f099-11f1-99b6-a35a62fa4264.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2810/live/e47d4190-eea3-11f1-99a1-253766e7ad8b.jpg",
       "published_at": "2026-12-05T10:33:02+00:00",
       "region": "América do Sul",
       "theme": "Política Brasileira"
-    },
-    {
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
-      "published_at": "2026-12-05T10:04:08+00:00",
-      "region": "América do Norte",
-      "theme": "Saúde"
     },
     {
       "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
@@ -1212,28 +1322,6 @@
       "theme": "Política Internacional"
     },
     {
-      "title": "Agência para as migrações da ONU faz 75 anos e vive crise orçamentária no Brasil",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/agencia-para-as-migracoes-da-onu-faz-75-anos-e-vive-crise-orcamentaria-no-brasil.shtml",
-      "summary": "Criada no pós-Segunda Guerra Mundial, a OIM (Organização Internacional para as Migrações) completou 75 anos de existência neste sábado (5). O histórico trabalho celebrado, porém, vem com o peso das dificuldades orçamentárias, notadamente importantes no Brasil.\nLeia mais (12/05/2026 - 04h00)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2023/09/26/169575570565132db9045d1_1695755705_3x2_rt.jpg",
-      "published_at": "2026-12-05T07:00:00+00:00",
-      "region": "América do Sul",
-      "theme": "Comércio e Finanças"
-    },
-    {
-      "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
-      "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-      "summary": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Sudan-UN-SWAP-mfwb/05int-Sudan-UN-SWAP-mfwb-mediumSquareAt3X-v2.jpg",
-      "published_at": "2026-12-05T05:01:19+00:00",
-      "region": "África",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
       "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
       "summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
@@ -1245,70 +1333,15 @@
       "theme": "Outros / Multitemático"
     },
     {
-      "title": "Lula ameaça negociar sozinho, mas tratado Mercosul-China continua longe",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/lula-ameaca-romper-regra-do-mercosul-para-fazer-acordo-com-a-china.shtml",
-      "summary": "Em tom irritado, Lula bateu na mesa nesta sexta-feira (4) em Montevidéu e anunciou que o Brasil vai começar a negociar acordos comerciais sem os sócios do Mercosul. A ameaça mirava a Argentina de Javier Milei, que mandou ao Senado o acordo assinado com os Estados Unidos em fevereiro, e o Uruguai, qu...",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/04/17964245526b134368a9bde_1796424552_3x2_rt.jpg",
-      "published_at": "2026-12-05T02:00:00+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Reversão no fluxo migratório de venezuelanos ainda não se reflete no Brasil",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/reversao-no-fluxo-migratorio-de-venezuelanos-ainda-nao-se-reflete-no-brasil.shtml",
-      "summary": "A importante informação sobre mais venezuelanos estarem retornando ao seu país do que saindo dele após uma década de intenso êxodo ainda não se reflete no Brasil.\nLeia mais (12/04/2026 - 23h00)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/04/17964163316b13234ba2cdc_1796416331_3x2_rt.jpg",
-      "published_at": "2026-12-05T02:00:00+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+      "title": "STF forma maioria para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
       "url": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
       "summary": "Novas regras podem beneficiar ex-presidente e outros 454 condenados pela tentativa de golpe do 8 de janeiro. Se relatório de Alexandre de Moraes for acompanhado por mais um ministro, será formada maioria para chancelar lei criada pelo Congresso.",
       "source": "BBC News Brasil",
       "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/61cf/live/ee0cc190-eff7-11f1-94e8-f5fc2bd6120d.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5694/live/3aa19f80-f17e-11f1-99a1-253766e7ad8b.jpg",
       "published_at": "2026-12-05T01:49:33+00:00",
       "region": "América do Sul",
       "theme": "Política Brasileira"
-    },
-    {
-      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
-      "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-      "summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-05T00:49:20+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Caça americano cai no estreito de Hormuz; piloto está bem, diz Trump",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/caca-americano-cai-no-estreito-de-hormuz-piloto-esta-bem-diz-trump.shtml",
-      "summary": "Um caça F-16 caiu perto do estreito de Hormuz nesta sexta-feira (4), e o piloto foi resgatado por uma embarcação não tripulada americana, informou o jornal Wall Street Journal, citando pessoas a par do assunto.\nLeia mais (12/04/2026 - 20h51)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/04/17964281226b13515aa1047_1796428122_3x2_xl.jpg",
-      "published_at": "2026-12-04T23:51:00+00:00",
-      "region": "América do Sul",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
-      "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
-      "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
-      "summary": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://loremflickr.com/800/450/news?lock=576",
-      "published_at": "2026-12-04T20:17:51+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
     },
     {
       "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
@@ -1408,39 +1441,6 @@
       "published_at": "2026-12-03T19:34:41+00:00",
       "region": "América do Sul",
       "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
-      "summary": "Countries heading to next week’s&nbsp;UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.",
-      "source": "UN News",
-      "origin": "internacional",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image560x340cropped.jpg",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "region": "América do Norte",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-      "summary": "A five-year-old boy reportedly drowned in floodwater&nbsp;in Gaza&nbsp;as&nbsp;winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.&n...",
-      "source": "UN News",
-      "origin": "internacional",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_08.jpg/image560x340cropped.jpg",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "region": "Oriente Médio",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168924",
-      "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injured seafarers while disruptions to shipping have left thousands stranded in conflict-affected waters and shaken the trade that carries the world’s food and energy. At a high-level open debate ...",
-      "source": "UN News",
-      "origin": "internacional",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/16-04-2026-Unsplash-Malaysia-tanker.jpg/image560x340cropped.jpg",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
     },
     {
       "title": "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
