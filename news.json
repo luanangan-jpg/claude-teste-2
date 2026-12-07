@@ -1,8 +1,547 @@
 {
-  "last_updated": "2026-12-06T22:11:44.410441+00:00",
+  "last_updated": "2026-12-07T03:54:38.588620+00:00",
   "articles": [
     {
-      "title": "Opositor de Netanyahu, Gadi Eisenkot afirma ter conseguido acordo para formar novo governo em Israel",
+      "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+      "published_at": "2026-12-07T03:47:59+00:00",
+      "region": "América do Norte",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "Filha de Oswaldo Eustáquio é impedida de viajar à Espanha",
+      "url": "https://www.poder360.com.br/poder-justica/filha-de-oswaldo-eustaquio-e-impedida-de-viajar-a-espanha/",
+      "summary": "Segundo advogado, decisão não estava no sistema da Polícia Federal; Mariana está detida no aeroporto de Salvador, na Bahia, e perdeu o voo",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/12/foto_mariana_corte_3x2_wordpress.jpg",
+      "published_at": "2026-12-07T03:41:00+00:00",
+      "region": "América do Sul",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "US admits F-16 shot down by ‘friendly fire’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
+      "summary": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796614678.jpg?resize=1920%2C1080&quality=80",
+      "published_at": "2026-12-07T03:38:10+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+      "summary": "Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796613829.jpg?resize=1620%2C1080&quality=80",
+      "published_at": "2026-12-07T03:24:48+00:00",
+      "region": "Global",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+      "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
+      "summary": "Malaysia&#039;s Transport Ministry says the search will ⁠be conducted intermittently over a cumulative period of 60 days.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-03-03T105501Z_1295278144_RC28E6AF24J8_RTRMADP_3_MALAYSIA-AIRLINES-MH370-1796610383.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-07T03:15:58+00:00",
+      "region": "Global",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Death toll in central Nigeria village attacks rises to 98",
+      "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+      "summary": "Community leader says more bodies have been discovered in different locations following the attacks.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2022/04/WEB-NIGERIA-PLATEAU-STATE-1000X562.jpg?resize=1200%2C675",
+      "published_at": "2026-12-07T03:04:49+00:00",
+      "region": "África",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Indústria precisará qualificar 20,3 milhões até 2030, diz Senai",
+      "url": "https://www.poder360.com.br/poder-economia/industria-precisara-qualificar-203-milhoes-ate-2030-diz-senai/",
+      "summary": "Dos trabalhadores que precisarão de formação, 17,3 milhões já estão empregados; logística e transporte lideram a demanda",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/12/Senai-divulgacao-Victor-Hugo-Pessoa-Sistema-Fibra-1200x675.jpg",
+      "published_at": "2026-12-07T03:01:39+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "American detained by Israel, US Embassy refused to help",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
+      "summary": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796611227.jpg?resize=1920%2C1080&quality=80",
+      "published_at": "2026-12-07T02:42:51+00:00",
+      "region": "América do Norte",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Pakistan says huge car bomb used in mine attack, blames India",
+      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+      "summary": "Pakistani interior minister accuses India&#039;s intelligence agency of orchestrating the deadly assault.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T161919Z_1847440743_RC2F2PAECN2R_RTRMADP_3_PAKISTAN-SECURITY-MINE-1796604591.jpg?resize=1200%2C630",
+      "published_at": "2026-12-07T02:28:46+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Governador de Alagoas renuncia a um mês do fim do mandato",
+      "url": "https://www.poder360.com.br/poder-brasil/governador-de-alagoas-renuncia-a-um-mes-do-fim-do-mandato/",
+      "summary": "Paulo Dantas (MDB) é cotado para assumir vaga no Tribunal de Contas do Estado; governador eleito JHC toma posse em janeiro",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2022/10/paulo-dantas-alagoas-governador-2-out-2022-1.jpg",
+      "published_at": "2026-12-07T02:07:03+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "Pro-reunification opposition tops Northern Cyprus parliamentary election",
+      "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election",
+      "summary": "Northern Cyprus’s pro-reunification opposition won Sunday’s parliamentary election, near-complete results showed, boosting prospects for renewed talks with Greek Cypriots. The centre-left Republican Turkish Party took 25 of 50 seats with 40.3% of the vote, falling one short of a majority, a year aft...",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/fd310832-f1d4-11f1-8986-6f4f4903fd92/w:1024/p:16x9/aa577967b42db19629f973cfb27a21d1878f7467.jpg",
+      "published_at": "2026-12-07T02:05:38+00:00",
+      "region": "América do Norte",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Mulher reúne relatos e luta por justiça em casos de estupro na Guerra da Ucrânia",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/mulher-reune-relatos-e-luta-por-justica-em-casos-de-estupro-na-guerra-da-ucrania.shtml",
+      "summary": "Irina Dovhan, 64, é uma das mais proeminentes ativistas de direitos humanos da Ucrânia. Ela é cofundadora da Sema Ucrânia, uma organização sem fins lucrativos que incentiva sobreviventes de violência sexual em tempos de guerra a prestar depoimento às autoridades e a falar publicamente.\nLeia mais (12...",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/06/17965657476b156af399eab_1796565747_3x2_rt.jpg",
+      "published_at": "2026-12-07T02:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "O inimigo comum passou a ser o judeu, diz autora que se infiltrou na ultraesquerda da França",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-inimigo-comum-passou-a-ser-o-judeu-diz-autora-que-se-infiltrou-na-ultraesquerda-da-franca.shtml",
+      "summary": "Nora Bussigny, 31, não fala mais em público sem proteção policial. E não só na França: em Nova York, Toronto e Montreal, diz ela, houve ativistas tentando interromper suas apresentações.\nLeia mais (12/06/2026 - 23h00)",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/04/17964355876b136e839938f_1796435587_3x2_xl.jpg",
+      "published_at": "2026-12-07T02:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "Em Gaza, café é comprado em gramas, não quilos",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/bianca-santana/2026/12/em-gaza-cafe-e-comprado-em-gramas-nao-quilos.shtml",
+      "summary": "A cada xícara de café que tomei nesta semana, e foram muitas, pensei em Gaza. Por falta de espaço, deixei fora da coluna anterior uma passagem da introdução do livro \"Every Moment Is a Life: Gaza in the Time of Genocide\" (Cada momento é uma vida: Gaza em tempos de genocídio).\nLeia mais (12/06/2026 -...",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/06/17965750846b158f6cb01b8_1796575084_3x2_rt.jpg",
+      "published_at": "2026-12-07T02:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Paulo Dantas renuncia ao governo de Alagoas a um mês do fim do mandato",
+      "url": "https://www.cnnbrasil.com.br/politica/paulo-dantas-renuncia-ao-governo-de-alagoas-a-um-mes-do-fim-do-mandato/",
+      "summary": "Governador deixou o cargo, neste domingo (6), e o presidente da Assembleia Legislativa, Marcelo Victor, assume a gestão; Dantas enviou uma carta avisando da renúncia",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/06/WhatsApp-Image-2024-06-13-at-20.06.00.jpeg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-07T01:50:11+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "US government seeks oversight of AI cryptography work, Altman says",
+      "url": "https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman",
+      "summary": "OpenAI CEO Sam Altman said the US government wants to oversee leading artificial intelligence companies’ work on cryptography, including how algorithms are verified and who gets access to them. His remarks, in a podcast posted on Sunday, follow media reports that US intelligence officials have asked...",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/f62ebb06-f1d4-11f1-a26a-39135063a4e7/w:1024/p:16x9/824be0d477997869e100df911a2bc0741966365b.jpg",
+      "published_at": "2026-12-07T01:40:14+00:00",
+      "region": "América do Norte",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
+      "published_at": "2026-12-07T01:35:32+00:00",
+      "region": "Global",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "CCXP 26 encerra com “Avenida Brasil 2”, “Harry Potter” e anúncios para 2027",
+      "url": "https://www.cnnbrasil.com.br/pop/ccxp-26-encerra-com-avenida-brasil-2-harry-potter-e-anuncios-para-2027/",
+      "summary": "Evento de cultura geek aconteceu ao longo dos dias 3, 4, 5 e 6 de dezembro no São Paulo Expo, na zona sul da capital paulista; próxima edição da feira já tem data marcada",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/ultimo-dia-ccxp-26.png?w=1200&h=630&crop=1",
+      "published_at": "2026-12-07T01:32:42+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+      "published_at": "2026-12-07T01:32:32+00:00",
+      "region": "Oriente Médio",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "CCXP 26: série de “Harry Potter” terá cenas inéditas que não estão no livro",
+      "url": "https://www.cnnbrasil.com.br/pop/streaming/ccxp-26-serie-de-harry-potter-tera-cenas-ineditas-que-nao-estao-no-livro/",
+      "summary": "Os dois primeiros episódios do seriado ambientado no universo mágico estão previstos para serem lançados na HBO no dia 25 de dezembro às 5h (horário de Brasília)",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/harry-potter.png?w=1200&h=630&crop=1",
+      "published_at": "2026-12-07T01:30:40+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Fiscais da Fuvest acham óculos inteligente e celular escondido em banheiro",
+      "url": "https://www.cnnbrasil.com.br/educacao/fiscais-da-fuvest-acham-oculos-inteligente-e-celular-escondido-em-banheiro/",
+      "summary": "Segunda fase registrou abstenção de 6,5%, número superior ao percentual do ano anterior; pelo menos três alunos foram flagrados com equipamentos eletrônicos",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/fuvest-redacao.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-07T01:27:29+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Eisenkot wants to be different from Netanyahu",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+      "summary": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796606659.jpg?resize=1920%2C1080&quality=80",
+      "published_at": "2026-12-07T01:24:56+00:00",
+      "region": "Oriente Médio",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Context as Eisenkot says he has formed a new government in Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+      "summary": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu&#039;s rule.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796606452.jpg?resize=1620%2C1080&quality=80",
+      "published_at": "2026-12-07T01:22:26+00:00",
+      "region": "Oriente Médio",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Palmeiras vence Copa do Brasil e leva R$ 96 mi em premiações acumuladas",
+      "url": "https://www.poder360.com.br/poder-sportsmkt/palmeiras-vence-copa-do-brasil-e-leva-premio-milionario/",
+      "summary": "Clube paulista venceu o Grêmio por 2 a 1 no Mané Garrincha, em Brasília; só pela conquista do título, receberá R$ 78 milhões",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/12/4949972714160591518-1200x675.jpg",
+      "published_at": "2026-12-07T01:16:08+00:00",
+      "region": "América do Sul",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "EUA admitem que caça derrubado no Irã foi alvejado por engano por forças americanas",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-admitem-que-caca-derrubado-no-ira-foi-alvejado-por-engano-por-forcas-americanas.shtml",
+      "summary": "As Forças Armadas dos Estados Unidos informaram neste domingo (6) que um de seus caças F-16, derrubado perto do Irã há dois dias, provavelmente foi alvejado por engano pelas próprias forças.\nLeia mais (12/06/2026 - 22h15)",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/06/17965990736b15ed214bc80_1796599073_3x2_rt.jpg",
+      "published_at": "2026-12-07T01:15:00+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "Mulheres afegãs protestam em SP contra segregação imposta pelo Talibã",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/ativistas-afegas-protestam-em-sao-paulo-contra-apartheid-de-genero/",
+      "summary": "Manifestação no Masp reúne petição com mais de 170 mil assinaturas para pressionar por posicionamento do governo brasileiro",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/mulheres-lutam-afganistao-e1796605903296.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-07T01:12:35+00:00",
+      "region": "América do Sul",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Morre Marlyne Barrett, atriz da série “Chicago Med”, aos 48 anos",
+      "url": "https://www.poder360.com.br/poder-gente/morre-marlyne-barrett-atriz-da-serie-chicago-med-aos-48-anos/",
+      "summary": "Artista morreu depois de enfrentar uma doença não revelada; familiares afirmam que a morte não tem relação com o câncer diagnosticado em 2022",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/12/marlyne-barret-1200x675.jpg",
+      "published_at": "2026-12-07T01:00:36+00:00",
+      "region": "América do Sul",
+      "theme": "Saúde"
+    },
+    {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+      "published_at": "2026-12-07T00:45:21+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Novorizontino confirma jogos no Jorjão durante campanha na Série A de 2027",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/novorizontino-confirma-jogos-no-jorjao-durante-campanha-na-serie-a-de-2027/",
+      "summary": "Durante entrevista ao CNN Esportes S/A deste domingo (6), executivo de futebol descartou qualquer possibilidade de o Novorizontino mandar jogos na capital paulista",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/09/Jorge-Ismael-de-Biasi-e1736953529464.jpg?w=904&h=507&crop=1",
+      "published_at": "2026-12-07T00:45:12+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "Paulinho, do Palmeiras, confirma que está fora da Copa Intercontinental",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/paulinho-do-palmeiras-confirma-que-esta-fora-da-copa-intercontinental/",
+      "summary": "Atacante revelou que decisão de voltar apenas em 2027 foi acertada com médicos do Verdão",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/paulinho_palmeiras-e1796603150850.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-07T00:32:12+00:00",
+      "region": "América do Sul",
+      "theme": "Saúde"
+    },
+    {
+      "title": "9 momentos da cultura pop que definiram 2026",
+      "url": "https://www.bbc.com/portuguese/articles/cq5y1w51exn9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Repórter de entretenimento da BBC News seleciona alguns dos momentos que viralizaram e marcaram os últimos 12 meses.",
+      "source": "BBC News Brasil",
+      "origin": "brasil",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af4d/live/c8299b10-d9f9-11f1-84c1-dbcae60402d7.jpg",
+      "published_at": "2026-12-07T00:28:03+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "River Plate goleia o Independiente por 6 a 1 e vai à final do Argentino",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/river-plate-goleia-o-independiente-por-6-a-1-e-vai-a-final-do-argentino/",
+      "summary": "MIllonarios mantiveram vivo o sonho de disputar a Copa Libertadores em 2027",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/angel_correa_river-e1796602133341.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-07T00:17:21+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Novorizontino aposta em manutenção de Enderson para evitar “efeito ioiô”",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/novorizontino-aposta-em-manutencao-de-enderson-para-evitar-efeito-ioio/",
+      "summary": "Em entrevista ao CNN Esportes S/A deste domingo (6), executivo de futebol do clube paulista explicou os motivos para manter Enderson Moreira no comando da equipe",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/enderson-moreira-novorizontino-e1796074733608.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-07T00:15:31+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "Pan Am planeja voltar a operar em 2027 com só um avião e voos fretados",
+      "url": "https://www.poder360.com.br/poder-infra/pan-am-planeja-voltar-a-operar-em-2027-com-so-um-aviao-e-voos-fretados/",
+      "summary": "Companhia aérea que encerrou suas atividades há 35 anos solicita autorização ao governo dos EUA para realizar voos fretados domésticos e internacionais",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/07/Clipper-Endeavor.jpg",
+      "published_at": "2026-12-07T00:00:37+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Prefeitura de São Luís pede extinção de ação contra estátua da Havan",
+      "url": "https://www.poder360.com.br/poder-justica/prefeitura-de-sao-luis-pede-extincao-de-acao-contra-estatua-da-havan/",
+      "summary": "Governador eleito do Maranhão, Eduardo Braide (PSD), defendeu a empresa depois de empresário dizer que iria fechar a loja na capital",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/12/Havan_Sao_Luis_MA-1-1200x675.jpg",
+      "published_at": "2026-12-06T23:49:05+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "6 fatos sobre Gadi Eisenkot, ex-general que pode tirar Netanyahu do poder em Israel",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/6-fatos-sobre-gadi-eisenkot-ex-general-que-pode-tirar-netanyahu-do-poder-em-israel.ghtml",
+      "summary": "     Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder\nGadi Eisenkot, de 66 anos, anunciou neste domingo (6) que conseguiu formar uma coalizão de governo e comunicou o resultado ao presidente de Israel, Isaac Herzog.\n✅ Siga o canal de notícias internacionais do g...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/d2cTS2sTYgXYXkNYS3-UkV6rnlo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/b/RgvbzCSoedNd42lW4zEA/2026-11-07t195302z-326741202-rc2zboa2w47e-rtrmadp-3-israel-election.jpg",
+      "published_at": "2026-12-06T23:40:22+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Após risco de deslizamento, prefeitura entrega obra em encosta na Rocinha",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/apos-risco-de-deslizamento-prefeitura-entrega-obra-em-encosta-na-rocinha/",
+      "summary": "Intervenção na comunidade custou quase quatro milhões de reais; segundo gestão municipal reforma pode beneficiar cerca de mil moradores",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/enconsta.jpeg?w=1051&h=592&crop=1",
+      "published_at": "2026-12-06T23:38:35+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/06int-eisenkot-ledeall/06int-eisenkot-ledeall-mediumSquareAt3X-v2.jpg",
+      "published_at": "2026-12-06T23:34:57+00:00",
+      "region": "Oriente Médio",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Netanyahu diz que governo de Eisenkot é controlado por “inimigos do Estado”",
+      "url": "https://www.cnnbrasil.com.br/internacional/netanyahu-diz-que-governo-de-eisenkot-e-controlado-por-inimigos-do-estado/",
+      "summary": "Bloco liderado por Eisenkot busca aprovação no Knesset em votação decisiva agendada para os próximos dias",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Primeiro-ministro-de-Israel-Benjamin-Netanyahu-em-pronunciamento.jpg?w=960&h=540&crop=1",
+      "published_at": "2026-12-06T23:34:10+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Apoio de partidos árabes pode tirar Netanyahu do poder, diz especialista",
+      "url": "https://www.cnnbrasil.com.br/internacional/apoio-de-partidos-arabes-pode-tirar-netanyahu-do-poder-diz-especialista/",
+      "summary": "Eisenkot anuncia formação de novo governo em Israel; Vitelio Brustolin explica como partidos árabes podem garantir maioria parlamentar",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2025binary_LYNXMPEL9P0C0-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "published_at": "2026-12-06T23:24:28+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Etapa da Fórmula Truck é cancelada no RS após tempestade ‘varrer’ autódromo",
+      "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/etapa-da-formula-truck-e-cancelada-no-rs-apos-tempestade-varrer-autodromo/",
+      "summary": "Ventos fortes arrancaram estruturas no local, ainda não informações sobre estado de saúde dos feridos; Defesa Civil fez alerta de fortes chuvas e granizo após início da etapa",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/truck-formula-e1796597522181.jpeg?w=1020&h=630&crop=1",
+      "published_at": "2026-12-06T23:23:28+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Renato Gaúcho após vice da Copa do Brasil: “Quero jogar meu futevôlei”",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/renato-gaucho-apos-vice-da-copa-do-brasil-quero-jogar-meu-futevolei/",
+      "summary": "Técnico afirmou que aproveitará férias antes de definir uma possível renovação de contrato, mas confirmou diálogo com a diretoria do GrÊmio para 2027",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-gremio-e1796598819605.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-06T23:16:40+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "summary": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06INT-ukraine-commander-plgw/06INT-ukraine-commander-plgw-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-06T23:09:18+00:00",
+      "region": "América do Norte",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Republicanos mudam postura e avaliam impor limites a Trump",
+      "url": "https://www.cnnbrasil.com.br/internacional/republicanos-mudam-postura-e-avaliam-impor-limites-a-trump/",
+      "summary": "Mudança ocorre após eleições de meio de mandato revelarem a insatisfação do público americano com o conflito no Irã",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM020H8-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "published_at": "2026-12-06T23:07:19+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+      "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-06T23:01:32+00:00",
+      "region": "Global",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Eisenkot reúne frente heterogênea e terá de fazer renúncias para liderar Israel",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eisenkot-reune-frente-heterogenea-e-tera-de-fazer-renuncias-para-liderar-israel.shtml",
+      "summary": "Um governo de mudança deverá tomar posse em Israel cercado por expectativas. Gadi Eisenkot, ex-chefe do Estado-Maior das Forças Armadas, deverá ser o primeiro judeu de origem não europeia a liderar o país.\nLeia mais (12/06/2026 - 20h01)",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/06/17965971086b15e5745785c_1796597108_3x2_rt.jpg",
+      "published_at": "2026-12-06T23:01:00+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Aumento de preço do cigarro pode favorecer produto clandestino, diz AGU",
+      "url": "https://www.poder360.com.br/poder-justica/aumento-de-preco-do-cigarro-pode-favorecer-produto-clandestino-diz-agu/",
+      "summary": "Órgão defendeu no STF a rejeição de ação do PRD que questiona a política de preços mínimos do tabaco no Brasil",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/11/cigarro-agencia-sp-1200x675.jpg",
+      "published_at": "2026-12-06T22:41:10+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Palmeiras derrota Grêmio e fatura pentacampeonato na Copa do Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil",
+      "summary": "\n                    \n\t\t\t\tO Palmeiras conquistou o pentacampeonato da Copa do Brasil neste domingo (6), após vencer o Grêmio por 2 a 1, diante de 67 mil torcedores que lotaram o Estádio Mané Garrincha, em Brasília, na primeira final única da história do torneio. O Verdão construiu o placar no primei...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-06T22:40:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Conheça os problemas de saúde enfrentados por Lula, de 81 anos",
+      "url": "https://www.poder360.com.br/poder-governo/conheca-os-problemas-de-saude-enfrentados-por-lula-de-81-anos/",
+      "summary": "Mais velho a ocupar o Planalto, petista retirou lesão no braço e fez cirurgia nas pálpebras; histórico inclui câncer e covid-19",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/12/capa-saude-lula-5-dez-2026-1-1200x675.jpg",
+      "published_at": "2026-12-06T22:38:16+00:00",
+      "region": "América do Sul",
+      "theme": "Saúde"
+    },
+    {
+      "title": "Eisenkot anuncia que está preparado para formar novo governo em Israel e substituir Netanyahu como premiê",
       "url": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
       "summary": "Anúncio foi feito horas antes do fim do prazo de 28 dias para que Eisenkot conseguisse formar uma coalizão e se tornar primeiro-ministro. Seu governo ainda precisará passar por uma votação no Parlamento, o Knesset.",
       "source": "BBC News Brasil",
@@ -35,48 +574,15 @@
       "theme": "Política Brasileira"
     },
     {
-      "title": "Socialistas de Nova York defendem sucessor de esquerda para Schumer",
-      "url": "https://www.cnnbrasil.com.br/internacional/socialistas-de-nova-york-defendem-sucessor-de-esquerda-para-schumer/",
-      "summary": "Grupo DSA, Democratas Socialistas da América, declara que o estado e o país estão prontos para eleger governantes democratas socialistas",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/10/chuck-schumer.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T21:53:45+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel",
-      "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
-      "summary": "After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.",
-      "source": "The New York Times",
+      "title": "Twenty-five years of repression through the lens of exile",
+      "url": "https://www.france24.com/en/video/20261206-twenty-five-years-of-repression-through-the-lens-of-exile",
+      "summary": "Russia’s war in Ukraine since the full invasion in 2022 continues to be waged, as another anniversary looms. Coverage continues to be possible thanks to a network of correspondents, and from the news we receive from outside. But stories from within are more difficult to gain. What is seen and not se...",
+      "source": "France 24",
       "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06israel-blog-promo-3PM/06israel-blog-header-01-pbfq-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-06T21:53:24+00:00",
-      "region": "Oriente Médio",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Milei diz que Lula “abraçou” os que puseram duas bombas na Argentina",
-      "url": "https://www.poder360.com.br/poder-internacional/milei-diz-que-lula-abracou-os-que-puseram-duas-bombas-na-argentina/",
-      "summary": "Presidente do Brasil se reuniu com Masoud Pezeshkian, do Irã, país apontado pela Justiça argentina como responsável por 2 atentados em Buenos Aires na década de 1990",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2023/11/javier-milei-28-ago.jpg",
-      "published_at": "2026-12-06T21:53:20+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Zagueiro do Grêmio reclama de pênalti marcado para Palmeiras: “Me empurrou”",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/zagueiro-do-gremio-reclama-de-penalti-marcado-para-palmeiras-me-empurrou/",
-      "summary": "Wallace cometeu o pênalti no primeiro tempo, convertido por Flaco López, mas também marcou o gol que reacendeu a esperança gremista na reta final",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/wallace-palmeiras-gremio-.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T21:50:44+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
+      "image": "https://s.france24.com/media/display/0b3ea274-f1bf-11f1-badf-6f4f4903fd92/w:1024/p:16x9/capture-b8340fff.jpg",
+      "published_at": "2026-12-06T21:58:58+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
     },
     {
       "title": "Hezbollah supporters block Beirut airport route amid government clashes",
@@ -84,98 +590,10 @@
       "summary": "Hezbollah supporters obstructed routes to Lebanon's only international airport on Sunday in a sixth day of protests after authorities referred 13 people accused of smuggling explosives for the Iran-backed group to the Judicial Council – a court that deals with national security cases. President Jose...",
       "source": "France 24",
       "origin": "internacional",
-      "image": "https://s.france24.com/media/display/4d62bf2e-f1be-11f1-8f45-7347ce762d59/w:1024/p:16x9/AP26340582316203.jpg",
+      "image": "https://s.france24.com/media/display/3b7a4584-f1dc-11f1-bd2e-39135063a4e7/w:1024/p:16x9/9aa657d7bb2f1ef85506ca5146d24fb7f70961e7.jpg",
       "published_at": "2026-12-06T21:46:25+00:00",
       "region": "América do Norte",
       "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "Decisão do STF sobre dosimetria indica deferência ao Congresso, diz jurista",
-      "url": "https://www.cnnbrasil.com.br/politica/decisao-do-stf-sobre-dosimetria-indica-deferencia-ao-congresso-diz-jurista/",
-      "summary": "Flávio Dino acompanhou Alexandre de Moraes com ressalvas; especialista explica o que a decisão representa para o sistema jurídico",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/Plenario-do-STF.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T21:39:47+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Flamengo x Palmeiras: veja data da Supercopa do Brasil 2027",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/supercopa-do-brasil/flamengo-x-palmeiras-veja-data-da-supercopa-do-brasil-2027/",
-      "summary": "Campeão da Copa do Brasil de 2026 ao bater o Grêmio em Brasília, Palmeiras disputará o título com o rival carioca em janeiro de 2027",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/02/Supercopa-2026-e1769963914593.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T21:36:45+00:00",
-      "region": "América do Sul",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
-      "title": "Palmeiras 2 x 1 Grêmio: veja como foi a final da Copa do Brasil",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/palmeiras-2-x-1-gremio-veja-como-foi-a-final-da-copa-do-brasil/",
-      "summary": "Time comandado por Abel Ferreira abriu 2 a 0 no primeiro tempo com Flaco López e Jhon Arias, viu Grêmio diminuir com Wallace, mas segurou o placar e ficou com o título",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2308574658-e1796592409544.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T21:28:32+00:00",
-      "region": "América do Sul",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
-      "title": "Carlos Vinicius se despede do Grêmio após vice da Copa do Brasil",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/carlos-vinicius-se-despede-do-gremio-apos-vice-da-copa-do-brasil/",
-      "summary": "Camisa 95 termina temporada de 2026 como artilheiro tricolor e chega ao clube carioca com contrato até 2029",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2308036438-e1796592337941.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T21:26:17+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Palmeiras de Abel repete campanha vitoriosa do primeiro ano do técnico",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/palmeiras-de-abel-repete-campanha-vitoriosa-do-primeiro-ano-do-tecnico/",
-      "summary": "Verdão levantou a quinta taça da Copa do Brasil e conquistou o tetra da Libertadores em 2026, reeditando feito de 2020 sob Abel Ferreira",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/abel-ferreira-palmeiras-gremio-copa-do-brasil-e1796588739689.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T21:24:31+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
-      "summary": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b15c4cb3ee1d-1796588747.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-06T21:19:03+00:00",
-      "region": "América do Norte",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Palmeiras fatura prêmio milionário com título da Copa do Brasil; veja",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-fatura-premio-milionario-com-titulo-da-copa-do-brasil-veja/",
-      "summary": "Time comandado por Abel Ferreira foi superior durante a maior parte do jogo disputado no Mané Garrincha e garantiu o pentacampeonato na competição",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2308572440-e1796591772467.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T21:18:31+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Five children killed as landslide buries family home in Ecuador",
-      "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
-      "summary": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26340720256799-1796587622.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-06T21:17:08+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
     },
     {
       "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
@@ -200,28 +618,6 @@
       "theme": "Cultura, Mídia e Sociedade"
     },
     {
-      "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
-      "summary": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796592787.jpg?resize=1920%2C1014&quality=80",
-      "published_at": "2026-12-06T21:14:16+00:00",
-      "region": "América do Norte",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Derrota na Copa do Brasil leva Renato Gaúcho ao sétimo vice pelo Grêmio",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/derrota-na-copa-do-brasil-leva-renato-gaucho-ao-setimo-vice-pelo-gremio/",
-      "summary": "Grêmio foi dominado durante toda a partida e perdeu para o Palmeiras, deixando escapar a oportunidade de se tornar o maior campeão da história da Copa do Brasil",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-final-copa-do-brasil-e1796590177364.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T21:11:00+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "Le Pen se aproxima de Meloni e propõe reforma conservadora na União Europeia",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/le-pen-se-aproxima-de-meloni-e-propoe-guinada-a-direita-na-uniao-europeia.shtml",
       "summary": "A francesa Marine Le Pen, candidata da ultradireita à Presidência da França, participou, neste domingo (6), em Roma, de um tradicional evento do partido da primeira-ministra italiana, Giorgia Meloni, com quem manteve uma relação fria nos últimos anos. Le Pen criticou a União Europeia e defendeu a re...",
@@ -233,17 +629,6 @@
       "theme": "Comércio e Finanças"
     },
     {
-      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-      "summary": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil&#039;s democracy, despite Lula&#039;s opposition.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15adefd855-1796582895.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-06T21:07:38+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
       "title": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
       "url": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
       "summary": "El exjefe del Estado Mayor comunica al presidente, horas antes de concluir el plazo, la formación de un Ejecutivo en minoría “de emergencia”. Cuenta con el apoyo árabe para la investidura y buscará “ampliarlo desde una posición de estabilidad y fuerza”",
@@ -253,39 +638,6 @@
       "published_at": "2026-12-06T21:06:12+00:00",
       "region": "América do Norte",
       "theme": "Política Internacional"
-    },
-    {
-      "title": "Eisenkot announces new government in Israel",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-      "summary": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/clean-wide-1796590919.jpg?resize=1200%2C675",
-      "published_at": "2026-12-06T21:05:56+00:00",
-      "region": "Oriente Médio",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Palmeiras sofre no fim, mas vence Grêmio e é campeão da Copa do Brasil",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/palmeiras-sofre-no-fim-mas-vence-gremio-e-e-campeao-da-copa-do-brasil/",
-      "summary": "Time comandado por Abel Ferreira abriu 2 a 0 no primeiro tempo com Flaco López e Jhon Arias, mas viu Grêmio diminuir com Wallace; com o título, Palmeiras é pentacampeão da competição",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2308573877-e1796587343580.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T21:05:23+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Abel chega a 13 títulos pelo Palmeiras após Copa do Brasil; veja lista",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/abel-chega-a-13-titulos-pelo-palmeiras-apos-copa-do-brasil-veja-lista/",
-      "summary": "Técnico português saiu vencedor contra o Grêmio neste domingo (6) e conquistou o pentacampeonato da competição para o clube paulista",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/abel-ferreira-palmeiras-gremio-copa-do-brasil-e1796588739689.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T21:05:16+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
     },
     {
       "title": "Governo discute neste domingo ações contra queimadas",
@@ -310,59 +662,15 @@
       "theme": "Cultura, Mídia e Sociedade"
     },
     {
-      "title": "Presidente do BB diz que banco melhorará resultados até 1º tri de 2027",
-      "url": "https://www.poder360.com.br/poder-economia/presidente-do-bb-diz-que-banco-melhorara-resultados-ate-1o-tri-de-2027/",
-      "summary": "Estatal registrou queda de 66,5% no lucro do 3º trimestre; Tarciana Medeiros projeta um ano de cautela em 2027 e retomada do crescimento em 2028",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2025/12/tarciana-medeiros-bb.jpg",
-      "published_at": "2026-12-06T20:58:27+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Flaco alcança marca inédita e iguala melhor temporada pelo Palmeiras",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/flaco-alcanca-marca-inedita-e-iguala-melhor-temporada-pelo-palmeiras/",
-      "summary": "Atacante palmeirense chega a 25 gols no ano, repetindo feito de 2025. Ele ainda pode superar a marca com a disputa da Copa Intercontinental da Fifa",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2308573877-e1796587343580.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T20:53:28+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Dublador de “Vampire Diaries” e “Peaky Blinders” anuncia afastamento",
-      "url": "https://www.cnnbrasil.com.br/pop/streaming/dublador-de-vampire-diaries-e-peaky-blinders-anuncia-afastamento/",
-      "summary": "Conhecido por dublar personagens como Damon Salvatore, Harry Osborn e Thomas Shelby, ele explicou motivos para tomar decisão",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/clecio-souto-dublador.png?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T20:51:56+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
       "title": "Oposicionista anuncia acordo para formar governo minoritário em Israel",
       "url": "https://www.dw.com/pt-br/oposicionista-anuncia-acordo-para-formar-governo-minoritário-em-israel/a-80154110?maca=bra-rss-br-all-1030-xml-mrss",
       "summary": "Gadi Eisenkot promete ampliar base caso assuma o poder, após semanas de negociações com todo o espectro político. Se obtiver aprovação do Parlamento, ele tirará Benjamin Netanyahu do poder.",
       "source": "Deutsche Welle",
       "origin": "internacional",
-      "image": "https://loremflickr.com/800/450/politics?lock=954",
+      "image": "https://loremflickr.com/800/450/politics?lock=491",
       "published_at": "2026-12-06T20:48:00+00:00",
       "region": "Oriente Médio",
       "theme": "Política Internacional"
-    },
-    {
-      "title": "Investigação confirma fogo amigo em incidente com caça F-16 dos EUA no Irã",
-      "url": "https://www.cnnbrasil.com.br/internacional/investigacao-confirma-fogo-amigo-em-incidente-com-caca-f-16-dos-eua-no-ira/",
-      "summary": "Avaliação preliminar aponta falha na identificação do alvo em ambiente dinâmico no Oriente Médio; aeronave caiu em uma região próxima ao Estreito de Ormuz na sexta (4)",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/04/GettyImages-458614557-e1713906569535.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T20:47:59+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
     },
     {
       "title": "BB alcança resultado histórico em avaliação socioambiental",
@@ -376,17 +684,6 @@
       "theme": "Meio Ambiente e Clima"
     },
     {
-      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-      "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-06T20:37:49+00:00",
-      "region": "Global",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "Thousands take to Mexico's streets to protest electoral rules",
       "url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
       "summary": "Thousands marched Sunday in Mexico City and nationwide demanding the appointment of an independent electoral authority ahead of Mexico's pivotal legislative elections, scheduled for June 2027. The tensions follow corruption allegations and accusations that current rules favour the ruling party, More...",
@@ -396,39 +693,6 @@
       "published_at": "2026-12-06T20:35:09+00:00",
       "region": "América do Norte",
       "theme": "Política Internacional"
-    },
-    {
-      "title": "Weverton critica pênalti marcado para o Palmeiras contra o Grêmio",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/weverton-critica-penalti-marcado-para-o-palmeiras-contra-o-gremio/",
-      "summary": "Goleiro do Imortal afirma que zagueiro Wallace foi empurrado",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/55540085399_1044fc9cce_k-e1791806525782.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-06T20:26:07+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "How Myanmar was finally held accountable for genocide",
-      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
-      "summary": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796588705.jpg?resize=1920%2C1080&quality=80",
-      "published_at": "2026-12-06T20:25:29+00:00",
-      "region": "Global",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Houthi drone strikes iconic Riyadh tower",
-      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
-      "summary": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23005560694589-1796573537_328499-1796582875.jpg?resize=1200%2C630&quality=80",
-      "published_at": "2026-12-06T20:24:16+00:00",
-      "region": "Global",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
     },
     {
       "title": "Exército israelense mata líder da ala armada do Hamas em Gaza",
@@ -453,17 +717,6 @@
       "theme": "Política Internacional"
     },
     {
-      "title": "Ricardo Nunes diz que “seria uma honra ser governador de São Paulo”",
-      "url": "https://www.poder360.com.br/poder-brasil/ricardo-nunes-diz-que-seria-uma-honra-ser-governador-de-sao-paulo/",
-      "summary": "Prefeito da capital paulista não pode se candidatar à reeleição municipal em 2028; disse que sucessão no Estado cabe a Tarcísio decidir",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2025/01/ricardo-nunes-discurso-posse-1jan2025-1.png",
-      "published_at": "2026-12-06T20:03:01+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
       "title": "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
       "url": "https://www.france24.com/en/video/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
       "summary": "French presidential frontrunner Marine Le Pen is the headline draw of a political festival this weekend that was founded by Georgia Meloni, Italy’s prime minister. It’s the first meeting between the two right wing nationalist leaders in a decade. Both have elections next year, so why now, why here, ...",
@@ -473,17 +726,6 @@
       "published_at": "2026-12-06T19:57:33+00:00",
       "region": "Global",
       "theme": "Política Internacional"
-    },
-    {
-      "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
-      "summary": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1796586592.jpg?resize=1920%2C1080&quality=80",
-      "published_at": "2026-12-06T19:50:15+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
     },
     {
       "title": "O que pode mudar para imigrantes na Espanha com vitória da direita nas eleições",
@@ -510,7 +752,7 @@
     {
       "title": "Gadi Eisenkot anuncia novo governo em Israel e sinaliza fim da era Netanyahu",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/gadi-eisenkot-anuncia-novo-governo-em-israel-e-sinaliza-fim-da-era-netanyahu.shtml",
-      "summary": "O ex-chefe das Forças Armadas de Israel Gadi Eisenkot disse ao presidente do país, Isaac Herzog, ter conseguido formar um novo governo, mais de um mês após as eleições gerais que deixaram o primeiro-ministro Binyamin Netanyahu sem maioria parlamentar. O anúncio pode encaminhar a saída do atual premi...",
+      "summary": "O ex-chefe das Forças Armadas de Israel Gadi Eisenkot disse ao presidente do país, Isaac Herzog, ter conseguido o apoio necessário para formar um novo governo, mais de um mês após a eleição que deixou o primeiro-ministro Binyamin Netanyahu sem maioria parlamentar. O anúncio pode encaminhar a saída d...",
       "source": "Folha de S.Paulo - Mundo",
       "origin": "brasil",
       "image": "https://f.i.uol.com.br/fotografia/2026/12/01/17961743746b0f7226b5500_1796174374_3x2_rt.jpg",
@@ -524,7 +766,7 @@
       "summary": "",
       "source": "France 24",
       "origin": "internacional",
-      "image": "https://loremflickr.com/800/450/politics?lock=954",
+      "image": "https://loremflickr.com/800/450/politics?lock=491",
       "published_at": "2026-12-06T19:28:32+00:00",
       "region": "Oriente Médio",
       "theme": "Política Internacional"
@@ -539,17 +781,6 @@
       "published_at": "2026-12-06T19:26:49+00:00",
       "region": "América do Sul",
       "theme": "Política Internacional"
-    },
-    {
-      "title": "Lula desdenha Grêmio e diz que vencer time gaúcho “não é muita coisa”",
-      "url": "https://www.poder360.com.br/poder-sportsmkt/lula-desdenha-gremio-e-diz-que-vencer-time-gaucho-nao-e-muita-coisa/",
-      "summary": "Grêmio enfrenta o Palmeiras neste domingo (6.dez) no Estádio Mané Garrincha, em Brasília, pela final da Copa do Brasil",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/lula-live-ministerio-seguranca-publica-06-dez-2026-3-1200x675.jpg",
-      "published_at": "2026-12-06T19:21:55+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
     },
     {
       "title": "Irã permite às mulheres obter habilitação para motocicletas",
@@ -596,28 +827,6 @@
       "theme": "Comércio e Finanças"
     },
     {
-      "title": "Gambian president wins third term in tight election",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg",
-      "published_at": "2026-12-06T18:53:33+00:00",
-      "region": "América do Norte",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Sem citar nomes, Flávio cobra “traíras” e “ingratos” nas redes sociais",
-      "url": "https://www.poder360.com.br/poder-eleicoes/sem-citar-nomes-flavio-cobra-trairas-e-ingratos-nas-redes-sociais/",
-      "summary": "Ex-candidato à Presidência está nos EUA desde 28 de outubro, quando perdeu o 2º turno; publicação se dá durante a atritos entre a família Bolsonaro e líderes da direita",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/flavio-bolsonaro-live-3.dez_.2026-1200x675.jpg",
-      "published_at": "2026-12-06T18:47:35+00:00",
-      "region": "América do Sul",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
       "title": "Por que uma 'mentalidade de fluxo' seria a chave para a felicidade — e como destravá-la",
       "url": "https://www.bbc.com/portuguese/articles/c5n4ed7ddw7lo?at_medium=RSS&at_campaign=rss",
       "summary": "As pessoas que atingem este intenso estado de concentração costumam ter maior sensação de bem-estar e menos depressão. Por isso, ele já foi descrito como o \"segredo da felicidade\".",
@@ -651,17 +860,6 @@
       "theme": "Comércio e Finanças"
     },
     {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
-      "published_at": "2026-12-06T18:02:44+00:00",
-      "region": "Global",
-      "theme": "Política Internacional"
-    },
-    {
       "title": "Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/06/lider-democrata-no-senado-dos-eua-chuck-schumer-vai-se-aposentar-em-2028.ghtml",
       "summary": "     O líder democrata do Senado dos EUA, Chuck Schumer, anunciou sua aposentadoria para 2028, em uma coletiva de imprensa em Nova York\nAngelina Katsanis / REUTERS\nO senador americano Chuck Schumer, democrata de Nova York, anunciou neste domingo (6) que não disputará a reeleição em 2028, encerrando ...",
@@ -691,17 +889,6 @@
       "origin": "brasil",
       "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
       "published_at": "2026-12-06T17:50:00+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Lula diz estar livre de câncer de pele após retirar 5 manchas",
-      "url": "https://www.poder360.com.br/poder-governo/lula-diz-estar-livre-de-cancer-de-pele-apos-retirar-5-manchas/",
-      "summary": "Presidente afirmou que lesões foram removidas em procedimento realizado no sábado (5.dez) e recomendou cuidados com a exposição ao sol",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/63BAD5EF-BBA0-4878-9569-56C7AB6D777E-1200x675.png",
-      "published_at": "2026-12-06T17:43:22+00:00",
       "region": "América do Sul",
       "theme": "Política Brasileira"
     },
@@ -739,17 +926,6 @@
       "theme": "Política Brasileira"
     },
     {
-      "title": "Saiba quanto vai ganhar o campeão da Copa do Brasil",
-      "url": "https://www.poder360.com.br/poder-sportsmkt/saiba-quanto-vai-ganhar-o-campeao-da-copa-do-brasil/",
-      "summary": "Palmeiras e Grêmio decidem título neste domingo (6.dez); vencedor recebe R$ 78 milhões pela final, além das cotas anteriores",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/Palmeiras-Gremio-1200x675.jpg",
-      "published_at": "2026-12-06T17:20:22+00:00",
-      "region": "América do Sul",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
       "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
       "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
       "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
@@ -761,28 +937,6 @@
       "theme": "Política Internacional"
     },
     {
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61a8/live/8919c840-f197-11f1-b689-afaf8beccd4b.jpg",
-      "published_at": "2026-12-06T17:18:08+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Replay: Raphaël Glucksmann holds major rally in Paris, full speech",
-      "url": "https://www.france24.com/en/video/20261206-replay-rapha%C3%ABl-glucksmann-holds-major-rally-in-paris-full-speech",
-      "summary": "Centre-left candidate Raphaël Glucksmann holds major rally in Paris.",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/713a5262-f197-11f1-b988-bb901a9e300d/w:1024/p:16x9/2026-11-19T181122Z-636554490-RC23ROASOQGB-RTRMADP-3-FRANCE-POLITICS.jpg",
-      "published_at": "2026-12-06T17:08:22+00:00",
-      "region": "Europa",
-      "theme": "Outros / Multitemático"
-    },
-    {
       "title": "Assistir a filhotes por horas ao vivo pode acalmar o cérebro",
       "url": "https://www.dw.com/pt-br/assistir-a-filhotes-por-horas-ao-vivo-pode-acalmar-o-cérebro/a-80153604?maca=bra-rss-br-all-1030-xml-mrss",
       "summary": "Transmissões monótonas na internet viram uma febre. Segundo neurologista, esta pode ser uma ferramenta contra estresse e depressão, em oposição aos vídeos curtos no TikTok.",
@@ -792,39 +946,6 @@
       "published_at": "2026-12-06T17:05:00+00:00",
       "region": "Global",
       "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
-      "title": "EUA alertam para risco de ataques a bares na Guatemala",
-      "url": "https://www.poder360.com.br/poder-internacional/eua-alertam-para-risco-de-ataques-a-bares-na-guatemala/",
-      "summary": "Embaixada cita planos da MS-13 em áreas turísticas; governo guatemalteco anuncia operações preventivas na capital",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/10/donald-trump-1200x675.jpg",
-      "published_at": "2026-12-06T17:02:59+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Lula chega a 170 dias fora do Brasil em quase 4 anos de mandato",
-      "url": "https://www.poder360.com.br/poder-governo/lula-chega-a-170-dias-fora-do-brasil-em-quase-4-anos-de-mandato/",
-      "summary": "Cúpula do Mercosul, no Uruguai, foi o 11º compromisso internacional do ano; presidente ainda vai aos EUA em dezembro",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/lula-exterior-viagens-5-dez-2026-5-1200x675.png",
-      "published_at": "2026-12-06T17:00:55+00:00",
-      "region": "América do Sul",
-      "theme": "Comércio e Finanças"
-    },
-    {
-      "title": "Lula diz que Brasil trabalha para zerar apostas on-line",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line",
-      "summary": "\n                    \n\t\t\t\tO presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o governo vai zerar as apostas on-line no Brasil, as chamadas bets. Segundo ele, a polícia federal tem trabalhado para impedir novos sites de apostas que surgiram após a proibição das apostas no país.\n\n\n“A...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-06T16:51:00+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
     },
     {
       "title": "Por que não existe uma palavra para 'por favor' nas línguas nórdicas",
@@ -858,28 +979,6 @@
       "published_at": "2026-12-06T16:45:33+00:00",
       "region": "América do Norte",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-      "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
-      "summary": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three ​of its commanders.",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/d2ec80ca-f192-11f1-8f7b-6f4f4903fd92/w:1024/p:16x9/EN-20261206-160335-160526-CS.jpg",
-      "published_at": "2026-12-06T16:37:53+00:00",
-      "region": "Oriente Médio",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Incumbent Gambian President Barrow secures third term after marble count",
-      "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
-      "summary": "Gambian President Adama Barrow has won in the nation's presidential election, according to Gambia's electoral commission. His win comes in spite of concerns around rising prices, unemployment, and irregular migration. The leader's success marks his third term as president, following initial appointm...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/ef035d62-f19f-11f1-9d4a-7347ce762d59/w:1024/p:16x9/AP26339484694677.jpg",
-      "published_at": "2026-12-06T16:07:15+00:00",
-      "region": "Global",
-      "theme": "Política Internacional"
     },
     {
       "title": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
@@ -1003,6 +1102,17 @@
       "theme": "Geopolítica e Segurança"
     },
     {
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg",
+      "published_at": "2026-12-06T13:04:25+00:00",
+      "region": "América do Norte",
+      "theme": "Outros / Multitemático"
+    },
+    {
       "title": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/06/como-a-china-mantem-sua-influencia-na-america-latina-em-plena-disputa-geopolitica-com-os-eua.ghtml",
       "summary": "     A presidente do México, Claudia Sheinbaum, figura entre os líderes latino-americanos que se reuniram recentemente com o presidente chinês, Xi Jinping.\nAFP/Getty Images via BBC\nO Equador vem acelerando seu comércio com a China. A Argentina renovou um pacto cambial com o país asiático, no valor d...",
@@ -1014,17 +1124,6 @@
       "theme": "Política Internacional"
     },
     {
-      "title": "IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão?",
-      "url": "https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Matemático diz ter resolvido a hipótese de Riemann, um dos problemas mais famosos da matemática, com a ajuda do Claude, IA da Anthropic. Agora, instituto não sabe se ele deve receber o prêmio de US$ 1 milhão.",
-      "source": "BBC News Brasil",
-      "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg",
-      "published_at": "2026-12-06T12:35:25+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
       "title": "Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/06/nvidia-alice-huang-chefe-da-cia.ghtml",
       "summary": "     Presidente da Nvidia reconhece contrabando de chips para a China\nO diretor da Agência Central de Inteligência dos Estados Unidos (CIA, na sigla em inglês), John Ratcliffe, afirmou neste sábado (5) que cidadãos chineses são obrigados pela legislação do país a compartilhar informações com os serv...",
@@ -1034,17 +1133,6 @@
       "published_at": "2026-12-06T12:18:37+00:00",
       "region": "América do Sul",
       "theme": "Economia Internacional"
-    },
-    {
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
-      "published_at": "2026-12-06T12:17:02+00:00",
-      "region": "Oriente Médio",
-      "theme": "Geopolítica e Segurança"
     },
     {
       "title": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
@@ -1091,17 +1179,6 @@
       "theme": "Outros / Multitemático"
     },
     {
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
-      "published_at": "2026-12-06T10:51:18+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
       "title": "VÍDEO: drone russo atinge pessoas perto de árvore de Natal gigante na Ucrânia; ataque 'vil e brutal' deixou crianças feridas, diz Zelensky",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/06/video-drone-russo-atinge-pessoas-perto-arvore-de-natal-gigante-ucrania.ghtml",
       "summary": "     Drone russo atinge pessoas perto de árvore de natal gigante na Ucrânia e deixa feridos\nUm drone russo atingiu um grupo de pessoas que estava perto de uma árvore de Natal gigante em uma praça em Zaporizhzhia, no sudeste da Ucrânia, no sábado (5). O ataque, chamado de \"vil, brutal e cínico\" pelo ...",
@@ -1111,17 +1188,6 @@
       "published_at": "2026-12-06T10:32:15+00:00",
       "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Navio-petroleiro pega fogo após atingir mina perto do Estreito de Ormuz, diz Irã",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/navio-petroleiro-pega-fogo-apos-atingir-mina-perto-do-estreito-de-ormuz-diz-ira.ghtml",
-      "summary": "     O nadador Lewis Pugh cruza o Estreito de Ormuz\nLewis Pugh Foundation/AFP\nUm navio-petroleiro pegou fogo após atingir uma mina naval a leste do Estreito de Ormuz, informou o Exército do Irã neste domingo (6), segundo a agência de notícias iraniana ISNA.\n✅ Siga o canal de notícias internacionais ...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/kiHTxuj6blp37TOiG8HnPKPkVug=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/c/vvzAnFRuicSV07okEnjQ/afp-20261121-d89a3mn-v3-midres-topshotwariranusisraelomanenvironmentswim.jpg",
-      "published_at": "2026-12-06T10:18:21+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
     },
     {
       "title": "Jair Bolsonaro tem alta e regressa à prisão domiciliar",
@@ -1152,7 +1218,7 @@
       "source": "The New York Times",
       "origin": "internacional",
       "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-06T08:05:30+00:00",
+      "published_at": "2026-12-06T08:05:31+00:00",
       "region": "Global",
       "theme": "Política Internacional"
     },
@@ -1234,17 +1300,6 @@
       "theme": "Direito Internacional e Instituições"
     },
     {
-      "title": "Discurso do Lula no Mercosul é aceno para base de Milei na Argentina, diz especialista",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/discurso-do-lula-no-mercosul-sinaliza-para-base-de-milei-na-argentina-diz-especialista.shtml",
-      "summary": "O passional discurso do presidente Luiz Inácio Lula da Silva (PT) na 69ª Cúpula do Mercosul, na sexta-feira (4), foi um aceno para a base do seu homólogo argentino, Javier Milei, afirma Vinícius Rodrigues Vieira, professor de relações internacionais da Faap (Fundação Armando Alvares Penteado) e da F...",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/05/17965130456b149d152f32f_1796513045_3x2_rt.jpg",
-      "published_at": "2026-12-06T02:00:00+00:00",
-      "region": "América do Sul",
-      "theme": "Comércio e Finanças"
-    },
-    {
       "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
       "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
       "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
@@ -1254,50 +1309,6 @@
       "published_at": "2026-12-05T23:31:49+00:00",
       "region": "América do Norte",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/nao-ha-como-se-preparar-os-relatos-de-americanos-que-testemunharam-execucoes-por-fuzilamento.shtml",
-      "summary": "Esta história contém detalhes que podem ser perturbadores.\nLeia mais (12/05/2026 - 19h10)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/05/17965084516b148b2360922_1796508451_3x2_rt.jpg",
-      "published_at": "2026-12-05T22:10:00+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Caravana de María Corina Machado é atacada com pedras em peregrinação a basílica na Venezuela",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/caravana-de-maria-corina-machado-e-atacada-com-pedras-em-peregrinacao-a-basilica-na-venezuela.shtml",
-      "summary": "A caravana da líder da oposição na Venezuela, María Corina Machado, foi atacada com pedras neste sábado (5) por simpatizantes do regime quando seguia para uma basílica em Guanare, no oeste do país, onde liderou uma peregrinação religiosa com forte teor político.\nLeia mais (12/05/2026 - 18h45)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/05/17965048206b147cf48f082_1796504820_3x2_rt.jpg",
-      "published_at": "2026-12-05T21:45:00+00:00",
-      "region": "América do Sul",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "EUA fuzilam ex-militar cuja execução governo Trump queria transmitir ao vivo",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-fuzilam-ex-militar-cuja-execucao-governo-trump-queria-transmitir-ao-vivo.shtml",
-      "summary": "Nidal Malik Hasan, ex-psiquiatra do Exército dos Estados Unidos condenado à morte por assassinar 13 pessoas e ferir 32 na base militar de Fort Hood, no Texas, em 2009, foi executado por um pelotão de fuzilamento neste sábado (5), na mesma instalação em que ele cometeu o atentado.\nLeia mais (12/05/20...",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/11/30/17960797586b0e008ecbea9_1796079758_3x2_lg.jpg",
-      "published_at": "2026-12-05T19:25:00+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Piloto que lançou panfletos contra ditadura em Cuba é canadense, diz polícia dos EUA",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/piloto-que-lancou-panfletos-contra-ditadura-em-cuba-e-canadense-diz-policia-dos-eua.shtml",
-      "summary": "Um avião de pequeno porte lançou panfletos sobre Havana na sexta-feira (4) com mensagens a favor da derrubada do regime cubano. O líder de Cuba denunciou a ação como uma violação da soberania da ilha.\nLeia mais (12/05/2026 - 13h54)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/05/17964855176b14318de0232_1796485517_3x2_rt.jpg",
-      "published_at": "2026-12-05T16:54:00+00:00",
-      "region": "América do Sul",
-      "theme": "Política Internacional"
     },
     {
       "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
@@ -1342,17 +1353,6 @@
       "published_at": "2026-12-05T10:33:02+00:00",
       "region": "América do Sul",
       "theme": "Política Brasileira"
-    },
-    {
-      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-      "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-      "summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-ai-global-0-qzbj/06int-ai-global-0-qzbj-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-05T05:01:08+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
     },
     {
       "title": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
