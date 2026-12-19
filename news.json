@@ -1,16 +1,533 @@
 {
-  "last_updated": "2026-12-19T03:16:40.195656+00:00",
+  "last_updated": "2026-12-19T09:46:34.083593+00:00",
   "articles": [
     {
-      "title": "Secret burial sites found in Mexico amid outcry over missing",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
-      "summary": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
+      "title": "Metrô do Rio vende bilhetes para o Réveillon de Copacabana",
+      "url": "https://www.poder360.com.br/poder-brasil/metro-do-rio-vende-bilhetes-para-o-reveillon-de-copacabana/",
+      "summary": "Passaporte custa R$ 15,80 e dá direito a ida e volta; embarque terá horários específicos e exigirá pulseira no retorno",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/news?lock=172",
+      "published_at": "2026-12-19T09:30:48+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Transporte de contêineres por cabotagem cresce 3% no 3º trimestre",
+      "url": "https://www.poder360.com.br/poder-infra/transporte-de-conteineres-por-cabotagem-cresce-3-no-3o-trimestre/",
+      "summary": "Portos brasileiros movimentaram 480,6 mil TEUs; cargas vinculadas ao comércio exterior cresceram 8,2%",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/finance?lock=262",
+      "published_at": "2026-12-19T09:20:32+00:00",
+      "region": "América do Sul",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "SP oferece programação de férias em 35 parques e áreas protegidas",
+      "url": "https://www.poder360.com.br/poder-brasil/veja-opcoes-de-lazer-nas-ferias-nos-parques-estaduais-de-sp/",
+      "summary": "Atividades incluem trilhas, acampamentos, oficinas e observação de animais até fevereiro de 2027; é necessário agendamento prévio",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/news?lock=172",
+      "published_at": "2026-12-19T09:15:09+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Correção nos EUA e pacote fiscal puxam Bolsa para baixo em dezembro",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/correcao-nos-eua-e-pacote-fiscal-puxam-bolsa-para-baixo-em-dezembro/",
+      "summary": "Principal índie do mercado doméstico soma mais de 7% de queda no mês",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM3M0XW-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "published_at": "2026-12-19T09:10:24+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "CNI não seguirá a judicialização sobre fim da 6 X 1, diz presidente",
+      "url": "https://www.poder360.com.br/poder-economia/cni-nao-seguira-a-judicializacao-sobre-fim-da-6-x-1-diz-presidente/",
+      "summary": "Ricardo Alban defendeu que o prazo para início da 5 X 2 deveria ter sido adiado porque em dezembro há as vendas do Natal",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/technology?lock=763",
+      "published_at": "2026-12-19T09:10:19+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "É um equívoco a Selic tão alta, mas decisão não surpreendeu, diz CNI",
+      "url": "https://www.poder360.com.br/poder-economia/e-um-equivoco-a-selic-tao-alta-mas-decisao-nao-surpreendeu-diz-cni/",
+      "summary": "Copom, do Banco Central, manteve a taxa básica de juros em 13,75% ao ano na última reunião do ano, em 9 de dezembro",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/economy,brasil?lock=981",
+      "published_at": "2026-12-19T09:10:18+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Brasileira"
+    },
+    {
+      "title": "Reforma tributária é importante, mas é preciso mais prazo, diz CNI",
+      "url": "https://www.poder360.com.br/poder-economia/reforma-tributaria-e-importante-mas-e-preciso-mais-prazo-diz-cni/",
+      "summary": "Ricardo Alban fala em uma prorrogação de, ao menos, 4 a 6 meses para haver uma “transição tranquila”",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/economy,brasil?lock=981",
+      "published_at": "2026-12-19T09:10:16+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Brasileira"
+    },
+    {
+      "title": "47% rejeitam e 45% aceitam cortes no social para controlar gastos",
+      "url": "https://www.poder360.com.br/poderdata/47-rejeitam-e-45-aceitam-cortes-no-social-para-controlar-gastos/",
+      "summary": "PoderData mostra que os brasileiros se dividem sobre reduzir recursos de programas como o Bolsa Família para equilibrar as contas públicas",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/justice,law?lock=195",
+      "published_at": "2026-12-19T09:02:53+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "66% defendem corte de gastos para equilibrar contas públicas",
+      "url": "https://www.poder360.com.br/poderdata/66-defendem-corte-de-gastos-para-equilibrar-contas-publicas/",
+      "summary": "Pesquisa PoderData mostra que 22% rejeitam a redução de despesas; medida tem apoio entre eleitores de Lula e de Flávio",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/brasil,politics?lock=117",
+      "published_at": "2026-12-19T09:02:27+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Veículos jornalísticos demitem ao menos 769 no final de 2026",
+      "url": "https://www.poder360.com.br/poder-midia/veiculos-jornalisticos-demitem-ao-menos-769-final-de-2026/",
+      "summary": "Demissões foram em 13 jornais, TVs e rádios durante os meses de novembro e dezembro",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/news?lock=172",
+      "published_at": "2026-12-19T09:00:45+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Encargo de contratar por CLT deve ter compensação, diz economista",
+      "url": "https://www.poder360.com.br/poder-economia/encargo-de-contratar-por-clt-deve-ter-compensacao-diz-economista/",
+      "summary": "José Roberto Afonso afirma que em vez de punir profissionais que atuam como microempresas é preciso beneficiar quem emprega",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://loremflickr.com/800/450/economy?lock=625",
+      "published_at": "2026-12-19T09:00:20+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "Escorpiões no calor: como evitar e o que fazer em caso de picada",
+      "url": "https://www.cnnbrasil.com.br/saude/escorpioes-no-calor-como-evitar-e-o-que-fazer-em-caso-de-picada/",
+      "summary": "Brasil registrou mais de 225 mil acidentes com escorpiões em 2025, segundo o Butantan; calor e chuvas favorecem a atividade dos animais, e crianças têm maior risco de desenvolver quadros graves",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/06/escorpiao.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-19T09:00:10+00:00",
+      "region": "América do Sul",
+      "theme": "Meio Ambiente e Clima"
+    },
+    {
+      "title": "Sexualidade após câncer: Dr. Kalil explica a importância de se redescobrir",
+      "url": "https://www.cnnbrasil.com.br/saude/sexualidade-apos-cancer-dr-kalil-explica-a-importancia-de-se-redescobrir/",
+      "summary": "No CNN Sinais Vitais, especialistas alertam que qualidade de vida pós-tratamento é tão importante quanto a cura da doença oncológica",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/03/cancer-feminino-prevencao.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-19T09:00:09+00:00",
+      "region": "América do Sul",
+      "theme": "Saúde"
+    },
+    {
+      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+      "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
       "source": "Al Jazeera English",
       "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-03.02.37-1797649448.png?resize=1200%2C675",
-      "published_at": "2026-12-19T03:06:36+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26352775202731-1797662067.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-19T08:55:02+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+      "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/download-3-1797659102.jpeg?resize=1200%2C630",
+      "published_at": "2026-12-19T08:53:59+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+      "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797669573.jpg?resize=1920%2C1080&quality=80",
+      "published_at": "2026-12-19T08:41:21+00:00",
+      "region": "Oriente Médio",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
+      "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+      "summary": "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that has forced the scene into the daylight. Soldiers on leave and civilians are using the dance floor to try to forget the war...",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/2cbfdb62-f286-11f1-a9c8-bb901a9e300d/w:1024/p:16x9/IMG-3426.jpg",
+      "published_at": "2026-12-19T08:33:13+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+      "url": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
+      "summary": "Tens of thousands of protesters joining the weekly demonstrations in France in recent months have been spurred on by an unlikely soundtrack: classical musicians have rallied – with instruments in tow – to amplify the discontent over poor school conditions and the cost of living.",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/ac6ffafc-faf3-11f1-bf01-c96e65c7c051/w:1024/p:16x9/AFP-20261108-HL-EBRONCARD-3380938-v1-HighRes-FranceTheOrchestreManifIqueInPlace.jpg",
+      "published_at": "2026-12-19T08:32:07+00:00",
+      "region": "América do Norte",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+      "summary": "Israeli forces impose widespread restrictions on movement across the territory, claiming unspecified &#039;security threats&#039;.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6adf9372ee25-1793037170.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-19T08:31:49+00:00",
+      "region": "Oriente Médio",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Somali refugees in the US face deportation under new plans",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+      "summary": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797668821.jpg?resize=1920%2C1080&quality=80",
+      "published_at": "2026-12-19T08:27:11+00:00",
+      "region": "América do Norte",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+      "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+      "summary": "Hashem Khudair&#039;s modest strawberry farm seeks to revive Gaza&#039;s agricultural spirit after years of destruction from war.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/strabeey-1-1797171495-1797318846.jpeg?resize=1200%2C675",
+      "published_at": "2026-12-19T08:11:10+00:00",
+      "region": "Oriente Médio",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "Governo desperdiça capital político sem avançar no ajuste fiscal, diz especialista",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-desperdica-capital-politico-sem-avancar-no-ajuste-fiscal-diz-especialista/",
+      "summary": "No WW, Economista Daniel Couri aponta que duas normas aprovadas em 36 dias não entregam ajuste fiscal e complicam o orçamento de 2027",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/07/palacio-do-planalto.webp?w=1200&h=630&crop=1",
+      "published_at": "2026-12-19T08:07:27+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "published_at": "2026-12-19T08:04:25+00:00",
+      "region": "Global",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "EUA criticam regras da UE e apontam barreiras ao comércio agrícola",
+      "url": "https://www.cnnbrasil.com.br/agro/eua-criticam-regras-da-ue-e-apontam-barreiras-ao-comercio-agricola/",
+      "summary": "Relatório estima impacto de US$ 7,5 bilhões anuais sobre exportações americanas e questiona exigências ambientais do bloco",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Foto-Divulgacao-AMIF.jpg?w=1024&h=630&crop=1",
+      "published_at": "2026-12-19T08:00:30+00:00",
+      "region": "América do Sul",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+      "summary": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2024/07/12387310-1721882176.jpg?resize=1200%2C675",
+      "published_at": "2026-12-19T07:49:57+00:00",
+      "region": "América do Norte",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Trump pode pagar caro por ofensiva contra o regime de Cuba, diz especialista",
+      "url": "https://www.cnnbrasil.com.br/internacional/trump-pode-pagar-caro-por-ofensiva-contra-o-regime-de-cuba-diz-especialista/",
+      "summary": "No WW, Eduardo Viola alerta para riscos de operação militar em Cuba e aponta diferenças em relação a uma ação na Venezuela",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXNPEMBG1FV-BASEIMAGE.jpg?w=800&h=535&crop=1",
+      "published_at": "2026-12-19T07:40:33+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+      "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+      "summary": "France was braced for a fresh wave of protests on Saturday, with 70,000 police officers set to be deployed across the country amid fears of a repeat of the violence that marred demonstrations on October 17. Follow our liveblog for all the latest developments on the protests in France.",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/8cbe4a00-fb76-11f1-9384-216aed18483f/w:1024/p:16x9/AP26318505031789.jpg",
+      "published_at": "2026-12-19T07:29:50+00:00",
+      "region": "Global",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+      "published_at": "2026-12-19T07:27:23+00:00",
+      "region": "América do Norte",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "EUA tentam controlar venda de chips à China: como isso já deu errado antes?",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-tentam-controlar-venda-de-chips-a-china-como-isso-ja-deu-errado-antes/",
+      "summary": "Restrições dos EUA à China podem repetir erros do passado e gerar consequências imprevistas no comércio global de tecnologia",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/inteligencia-artificial-estados-unidos-x-china.png?w=1200&h=630&crop=1",
+      "published_at": "2026-12-19T07:25:57+00:00",
+      "region": "América do Sul",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
+      "summary": "Vincent Kompany&#039;s Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2310575336-1797663524_2a7a9b-1797664170.jpg?resize=1200%2C630&quality=80",
+      "published_at": "2026-12-19T07:24:33+00:00",
+      "region": "América do Norte",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Eleições no Congresso: Hugo tenta travar articulações do PL e Alcolumbre usará recesso para buscar apoio da direita",
+      "url": "https://www.cnnbrasil.com.br/politica/eleicoes-no-congresso-hugo-tenta-travar-articulacoes-do-pl-e-alcolumbre-usara-recesso-para-buscar-apoio-da-direita/",
+      "summary": "Presidentes da Câmara e do Senado trabalham para se manter no comando das Casas nas eleições de fevereiro; deputado tem caminho mais fácil enquanto senador tem se colocado à disposição de viajar para domicílios eleitorais de indecisos",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXMPEMB71WA-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "published_at": "2026-12-19T07:15:30+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Fachin superará as guerras de liminares no STF, mas com dificuldades, diz especialista",
+      "url": "https://www.cnnbrasil.com.br/politica/fachin-superara-as-guerras-de-liminares-no-stf-mas-com-dificuldades-diz-especialista/",
+      "summary": "No WW, Gustavo Sampaio avalia que tribunal está dividido e que Fachin precisará de grandes esforços para restaurar a legitimidade da Corte",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/ministro-edson-fachin-stf_c4aa79.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-19T07:01:28+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Fachin vê proposta de Gilmar como alternativa para conter “guerra de liminares” no STF",
+      "url": "https://www.cnnbrasil.com.br/politica/fachin-ve-proposta-de-gilmar-como-alternativa-para-conter-guerra-de-liminares-no-stf/",
+      "summary": "Presidente do STF analisa questão de ordem do decano para limitar decisões individuais e apresentou a ele sugestões",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/02/edson-fachin-gilmar-mendes-plenario-stf.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-19T07:00:53+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Supremo precisa de mudança profunda e troca de ministros, diz jurista",
+      "url": "https://www.cnnbrasil.com.br/politica/supremo-precisa-de-mudanca-profunda-e-troca-de-ministros-diz-jurista/",
+      "summary": "Em participação no WW Especial, Wálter Maierovitch criticou a falta de mecanismos de fiscalização sobre integrantes da Corte e cobrou o fortalecimento do sistema de freios e contrapesos",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/fachada-stf-plenario.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-19T07:00:15+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "EUA intensificam pressão sobre Cuba; Havana se prepara para possível invasão militar",
+      "url": "https://www.cnnbrasil.com.br/internacional/eua-intensificam-pressao-sobre-cuba-havana-se-prepara-para-possivel-invasao-militar/",
+      "summary": "Trump indicou possível plano para operação na ilha caribenha, afirmando que alguns regimes \"não terão outra escolha a não ser cair\"",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2024binary_LYNXMPEK4R0NO-FILEDIMAGE-e1770342324235.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-19T07:00:08+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Cenário de estagflação em 2027 ganha força com desaceleração das atividades e inflação pressionada",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cenario-de-estagflacao-em-2027-ganha-forca-com-desaceleracao-das-atividades-e-inflacao-pressionada/",
+      "summary": "Juros elevados e desequilíbrio fiscal estão entre fatores que ameaçam o crescimento e dificultam o controle da inflação em 2027",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/01/dinheiro_02.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-19T07:00:01+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "Gato surdo entra para o Guinness com miado mais alto do mundo; VÍDEO",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/19/gato-surdo-entra-para-o-guinness-com-miado-mais-alto-do-mundo-video.ghtml",
+      "summary": "     Gato surdo entra para o Guinness com miado de 82,7 decibéis\nDonut, um gato surdo que se tornou famoso nas redes sociais e tem mais de 1 milhão de seguidores no Instagram, entrou para o Guinness World Records, o Livro dos Recordes, ao conquistar o título de miado mais alto já registrado por um g...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/1NqUwdP53A5LRfwi4ZKU07eL9w0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/P/jae8EJRpmjd9xOkjBHMQ/design-sem-nome-24-.jpg",
+      "published_at": "2026-12-19T07:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Suposto golpista faz negociações da guerra entre EUA e Irã",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/suposto-golpista-faz-negociacoes-da-guerra-entre-eua-e-ira.shtml",
+      "summary": "Um suposto vigarista e informante desacreditado do FBI se apresentou como intermediário nas negociações entre os Estados Unidos e o Irã, ao mesmo tempo que atua, extraoficialmente, como assessor do Tesouro americano.\nLeia mais (12/19/2026 - 04h00)",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/17/17975224176b2403f1d40e1_1797522417_3x2_xl.jpg",
+      "published_at": "2026-12-19T07:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "IBGE: mais da metade dos brasileiros de 15 a 59 anos vive em União conjugal",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/ibge-mais-da-metade-dos-brasileiros-de-15-a-59-anos-vive-em-uniao-conjugal/",
+      "summary": "Segundo a PNDS (Pesquisa Nacional de Demografia e Saúde) de 2023, 53,7% das mulheres entre 15 a 49 anos estavam nessa condição; entre os homens de 15 a 59 anos, o percentual era de 56,2%",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/11/Mais-de-34-mil-pessoas-ate-14-anos-viviam-uniao-conjugal-ate-2022.jpg?w=590&h=332&crop=1",
+      "published_at": "2026-12-19T06:37:17+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Jovens têm maior proporção de pessoas sem religião, aponta IBGE",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/jovens-tem-maior-proporcao-de-pessoas-sem-religiao-aponta-ibge/",
+      "summary": "Entre os estados com maior percentual de pessoas sem religião, o Rio de Janeiro se destaca; entre os homens de 15 a 59 anos percentual alcançou 27,5%, o mais elevado do país",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/01/b787f436-bd82-47c2-a531-41c72acc3f4a.jpeg?w=768&h=482&crop=1",
+      "published_at": "2026-12-19T06:36:13+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Several dead and many missing after floods in Ecuador",
+      "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
+      "summary": "At least 11 people have died and about a dozen more are missing after severe floods in western Ecuador, rescue workers said. The intense downpour over Ecuador last week prompted the country’s president to declare a national state of emergency.",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/57a9c192-fb70-11f1-9a99-93f4f5b28d02/w:1024/p:16x9/AP26353032830893.jpg",
+      "published_at": "2026-12-19T05:58:46+00:00",
+      "region": "Global",
+      "theme": "Meio Ambiente e Clima"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+      "published_at": "2026-12-19T05:13:33+00:00",
+      "region": "América do Norte",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+      "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "summary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-19T05:01:13+00:00",
       "region": "América do Norte",
       "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-19T05:01:06+00:00",
+      "region": "Global",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
+      "published_at": "2026-12-19T04:47:47+00:00",
+      "region": "Global",
+      "theme": "Meio Ambiente e Clima"
+    },
+    {
+      "title": "Se busca banco europeo para salvar a tribunal internacional en riesgo",
+      "url": "https://elpais.com/internacional/2026-12-19/se-busca-banco-europeo-para-salvar-a-tribunal-internacional-en-riesgo.html",
+      "summary": "El TPI negocia contra el reloj en Europa para encontrar una entidad que le permita sortear la aplicación total de las sanciones de EE UU en abril",
+      "source": "El País - Internacional",
+      "origin": "internacional",
+      "image": "https://imagenes.elpais.com/resizer/v2/GR5P47FDZ5KGZPTTOBZBT6LLWM.jpg?auth=9ce873500ab8ffdec6d084f808dd40bd214ee81ff8677bbd9762d8455baabf51",
+      "published_at": "2026-12-19T04:30:01+00:00",
+      "region": "América do Norte",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
+      "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
+      "summary": "La debacle para los conservadores en las elecciones de medio mandato pasa factura al presidente y pone fin a la sumisión del Congreso",
+      "source": "El País - Internacional",
+      "origin": "internacional",
+      "image": "https://imagenes.elpais.com/resizer/v2/36AXYLPPNBOYRIDFJGEZ5VAEBM.jpg?auth=d8bb951b82492feb1d74d3147c2325cbb20c18a97393411bc134d7c9ca16a15c",
+      "published_at": "2026-12-19T04:30:00+00:00",
+      "region": "América do Norte",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+      "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+      "summary": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-19T03:25:47+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
     },
     {
       "title": "Militar dos EUA é condenado por lucrar R$ 2,2 milhões com apostas sobre captura de Maduro",
@@ -24,28 +541,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-      "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-      "summary": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T075438Z_1005581734_RC27APABDU5F_RTRMADP_3_PHILIPPINES-POLITICS-1797644401.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-19T02:44:29+00:00",
-      "region": "Global",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "WSL confirma decisão do título mundial de surfe para sábado (19): “É dia de finais”",
-      "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/wsl-confirma-decisao-do-titulo-mundial-de-surfe-para-sabado-19-e-dia-de-finais/",
-      "summary": "Gabriel Medina precisa vencer Ethan Ewing nas quartas de final em Pipeline, no Havaí, Estados Unidos, para chegar à quarta conquista",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GABRIEL_MEDINA_1-e1797640485430.jpg?w=983&h=555&crop=1",
-      "published_at": "2026-12-19T02:40:29+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
       "title": "Lula e Xi celebram parceria em Miami, mas se dividem na declaração do G20",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/lula-e-xi-celebram-parceria-em-miami-mas-se-dividem-na-declaracao-do-g20.shtml",
       "summary": "No mesmo dia em que assinou em Miami a declaração do G20 recusada pelo Brasil,Xi Jinping disse a Lula que os dois países devem seguir \"do lado certo da história\" e praticar o \"verdadeiro multilateralismo\". A frase está no relato oficial chinês do encontro dos dois e soa no mínimo irônica dada a form...",
@@ -57,180 +552,15 @@
       "theme": "Outros / Multitemático"
     },
     {
-      "title": "Relatório da FAB revela causas do acidente de avião que matou arquiteto chinês e cineastas no Pantanal",
-      "url": "https://www.cnnbrasil.com.br/nacional/brasil/relatorio-da-fab-revela-causas-do-acidente-de-aviao-que-matou-arquiteto-chines-e-cineastas-no-pantanal/",
-      "summary": "Levantamento final aponta que piloto tinha só licença privada, aeronave só podia voar de dia e aproximação ocorreu 30 minutos após o pôr do sol; quatro pessoas morreram",
-      "source": "CNN Brasil",
+      "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+      "summary": "\n                    \n\t\t\t\tO presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares. \n\nDesse total, R$ 57,4 bilhões são de emendas indiv...",
+      "source": "Agência Brasil",
       "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/acidente-chines-3.jpeg?w=701&h=425&crop=1",
-      "published_at": "2026-12-19T01:59:47+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "STF encerra o ano sob tensão e leva crise para 2027",
-      "url": "https://www.cnnbrasil.com.br/politica/stf-encerra-o-ano-sob-tensao-e-leva-crise-para-2027/",
-      "summary": "Divergências internas e caso Banco Master marcam o fim do ano judiciário da Suprema Corte, com ministros abrindo mão do recesso; apuração é de Jussara Soares no CNN Prime Time",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/SESSAO-STF-15-09-26.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-19T01:58:55+00:00",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-19T01:59:00+00:00",
       "region": "América do Sul",
       "theme": "Política Brasileira"
-    },
-    {
-      "title": "Poeta Antonio Secchin toma posse na ABL em sessão solene",
-      "url": "https://www.poder360.com.br/poder-cultura/poeta-antonio-secchin-toma-posse-na-abl-em-sessao-solene/",
-      "summary": "Aos 74 anos, poeta ocupa cadeira de número 19 na academia e foi eleito para o mandato anual da presidência",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/antonio-secchin-discursa-em-posse-abl-18-dez-2026-1200x675.png",
-      "published_at": "2026-12-19T01:46:54+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Lula critica relação “promíscua” dos partidos com o dinheiro público",
-      "url": "https://www.poder360.com.br/poder-governo/lula-condena-relacao-promiscua-dos-partidos-com-o-dinheiro-publico/",
-      "summary": "Presidente condenou financiamento público dos partidos; sua campanha à reeleição recebeu R$ 126,2 milhões dos 2 fundos",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/lula-beneficiaria-sbc-18dez2026-1-1200x675.png",
-      "published_at": "2026-12-19T01:43:26+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Belgian inmates stage prison break worthy of cinema",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-      "summary": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-01.29.17-1797643832.png?resize=1200%2C675",
-      "published_at": "2026-12-19T01:34:42+00:00",
-      "region": "Global",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Erika Hilton diz que PT receberá “soldados e soldadas valorosos”",
-      "url": "https://www.poder360.com.br/poder-partidos-politicos/erika-hilton-diz-que-pt-recebera-soldados-e-soldadas-valorosos/",
-      "summary": "Deputada defende ampliar a atuação da militância nas ruas e enfrentar a extrema direita durante o 4º mandato de Lula",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/erikahilton-pt-sbc-18.dez2026-2-1200x675.jpg",
-      "published_at": "2026-12-19T01:25:27+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "EUA deportam cubanos para o México ao mesmo tempo em que cortam ajuda destinada a recebê-los",
-      "url": "https://www.cnnbrasil.com.br/internacional/eua-deportam-cubanos-para-o-mexico-ao-mesmo-tempo-em-que-cortam-ajuda-destinada-a-recebe-los/",
-      "summary": "Pessoas foram deportadas por programa do governo de Donald Trump que visa enviar imigrantes para países que não são os seus",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2023binary_LYNXMPEJ480NF-FILEDIMAGE-e1761918169174.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-19T01:09:10+00:00",
-      "region": "América do Sul",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-      "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-      "summary": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261218__E2YQ4HW__v1__HighRes__PeruMudslideAftermath-1797638614.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-19T01:08:07+00:00",
-      "region": "Global",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "PT é a representação da esquerda popular, diz Boulos durante filiação",
-      "url": "https://www.cnnbrasil.com.br/politica/pt-e-a-representacao-da-esquerda-popular-diz-boulos-durante-filiacao/",
-      "summary": "Ministro oficializou a filiação ao PT nesta sexta-feira (18) após deixar o PSOL com outros parlamentares",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/boulos-filiacao.png?w=933&h=527&crop=1",
-      "published_at": "2026-12-19T01:04:40+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Militância do PT recebe soldados valorosos, diz Erika Hilton durante filiação",
-      "url": "https://www.cnnbrasil.com.br/politica/militancia-do-pt-recebe-soldados-valorosos-diz-erika-hilton-durante-filiacao/",
-      "summary": "Deputada reeleita deixou o PSOL e se filiou ao partido nesta sexta-feira (18), em cerimônia no Sindicato dos Metalúrgicos do ABC",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/BR_CNN_181226_LINK_SP_AGENDA_LULA_FILIACAO_frame_120114.jpeg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-19T00:57:46+00:00",
-      "region": "América do Sul",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Ao se filiar ao PT, Boulos diz ter revisto sua visão sobre a esquerda",
-      "url": "https://www.poder360.com.br/poder-partidos-politicos/ao-se-filiar-ao-pt-boulos-diz-ter-revisto-sua-visao-sobre-a-esquerda/",
-      "summary": "Ministro diz que a experiência nos movimentos sociais o fez rever suas posições políticas e reconhecer a importância do diálogo",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/boulos-discurso-sbc-18dez2026-1200x675.jpg",
-      "published_at": "2026-12-19T00:55:58+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-      "summary": "Trump threatens to pull US troops in meeting with South Korean leader",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797641457.jpg?resize=1621%2C1080&quality=80",
-      "published_at": "2026-12-19T00:52:41+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Lula critica fundo partidário, emendas e diz que PSOL “tem dado uma lição em nós” durante filiações ao PT",
-      "url": "https://www.cnnbrasil.com.br/politica/lula-critica-fundo-partidario-emendas-e-diz-que-psol-tem-dado-uma-licao-em-nos-durante-filiacoes-ao-pt/",
-      "summary": "Presidente questionou o volume de recursos destinados ao Congresso e defendeu mudanças no financiamento dos partidos políticos",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Presidente-Lula-e1797641326468.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-19T00:49:25+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-      "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-      "summary": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25bec5f1e9-1797635782.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-19T00:43:17+00:00",
-      "region": "América do Sul",
-      "theme": "Meio Ambiente e Clima"
-    },
-    {
-      "title": "Disputa pelo título mundial de surfe é adiada; Gabriel Medina é favorito",
-      "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/disputa-pelo-titulo-mundial-de-surfe-e-adiada-gabriel-medina-e-favorito/",
-      "summary": "Brasileiro precisa vencer Ethan Ewing nas quartas de final em Pipeline, no Havaí, Estados Unidos, para chegar ao quarto título mundial",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GABRIEL_MEDINA_1-e1797640485430.jpg?w=983&h=555&crop=1",
-      "published_at": "2026-12-19T00:36:46+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Trump ameaça retirar tropas americanas da Coreia do Sul",
-      "url": "https://www.cnnbrasil.com.br/internacional/trump-ameaca-retirar-tropas-americanas-da-coreia-do-sul/",
-      "summary": "Presidente dos Estados Unidos exige que Seul pague mais pela presença dos militares e elimine seu superávit comercial com Washington",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/O-presidente-dos-EUA-Donald-Trump-aperta-a-mao-do-presidente-sul-coreano-Lee-Jae-Myung-em-Mar-a-Lago-em-Palm-Beach.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-19T00:36:39+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
     },
     {
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
@@ -244,72 +574,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "Lula anuncia Alencar Santana como líder do Governo na Câmara",
-      "url": "https://www.poder360.com.br/poder-governo/lula-anuncia-alencar-santana-como-lider-do-governo-na-camara/",
-      "summary": "Deputado do PT-SP foi escolhido durante ato de filiação de Boulos e outros 14 ex-integrantes do Psol",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/04/alencar-santana.jpg",
-      "published_at": "2026-12-19T00:29:54+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "BRB deve publicar balanço positivo na próxima semana, diz Celina",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brb-deve-publicar-balanco-positivo-na-proxima-semana-diz-celina/",
-      "summary": "Previsão ocorre após homologação de acordo de socorro ao banco, que prevê a transferência de ativos relacionados ao Master e aporte de liquidez",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/celina-leao-e1784550535723.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-19T00:28:40+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Edinho diz que Psol cometeu “erro político” ao rejeitar federação",
-      "url": "https://www.poder360.com.br/poder-partidos-politicos/edinho-diz-que-psol-cometeu-erro-politico-ao-rejeitar-federacao/",
-      "summary": "Presidente do PT defendeu a união da esquerda em ato de filiação de Boulos e Erika Hilton; bancada petista terá 74 deputados em 2027",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/edinho-filiacao-boulos-pt-18dez2026-1200x675.jpg",
-      "published_at": "2026-12-19T00:28:14+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Boulos, Erika Hilton e outras lideranças deixam o PSOL e se filiam ao PT em ato com Lula",
-      "url": "https://www.cnnbrasil.com.br/politica/boulos-erika-hilton-e-outras-liderancas-deixam-o-psol-e-se-filiam-ao-pt-em-ato-com-lula/",
-      "summary": "Presidente agradeceu a chegada dos novos filiados e afirmou que serão tratados como “petistas de primeira classe”",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Boulos-e-Lula-e1797639844799.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-19T00:27:35+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Análise: Por que uma operação dos EUA em Cuba seria diferente da Venezuela",
-      "url": "https://www.cnnbrasil.com.br/internacional/analise-por-que-uma-operacao-dos-eua-em-cuba-seria-diferente-da-venezuela/",
-      "summary": "Donald Trump se mostra fascinado pela ação que resultou na captura do ditador Nicolás Maduro; enventual ataque à ilha caribenha envolveria novos riscos",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2025binary_LYNXNPEL4T0VW-BASEIMAGE-e1779488002783.jpg?w=800&h=451&crop=1",
-      "published_at": "2026-12-19T00:26:44+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-      "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-00.17.14-1797639523.png?resize=1200%2C675",
-      "published_at": "2026-12-19T00:22:17+00:00",
-      "region": "Global",
-      "theme": "Saúde"
-    },
-    {
       "title": "Em cenário inédito, ONU deve nomear governo interino após impasse sobre secretário-geral",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/18/em-cenario-inedito-onu-deve-nomear-governo-interino-apos-impasse-sobre-secretario-geral.ghtml",
       "summary": "     ONU vive impasse para escolha de secretário-geral\nOs países que integram o Conselho de Segurança da Organização das Nações Unidas (ONU) não conseguiram chegar a um acordo sobre quem será o próximo secretário-geral da organização. Diante do impasse, passaram a discutir a nomeação de uma pessoa p...",
@@ -321,17 +585,6 @@
       "theme": "Política Internacional"
     },
     {
-      "title": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
-      "url": "https://www.poder360.com.br/poder-justica/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf/",
-      "summary": "PGR apontou duplicidade de investigações e ausência de novas provas no caso que envolvia Bolsonaro e Sergio Moro",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/11/alexandre-de-moraes-stf-3-set-2026-1200x675.jpg",
-      "published_at": "2026-12-19T00:18:16+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
@@ -341,72 +594,6 @@
       "published_at": "2026-12-19T00:12:39+00:00",
       "region": "América do Norte",
       "theme": "Política Internacional"
-    },
-    {
-      "title": "Lula anuncia deputado Alencar Santana como líder do governo na Câmara",
-      "url": "https://www.cnnbrasil.com.br/politica/lula-anuncia-deputado-alencar-santana-como-lider-do-governo/",
-      "summary": "Anúncio foi feito durante evento de filiação do PT em São Bernardo do Campo",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/08/204501.jpg?w=640&h=480&crop=1",
-      "published_at": "2026-12-19T00:12:05+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Ministros do STF decidem por plantão coletivo durante o recesso",
-      "url": "https://www.poder360.com.br/poder-justica/ministros-do-stf-decidem-por-plantao-coletivo-durante-o-recesso/",
-      "summary": "Todos os 10 integrantes da Corte continuarão a trabalhar; Fachin ficará na presidência até 31 de janeiro, sem revezar com Moraes",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/plenario-stf-4dez26-1200x675.jpg",
-      "published_at": "2026-12-19T00:10:05+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Imagens de um raríssimo panda-gigante branco são feitas por pesquisadores na China em ambiente selvagem",
-      "url": "https://www.cnnbrasil.com.br/ciencia/imagens-de-um-rarissimo-panda-gigante-branco-sao-feitas-por-pesquisadores-na-china-em-ambiente-selvagem/",
-      "summary": "Equipamentos de monitoramento por infravermelho registraram o animal raro caminhando livremente em espaço aberto",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/apuracao-CNN-9.png?w=1200&h=630&crop=1",
-      "published_at": "2026-12-19T00:04:42+00:00",
-      "region": "América do Sul",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
-      "title": "Boulos e outros 14 ex-Psol se filiam ao PT em ato com Lula",
-      "url": "https://www.poder360.com.br/poder-partidos-politicos/boulos-e-outros-14-ex-psol-se-filiam-ao-pt-em-ato-com-lula/",
-      "summary": "Integrantes da Revolução Solidária oficializam saída da antiga legenda após divergências sobre a estratégia partidária",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/nataliaboulos-boulos-lula-edinho-18dez2026-1200x675.jpg",
-      "published_at": "2026-12-19T00:00:44+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-      "summary": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260516__2276598660__v1__HighRes__IranianAmericansRallyInWashingtonForDemocrat-1797631981.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-19T00:00:00+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Furto de cabos reduz velocidade dos trens na Linha 9-Esmeralda",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/furto-de-cabos-reduz-velocidade-dos-trens-na-linha-9-esmeralda/",
-      "summary": "Problema entre as estações Santo Amaro e Pinheiros levou a concessionária ViaMobilidade a acionar ônibus do PAESE nesta sexta-feira (18)",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Metro-Linha-Esmeralda.jpeg?w=940&h=630&crop=1",
-      "published_at": "2026-12-18T23:55:01+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
     },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -451,17 +638,6 @@
       "published_at": "2026-12-18T23:42:00+00:00",
       "region": "América do Sul",
       "theme": "Saúde"
-    },
-    {
-      "title": "Fux desiste de folga durante o recesso do STF",
-      "url": "https://www.poder360.com.br/poder-justica/fux-desiste-de-ferias-durante-recesso-do-stf/",
-      "summary": "Ministro comunicou decisão a Edson Fachin, que permanecerá no comando do Supremo até 31 de janeiro, sem revezar com Moraes",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/11/Luiz-Fux-1200x675.jpg",
-      "published_at": "2026-12-18T23:37:12+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
     },
     {
       "title": "Governo lança projeto para ampliar cidadania digital em favelas",
@@ -618,17 +794,6 @@
       "theme": "Saúde"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "published_at": "2026-12-18T21:45:15+00:00",
-      "region": "América do Norte",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
       "title": "Novas manchas de óleo devem chegar ao litoral da Paraíba",
       "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba",
       "summary": "\n                    \n\t\t\t\tO ministro do Meio Ambiente e Mudança do Clima, João Paulo Capobianco, alertou nesta sexta-feira (18) que novas manchas de óleo devem chegar ao litoral sul da Paraíba nas próximas horas.\n\nA informação foi divulgada pelo ministro durante uma entrevista coletiva à imprensa pa...",
@@ -638,17 +803,6 @@
       "published_at": "2026-12-18T21:43:00+00:00",
       "region": "América do Sul",
       "theme": "Meio Ambiente e Clima"
-    },
-    {
-      "title": "STF mantém início da reforma tributária em janeiro de 2027",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
-      "summary": "\n                    \n\t\t\t\tPor 7 votos a 3, o Supremo Tribunal Federal (STF) decidiu manter o início da reforma tributária em 1º de janeiro de 2027. O julgamento foi concluído nesta sexta-feira (18), no plenário virtual, e rejeitou o pedido de confederações empresariais que buscavam adiar a cobrança ...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-18T21:42:00+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
     },
     {
       "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
@@ -684,6 +838,17 @@
       "theme": "Direito Internacional e Instituições"
     },
     {
+      "title": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
+      "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+      "summary": "El joven recibió su sentencia en una corte federal de Nueva York dos años después del asesinato del ejecutivo. “La idea de que yo pudiera ser un héroe y Brian Thompson un villano es totalmente errónea”, dijo Mangione en la audiencia",
+      "source": "El País - Internacional",
+      "origin": "internacional",
+      "image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261218/1251319_222128_video_1800.mp4",
+      "published_at": "2026-12-18T21:27:57+00:00",
+      "region": "Global",
+      "theme": "Saúde"
+    },
+    {
       "title": "The World This Year. 2026 Wrapped. 2027 Foretold.",
       "url": "https://www.france24.com/en/tv-shows/the-world-this-week/20261218-the-world-this-year-2026-wrapped-2027-foretold",
       "summary": "Gavin Lee presents the end of year Season Finale of The World This Week. 2026: Through the Looking Glass, and asks the panel of journalistic ‘fates’ for predictions in 2027.",
@@ -717,17 +882,6 @@
       "theme": "Direito Internacional e Instituições"
     },
     {
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
-      "published_at": "2026-12-18T21:18:24+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
       "title": "Vírus Shamonda, que afeta bovinos, infecta humanos pela primeira vez",
       "url": "https://www.dw.com/pt-br/vírus-shamonda-que-afeta-bovinos-infecta-humanos-pela-primeira-vez/a-80256706?maca=bra-rss-br-all-1030-xml-mrss",
       "summary": "Patógeno que afeta rebanhos europeus causou a primeira morte humana na França. Anticorpos também foram detectados em doadores de sangue na Alemanha, mas os riscos para a saúde humana ainda são desconhecidos.",
@@ -759,17 +913,6 @@
       "published_at": "2026-12-18T20:50:07+00:00",
       "region": "Global",
       "theme": "Política Internacional"
-    },
-    {
-      "title": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
-      "url": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
-      "summary": "Famed Paris department store BHV Marais is facing liquidation after talks over its future with investment fund Brookfield collapsed, its CEO said on Friday. The store is expected to remain open until January.",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/fa1d9470-fb21-11f1-8180-dda51d11c6f2/w:1024/p:16x9/AFP-20261216-HL-RMILANI-3422616-v1-HighRes-FranceParisBhvMarais.jpg",
-      "published_at": "2026-12-18T20:40:53+00:00",
-      "region": "Europa",
-      "theme": "Cultura, Mídia e Sociedade"
     },
     {
       "title": "Lula decide substituir Mauro Vieira e escolhe diplomata assessor da Presidência para Itamaraty",
@@ -813,17 +956,6 @@
       "image": "https://s2-g1.glbimg.com/7e3IQxxV0ALSxEV-RrOdjvea0IU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/n/B8QYSbRUGckkMDYUzmFg/design-sem-nome-2026-12-18t071214.465.jpg",
       "published_at": "2026-12-18T20:16:39+00:00",
       "region": "América do Sul",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
-      "published_at": "2026-12-18T19:57:35+00:00",
-      "region": "Oriente Médio",
       "theme": "Política Internacional"
     },
     {
@@ -893,17 +1025,6 @@
       "theme": "Outros / Multitemático"
     },
     {
-      "title": "The human cost of India’s growing coal industry",
-      "url": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
-      "summary": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/6b8600c0-fb0e-11f1-82bf-dda51d11c6f2/w:1024/p:16x9/AP26349155553270.jpg",
-      "published_at": "2026-12-18T19:27:44+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
       "title": "EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
       "url": "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml",
       "summary": "     Megaspeed\nReprodução/TV Globo\nOs Estados Unidos incluíram nesta sexta-feira (18) 47 empresas em sua lista de restrições comerciais. Entre elas, está uma unidade indonésia da Megaspeed, empresa de nuvem sediada em Singapura no centro do escândalo envolvendo a Nvidia e seu CEO, Jensen Huang.\nA at...",
@@ -913,17 +1034,6 @@
       "published_at": "2026-12-18T19:26:46+00:00",
       "region": "América do Sul",
       "theme": "Economia Internacional"
-    },
-    {
-      "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-      "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-      "summary": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-18T19:23:25+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
     },
     {
       "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
@@ -957,17 +1067,6 @@
       "published_at": "2026-12-18T19:16:00+00:00",
       "region": "América do Sul",
       "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
-      "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-      "summary": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18germany-afd-ltfk/18germany-afd-ltfk-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-18T18:49:15+00:00",
-      "region": "Global",
-      "theme": "Política Internacional"
     },
     {
       "title": "Por que o krill antártico é uma das criaturas mais importantes do planeta — e muitos nem ouviram falar dele",
@@ -1058,50 +1157,6 @@
       "theme": "Direito Internacional e Instituições"
     },
     {
-      "title": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
-      "url": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
-      "summary": "France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-France-Marriage-01-zmwv/18int-France-Marriage-01-zmwv-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-18T16:21:49+00:00",
-      "region": "América do Norte",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
-      "title": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
-      "url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
-      "summary": "Hundreds of men from Southeast Asia are now serving in the Russian army, and families across the region are urging their governments to bring them home. Many say they were lured with false promises of safe jobs. One recruit, a Filipino security guard, identified only as Juan, says he was promised a ...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/2ca36cdc-fae9-11f1-ac04-216aed18483f/w:1024/p:16x9/EN-ACCESS-ASIA-18-12-26-2027-ep-11-PAD.png",
-      "published_at": "2026-12-18T16:10:16+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Alemania amplía las competencias de sus servicios de inteligencia",
-      "url": "https://elpais.com/internacional/2026-12-18/alemania-amplia-las-competencias-de-sus-servicios-de-inteligencia.html",
-      "summary": "El Bundesrat ha aprobado la reforma para hacer frente a los ataques híbridos de países como Rusia, el espionaje, el terrorismo y el sabotaje",
-      "source": "El País - Internacional",
-      "origin": "internacional",
-      "image": "https://imagenes.elpais.com/resizer/v2/Z3ZQSXU7PZFPHEQAVYHDGMIBSI.jpg?auth=697db33bfefece5acd55ea65cdd0e87590e3feda2314acfaffeb67d4f9526b80",
-      "published_at": "2026-12-18T16:10:10+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Haiti: Gangs under pressure, residents still at their mercy",
-      "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
-      "summary": "Since November, joint military operations led by Haitian and Salvadoran forces have put gangs under pressure, forcing them to flee some areas of Port-au-Prince, Haiti's capital. Meanwhile, as an operation unfolds in Carrefour, a commune in the capital's metropolitan area, residents remain at the mer...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/e577ea34-facc-11f1-aaaa-dda51d11c6f2/w:1024/p:16x9/image-10-1.png",
-      "published_at": "2026-12-18T16:09:43+00:00",
-      "region": "Global",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "Aliados de Trump se voltam uns contra os outros enquanto presidente perde controle sobre Washington",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/aliados-de-trump-se-voltam-uns-contra-os-outros-enquanto-presidente-perde-controle-sobre-washington.shtml",
       "summary": "Donald Trump está enfrentando uma rebelião entre seus aliados, enquanto republicanos ajudaram a derrubar o veto presidencial a um projeto de lei relacionado a Jeffrey Epstein, e o secretário de Comércio, Howard Lutnick, culpou outros integrantes do gabinete pelo escândalo envolvendo a Nvidia.\nLeia m...",
@@ -1124,17 +1179,6 @@
       "theme": "Direitos Humanos, Sociedade e Migrações"
     },
     {
-      "title": "Tensión entre la Corona y el Gobierno británico por el plan de Burnham para abolir la Cámara de los Lores",
-      "url": "https://elpais.com/internacional/2026-12-18/tension-entre-la-corona-y-el-gobierno-britanico-por-el-plan-de-burnham-para-abolir-la-camara-de-los-lores.html",
-      "summary": "Carlos III pide detalles y garantías sobre esa hipotética reforma constitucional y la oposición acusa al primer ministro de arrastrar al rey a una disputa",
-      "source": "El País - Internacional",
-      "origin": "internacional",
-      "image": "https://imagenes.elpais.com/resizer/v2/BICLIRTFD5ATVJOYPJFQR7TN7M.jpg?auth=c8a5979724b1169cd581d0396a06df41700f3ce5885023395a4fcda13ee938b1",
-      "published_at": "2026-12-18T14:15:16+00:00",
-      "region": "América do Norte",
-      "theme": "Política Internacional"
-    },
-    {
       "title": "Germany Gives Vast New Powers to Intelligence Agencies",
       "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
       "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
@@ -1144,17 +1188,6 @@
       "published_at": "2026-12-18T13:58:02+00:00",
       "region": "América do Norte",
       "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Estados da Alemanha decidem estudar proibição da AfD",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/estados-da-alemanha-decidem-estudar-proibicao-da-afd.shtml",
-      "summary": "Os estados da Alemanha vão estudar a proibição da AfD (Alternativa para a Alemanha), o partido de extrema direita do país. A decisão foi tomada nesta sexta-feira (18), em Berlim, pelo Bundesrat, a Câmara Alta do sistema político alemão.\nLeia mais (12/18/2026 - 10h53)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/18/17976002906b253422d1ea2_1797600290_3x2_rt.jpg",
-      "published_at": "2026-12-18T13:53:00+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
     },
     {
       "title": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
@@ -1177,17 +1210,6 @@
       "published_at": "2026-12-18T13:10:57+00:00",
       "region": "América do Sul",
       "theme": "Economia Internacional"
-    },
-    {
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
-      "published_at": "2026-12-18T12:49:23+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
     },
     {
       "title": "Cecília Meireles: a poeta que não aceitou ser chamada de poetisa",
@@ -1278,17 +1300,6 @@
       "theme": "Outros / Multitemático"
     },
     {
-      "title": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
-      "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
-      "summary": "Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945",
-      "source": "El País - Internacional",
-      "origin": "internacional",
-      "image": "https://imagenes.elpais.com/resizer/v2/PJCAO4WKIRLYTDNIWAOU76SH2E.jpg?auth=b02b328f23a70c94f99219119afd8d18147f3b76b79b3371bc369f70cb094e61",
-      "published_at": "2026-12-18T11:37:31+00:00",
-      "region": "Global",
-      "theme": "Política Internacional"
-    },
-    {
       "title": "Coreia do Norte acusa Japão de se tornar 'Estado de guerra' por mudança de doutrina militar",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/18/coreia-do-norte-acusa-japao-se-preparar-estado-de-guerra-submarinos-nucleares.ghtml",
       "summary": "     Presidente da Coreia do Norte, Kim Jong-un, visita instalação de enriquecimento de urânio e pesquisa nuclear em imagem publicada pela mídia norte-coreana em 26 de novembro de 2026.\nKCNA via REUTERS\nO Japão está reforçando sua postura militar para adquirir capacidades de ataque preventivo em sua...",
@@ -1331,17 +1342,6 @@
       "published_at": "2026-12-18T10:27:39+00:00",
       "region": "Oriente Médio",
       "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Deslizamento de terra nos Andes peruanos deixa 19 mortos",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/18/deslizamento-andes-peru-deixa-mortos.ghtml",
-      "summary": "     Deslizamento de terra deixa mortos no Peru\nUm deslizamento de lama matou 19 pessoas e afetou dezenas de famílias afetadas na região de Huancavelica, nos Andes do Peru, informaram as autoridades na quinta-feira (17). \nEntre as vítimas fatais estão 11 mulheres e oito homens, incluindo três crianç...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/7e3IQxxV0ALSxEV-RrOdjvea0IU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/n/B8QYSbRUGckkMDYUzmFg/design-sem-nome-2026-12-18t071214.465.jpg",
-      "published_at": "2026-12-18T10:03:36+00:00",
-      "region": "América do Sul",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
     },
     {
       "title": "Why Europe Struggles to Stop Russia’s Shadow War",
