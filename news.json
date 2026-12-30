@@ -1,16 +1,907 @@
 {
-  "last_updated": "2026-12-30T16:43:44.552005+00:00",
+  "last_updated": "2026-12-30T22:36:27.656470+00:00",
   "articles": [
     {
-      "title": "Trump: negociações com Cuba estão em andamento, mas 'paciência' dos EUA 'não é ilimitada'",
-      "url": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
-      "summary": "Mais cedo, em reunião no Conselho de Segurança da ONU, representante dos EUA argumentou que Trump agiu \"corretamente\" ao atacar diante de uma \"crescente ameaça militar ofensiva\". Representante de Cuba classificou a justificativa americana como \"totalmente caluniosa e falsa\".",
-      "source": "BBC News Brasil",
+      "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+      "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+      "summary": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-30T22:31:22+00:00",
+      "region": "Global",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Lula anuncia 21 ministros e completa equipe de seu 4º mandato",
+      "url": "https://www.poder360.com.br/poder-governo/lula-anuncia-21-ministros-e-completa-equipe-de-seu-4o-mandato/",
+      "summary": "Presidente terá 41 ministros a partir de 5 de janeiro; últimos nomes foram anunciados em transmissão ao vivo com Janones",
+      "source": "Poder360",
       "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b98f/live/0cccc550-03bf-11f2-857b-116d6e26972c.jpg",
-      "published_at": "2026-12-30T16:43:35.247451+00:00",
+      "image": "https://static.poder360.com.br/uploads/2026/11/Lula-Embaixadores-Credenciais-24Nov2026-5-1200x675.jpg",
+      "published_at": "2026-12-30T22:26:45+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Ouro fecha em queda pressionado por juros longos dos Treasuries e dólar forte",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ouro-fecha-em-queda-pressionado-por-juros-longos-dos-treasuries-e-dolar-forte/",
+      "summary": "Commodity recua 0,86% na Bolsa de Nova York e pode registrar o pior desempenho anual desde 2013 segundo especialistas",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2025binary_LYNXNPEL540H2-BASEIMAGE.jpg?w=800&h=567&crop=1",
+      "published_at": "2026-12-30T22:25:28+00:00",
       "region": "América do Sul",
       "theme": "Economia Internacional"
+    },
+    {
+      "title": "MP cobra da Light medidas emergenciais para conter apagões no Rio; 32 mil imóveis seguem sem energia às vésperas do Ano-Novo",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/mp-cobra-da-light-medidas-emergenciais-para-conter-apagoes-no-rio-32-mil-imoveis-seguem-sem-energia-as-vesperas-do-ano-novo/",
+      "summary": "Promotoria de Justiça faz exigência após falta de energia atingir diversos bairros da capital fluminense desde a última terça-feira (29)",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/apagao-e1798669502630.jpeg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-30T22:21:10+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "Boulos, Padilha e outros sete seguirão à frente dos mesmos ministérios no novo governo Lula",
+      "url": "https://www.cnnbrasil.com.br/politica/boulos-padilha-e-outros-sete-seguirao-a-frente-dos-mesmos-ministerios-no-novo-governo-lula/",
+      "summary": "Outros nomes, como Miriam Belchior, Luciana Santos e Márcio Elias Rosa, seguirão no primeiro escalão, mas em novas funções",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Guilherme-Boulos-e-Alexandre-Padilha.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-30T22:17:05+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Renda fixa lidera ranking de investimentos em 2026, enquanto Bitcoin registra pior desempenho, com queda de 42,17%; veja lista",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/renda-fixa-lidera-ranking-de-investimentos-em-2026-enquanto-bitcoin-registra-pior-desempenho-com-queda-de-42-17-veja-lista/",
+      "summary": "CDI acumula valorização de 13,92% no ano, em meio à manutenção dos juros em patamares elevados; poupança supera rentabilidade do Ibovespa",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/Ibovespa-mercado-financeiro-bolsa-IA.png?w=1200&h=630&crop=1",
+      "published_at": "2026-12-30T22:16:32+00:00",
+      "region": "América do Sul",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "Mulheres ocuparão menos de um quarto dos postos no novo primeiro escalão de Lula; serão 10 entre 41 nomes",
+      "url": "https://www.cnnbrasil.com.br/politica/mulheres-ocuparao-menos-de-um-quarto-dos-postos-no-novo-primeiro-escalao-de-lula-serao-10-entre-41-nomes/",
+      "summary": "Número supera o da composição atual, mas fica abaixo das 11 ministras que iniciaram o terceiro mandato do petista, em 2023",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/01/margareth_menezes_ministra_cultura_01.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-30T22:15:10+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
+      "url": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ministro do STF baseia decisão na alegação de que Bolsonaro teria sido líder de organização criminosa. Defesa do ex-presidente afirmou que pretende recorrer, e caso pode ser julgado pela Primeira Turma do STF.",
+      "source": "BBC News Brasil",
+      "origin": "brasil",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1aa3/live/33818c40-048b-11f2-83aa-1be806eb3ef7.png",
+      "published_at": "2026-12-30T22:07:56+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Petróleo tem queda pelo 5º pregão consecutivo com expectativas de excesso de oferta para 2027",
+      "url": "https://www.cnnbrasil.com.br/economia/petroleo-tem-queda-pelo-5o-pregao-consecutivo-com-expectativas-de-excesso-de-oferta-para-2027/",
+      "summary": "Perspectivas de excesso de oferta nos Estados Unidos e liquidez reduzida no fim de ano pressionaram as cotações do WTI e do Brent",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBK1NS-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "published_at": "2026-12-30T22:07:11+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "São Paulo iguala recorde de calor em dezembro pelo 2º dia seguido",
+      "url": "https://www.poder360.com.br/poder-brasil/sao-paulo-iguala-recorde-de-calor-em-dezembro-pelo-2o-dia-seguido/",
+      "summary": "Capital paulista registrou 37,2 °C nesta 4ª feira (30.dez); temperaturas podem superar os 40 °C no oeste do Estado",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2025/02/novo_masp_sp-scaled.jpg",
+      "published_at": "2026-12-30T22:07:10+00:00",
+      "region": "América do Sul",
+      "theme": "Meio Ambiente e Clima"
+    },
+    {
+      "title": "Lula confirma Fonteles na Educação, Freixo nos Direitos Humanos e João Campos na Ciência; veja todos os nomes",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-fonteles-na-educacao-freixo-nos-direitos-humanos-e-joao-campos-na-ciencia-veja-todos-os-nomes/",
+      "summary": "",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Fonteles-Freixo-e-Campos.png?w=1200&h=630&crop=1",
+      "published_at": "2026-12-30T22:06:50+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Rússia e Ucrânia se acusam de bombardeios mortais antes de trégua de Ano Novo",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-e-ucrania-se-acusam-de-bombardeios-mortais-antes-de-tregua-de-ano-novo.shtml",
+      "summary": "Rússia e Ucrânia se acusaram mutuamente de realizar ataques mortais nesta quarta-feira (30), horas antes da entrada em vigor de uma trégua de 48 horas para o Ano-Novo, mediada pelos Estados Unidos.\nLeia mais (12/30/2026 - 19h00)",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986669856b357ae9bfd9d_1798666985_3x2_lg.jpg",
+      "published_at": "2026-12-30T22:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Marinho chama de “erro” fim da taxa das blusinhas",
+      "url": "https://www.poder360.com.br/poder-economia/marinho-chama-de-erro-fim-da-taxa-das-blusinhas/",
+      "summary": "Ministro do Trabalho defende que nova equipe econômica reavalie medida e cita efeitos sobre indústria e comércio",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2025/08/blusinhas.png",
+      "published_at": "2026-12-30T21:59:50+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Presidente do Panamá rebate Trump após ironia sobre acordo do canal",
+      "url": "https://www.poder360.com.br/poder-internacional/presidente-do-panama-rebate-trump-apos-ironia-sobre-acordo-do-canal/",
+      "summary": "Republicano afirmou que os EUA venderam o controle da infraestrutura por US$ 1 ao país da América Central e ironizou os termos do acordo",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2024/08/jose-paul-mulino-panama.jpeg",
+      "published_at": "2026-12-30T21:50:33+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
+      "url": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses, sua mãe, Vilma Maria Silva, e a babá da criança, Kátia Regina Nunes.",
+      "source": "BBC News Brasil",
+      "origin": "brasil",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b285/live/087212c0-0438-11f2-83aa-1be806eb3ef7.jpg",
+      "published_at": "2026-12-30T21:49:06+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "summary": "Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798667268.jpg?resize=1920%2C1080&quality=80",
+      "published_at": "2026-12-30T21:48:32+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Motiva incorpora trecho da BR-101 em SC e prevê R$ 5 bilhões em investimentos",
+      "url": "https://www.cnnbrasil.com.br/infra/motiva-incorpora-trecho-da-br-101-em-sc-e-preve-r-5-bilhoes-em-investimentos/",
+      "summary": "Aditivo com a ANTT inclui 66,89 quilômetros na concessão, obras de túneis no Morro dos Cavalos e ampliação de capacidade; reequilíbrio prevê aumento tarifário real médio anual de 19,1% até 2033",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/04/br101saomateus-e1714391583469.jpg?w=617&h=336&crop=1",
+      "published_at": "2026-12-30T21:47:09+00:00",
+      "region": "América do Sul",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "Federal Reserve estima novas altas de juros nos EUA em 2027",
+      "url": "https://www.poder360.com.br/poder-internacional/federal-reserve-estima-novas-altas-de-juros-nos-eua-em-2027/",
+      "summary": "Ata mostra que inflação deixou de se aproximar da meta de 2%; demanda aquecida e investimentos em IA pressionam preços",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/10/dolar-1200x675.jpg",
+      "published_at": "2026-12-30T21:45:30+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "VÍDEO: Avião militar ultrapassa pista de aeroporto e explode no Equador",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/video-aviao-militar-ultrapassa-pista-de-aeroporto-e-explode-no-equador.ghtml",
+      "summary": "     Avião militar atravessa pista e explode no Equador\nUm avião militar explodiu após ultrapassar os limites da pista de um aeroporto em Cuenca, no Equador, nesta quarta-feira (30). O acidente foi registrado por uma câmera de segurança. Veja o vídeo acima.\nSegundo a imprensa local, a aeronave da Fo...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/0SJ9__E2M1Ma0OcxWnGJl1Dy5lo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/2/4Iqy4PSaixkNbAdMjuOA/ha0oee0w4aa7d3g.jpg",
+      "published_at": "2026-12-30T21:39:45+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Governo atende agro e adia novamente exigência do Prodes para liberar crédito rural",
+      "url": "https://www.cnnbrasil.com.br/agro/governo-atende-agro-e-adia-novamente-exigencia-do-prodes-para-liberar-credito-rural/",
+      "summary": "Regra que condiciona financiamentos à comprovação de regularidade ambiental foi prorrogada para abril de 2027 para imóveis com mais de 15 módulos fiscais",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ChatGPT-Image-11-de-mai.-de-2026-11_43_59.png?w=1200&h=630&crop=1",
+      "published_at": "2026-12-30T21:38:34+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal",
+      "summary": "\n                    \n\t\t\t\tMais de 100 especialistas em direito internacional sediados nos Estados Unidos (EUA) classificaram a agressão militar do governo Donald Trump contra Cuba como “ilegal” e uma violação da Carta das Nações Unidas (ONU).\n\n“O recurso da força pelos EUA contra Cuba é claramente i...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-30T21:38:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Vini Jr. homenageia Diógenes e cobra investigação das autoridades: “Simples passeio destruiu família”",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/vini-jr-homenageia-diogenes-e-cobra-investigacao-das-autoridades-simples-passeio-destruiu-familia/",
+      "summary": "Atacante do Real Madrid prestou condolências após morte de goleiro do Santos",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/vini_real_madrid_9d04d0-e1798665844829.jpg?w=1200&h=630&crop=1",
+      "published_at": "2026-12-30T21:36:47+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Brasileira"
+    },
+    {
+      "title": "Bares cortam vagas e sobem preços após fim da escala 6 X 1",
+      "url": "https://www.poder360.com.br/poder-economia/bares-cortam-vagas-e-sobem-precos-apos-fim-da-escala-6-x-1/",
+      "summary": "Pesquisa da Abrasel indica que 8% reduziram equipes e 25% contrataram; 70% elevaram ou decidiram elevar preços",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/12/ilustracao-fim-da-6-X-1-em-bares-e-restaurantes-1200x675.png",
+      "published_at": "2026-12-30T21:35:24+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "ABAG defende ampliar reciprocidade comercial contra União Europeia para além das carnes",
+      "url": "https://www.cnnbrasil.com.br/agro/abag-defende-ampliar-reciprocidade-comercial-contra-uniao-europeia-para-alem-das-carnes/",
+      "summary": "Entidade sugere que governo brasileiro avalie contramedidas relacionadas à lei antidesmatamento europeia e às exigências sanitárias sobre produtos como o azeite de oliva",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXNPEMAM0JO-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "published_at": "2026-12-30T21:35:06+00:00",
+      "region": "América do Sul",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "Ações dos EUA caem com o aumento da incerteza em relação à IA",
+      "url": "https://www.cnnbrasil.com.br/economia/money/acoes-dos-eua-caem-com-o-aumento-da-incerteza-em-relacao-a-ia/",
+      "summary": "Investidores analisam ata do Fed e polêmica envolvendo o uso secreto de modelos da Anthropic pela SpaceX",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBT11P-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "published_at": "2026-12-30T21:35:04+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "Viúva de Diógenes diz que condutor da lancha não voltou para resgate: “Eu supliquei”; defesa nega omissão de socorro",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/viuva-de-diogenes-diz-que-condutor-da-lancha-nao-voltou-para-resgate-eu-supliquei-defesa-nega-omissao-de-socorro/",
+      "summary": "Maria Clara Coutinho afirma que embarcação estava em velocidade \"muito alta\" e tinha só um colete; goleiro do Santos e outras três pessoas morreram",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes_jogador_santos-e1798647233762.jpg?w=1109&h=624&crop=1",
+      "published_at": "2026-12-30T21:32:18+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Marinho culpa juros altos e tarifaço de Trump por perda de empregos",
+      "url": "https://www.poder360.com.br/poder-economia/marinho-culpa-juros-altos-e-tarifaco-de-trump-por-perda-de-empregos/",
+      "summary": "Ministro do Trabalho critica política monetária do BC e diz que abertura de novos mercados evitou uma “catástrofe” no Brasil",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/12/Luiz-Marinho-Divulgacao-MTE-1200x675.jpg",
+      "published_at": "2026-12-30T21:32:00+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "STJ mantém prisão de denunciado como operador do PCC",
+      "url": "https://www.poder360.com.br/poder-justica/stj-mantem-prisao-de-denunciado-como-operador-do-pcc/",
+      "summary": "Danillo Rosário responde por organização criminosa e lavagem de dinheiro; habeas corpus ainda será julgado",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/05/fachada-STJ.jpg",
+      "published_at": "2026-12-30T21:31:26+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Olavo Noleto, atual presidente da ABDI, será o número 2 da Secom",
+      "url": "https://www.cnnbrasil.com.br/politica/olavo-noleto-atual-presidente-da-abdi-sera-o-numero-2-da-secom/",
+      "summary": "Quadro histórico do PT e com ampla experiência na administração federal, ele foi escolhido como secretário-executivo do futuro ministro Reginaldo Lopes",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/olavo-noleto.png?w=528&h=363&crop=1",
+      "published_at": "2026-12-30T21:26:37+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Tragédia em Búzios: polícia faz perícia na embarcação que levava a família do goleiro do Santos",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/tragedia-em-buzios-policia-faz-pericia-na-embarcacao-que-levava-a-familia-do-goleiro-do-santos/",
+      "summary": "Testemunhas relatam que o condutor da embarcação não passou instruções de segurança aos passageiros e fugiu do local sem prestar socorro às vítimas",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/JOGADOR-DO-SANTOS7.png?w=1200&h=630&crop=1",
+      "published_at": "2026-12-30T21:25:49+00:00",
+      "region": "América do Sul",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+      "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+      "summary": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-nkorea-cuba-pqfm/30int-nkorea-cuba-pqfm-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-30T21:25:28+00:00",
+      "region": "Ásia",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Guterres agradece colegas em 'último dia de trabalho' como secretário-geral da ONU e deseja sucesso a Catherine Pollard",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/guterres-agradece-colegas-em-ultimo-dia-de-trabalho-como-secretario-geral-da-onu-e-deseja-sucesso-a-catherine-pollard.ghtml",
+      "summary": "     António Guterres deixa comando da ONU após uma década\nEm um breve discurso no saguão do quartel-general das Nações Unidas em Nova York, o secretário-geral António Guterres, agradeceu seus colegas em seu \"último dia de trabalho\", nesta quarta-feira (30), e desejou sucesso a Catherine Pollard, qu...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/ySRrAQmYBX8oAMuQHUpiT6dpd2I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/q/Tt5egBTXu6CnKTxuyxLA/2026-12-16t175438z-1820028267-rc259papwba6-rtrmadp-3-un-secretarygeneral.jpg",
+      "published_at": "2026-12-30T21:22:22+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-inicia-operacao-reveillon-20262027-nesta-quinta-feira",
+      "summary": "\n                    \n\t\t\t\tA Polícia Rodoviária Federal (PRF) começa às 0h desta quinta-feira (31) a Operação Ano Novo 2026 nas rodovias federais. A fiscalização irá até as 23h59 do próximo domingo (3) para garantir a mobilidade e segurança viária neste fim e início de ano.\n\nO período é marcado por c...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-30T21:20:00+00:00",
+      "region": "América do Sul",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Cleitinho aciona TCU contra reajuste no auxílio-moradia do Senado",
+      "url": "https://www.poder360.com.br/poder-congresso/cleitinho-aciona-tcu-contra-reajuste-no-auxilio-moradia-do-senado/",
+      "summary": "Governador eleito de Minas Gerais também questiona pagamento de auxílio-mudança a congressistas reeleitos",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/12/Cleitinho-Azevedo-1200x675.jpg",
+      "published_at": "2026-12-30T21:10:27+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+      "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-30T21:07:09+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Brasil fecha 71.227 vagas para trabalhadores de 30 anos ou mais",
+      "url": "https://www.poder360.com.br/poder-economia/brasil-fecha-71-227-vagas-para-trabalhadores-de-30-anos-ou-mais/",
+      "summary": "Saldo negativo contrasta com a abertura de 65.986 postos de trabalho para jovens de até 24 anos em novembro",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/10/mte-agencia-brasil-1024x675.jpg",
+      "published_at": "2026-12-30T21:06:29+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "published_at": "2026-12-30T21:03:27+00:00",
+      "region": "América do Norte",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "summary": "The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23114679191877-1798661328_6ef733-1798661796.jpg?resize=1200%2C630&quality=80",
+      "published_at": "2026-12-30T21:02:50+00:00",
+      "region": "Oriente Médio",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798662736.jpg?resize=1920%2C1080&quality=80",
+      "published_at": "2026-12-30T21:00:10+00:00",
+      "region": "América do Norte",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "summary": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b356f605764-1798664032.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-30T20:55:39+00:00",
+      "region": "América do Norte",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/protesto-em-santarem-cobra-medidas-urgentes-contra-queimadas-e-fumaca",
+      "summary": "\n                    \n\t\t\t\tUma manifestação em frente à Prefeitura de Santarém, no oeste do Pará, cobra medidas urgentes das autoridades para combater queimadas e fumaça que há meses intoxicam a população local.\n\nO ato reúne representantes dos povos indígenas, de comunidades tradicionais, movimentos ...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-30T20:48:00+00:00",
+      "region": "América do Sul",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+      "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+      "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b3559639347d-1798658403.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-30T20:41:40+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355f17-1798659863.jpg?resize=1200%2C630",
+      "published_at": "2026-12-30T20:40:36+00:00",
+      "region": "Oriente Médio",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Greece to enforce social media ban for under-15s from January 1",
+      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+      "summary": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6af1e872-1794238578.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-30T20:35:04+00:00",
+      "region": "América do Norte",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Moraes reduz pena de oficiais da PMDF condenados pelo 8 de janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-oficiais-da-pmdf-condenados-pelo-8-de-janeiro",
+      "summary": "\n                    \n\t\t\t\tO ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) reduzir em dois anos as penas de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal (PMDF) condenados no processo da trama golpista.\n\nMoraes aceitou pedido ...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-30T20:31:00+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "New Ukraine peace talks possible in January, Kremlin says",
+      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+      "summary": "President Vladimir Putin called President Trump to tell him he wants a &#039;comprehensive&#039; settlement, not just a pause.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355f3c-1798659900.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-30T20:26:15+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
+      "summary": "\n                    \n\t\t\t\tEntrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês). \n\nA legislação exige dos exportadores a comprovação de que os produtos não tenham origem em áreas florestais desmatadas a partir de 1º de janeiro de 202...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-30T20:25:00+00:00",
+      "region": "América do Sul",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood",
+      "url": "https://www.france24.com/en/culture/20261230-look-back-at-those-we-lost-in-2026-from-dolly-parton-to-jesse-jackson-and-clint-eastwood",
+      "summary": "A number of iconic personalities passed away in 2026, including political activists, legendary entertainers and long-serving political figures. From Dolly Parton to Jesse Jackson and from Gloria Steinem to Clint Eastwood, FRANCE 24 looks back at some of those we lost this past year.",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/a8dcd0fa-0470-11f2-a8fa-595a5dbdf734/w:1024/p:16x9/myad68iy.jfif",
+      "published_at": "2026-12-30T20:22:05+00:00",
+      "region": "Global",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "'Como seguir em frente depois de perder a vida que amávamos?': o recomeço de dublê após grave acidente nas filmagens de 'Resident Evil'",
+      "url": "https://www.bbc.com/portuguese/articles/ckq667rmlz91o?at_medium=RSS&at_campaign=rss",
+      "summary": "Olivia Jackson conta como aceitou as lesões que mudaram sua vida em um acidente durante suas filmagens como dublê.",
+      "source": "BBC News Brasil",
+      "origin": "brasil",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa39/live/de7a8b60-f7cf-11f1-9602-df1e2a6c7f07.jpg",
+      "published_at": "2026-12-30T20:21:32+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+      "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+      "summary": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-uae-flydubai-hlmf/30int-uae-flydubai-hlmf-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-30T20:05:08+00:00",
+      "region": "Oriente Médio",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Netanyahu se recusa a deixar residência oficial de Israel, e novo premiê se abriga em hotel",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/netanyahu-se-recusa-a-deixar-residencia-oficial-de-israel-e-novo-premie-se-abriga-em-hotel.ghtml",
+      "summary": "     Israel fala em 'novo capítulo' nas relações com o Brasil após saída de Netanyahu\nGadi Eisenkot conseguiu tirar Benjamin Netanyahu do poder em Israel. Por outro lado, quase três semanas depois de assumir o cargo de primeiro-ministro,  ele ainda enfrenta um problema: fazer com que o antecessor de...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/uDMlPnYHX34IhvEzIu6iXiG9uMI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/A/G/1kB3X3QAeBMrGMnr4LKg/2025-05-21t193922z-717664861-rc2imeablxow-rtrmadp-3-israel-politics-netanyahu.jpg",
+      "published_at": "2026-12-30T20:02:10+00:00",
+      "region": "América do Sul",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+      "summary": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-turkey-s400-1-mzkv/30int-turkey-s400-1-mzkv-mediumSquareAt3X.jpg",
+      "published_at": "2026-12-30T19:59:42+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Moraes mantém penas de aliados de Bolsonaro por trama golpista",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista",
+      "summary": "\n                    \n\t\t\t\tO ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) manter a condenação de aliados do ex-presidente Jair Bolsonaro que foram condenados no processo da trama golpista.\n\nAssim como ocorreu no caso do ex-presidente, Moraes negou a...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-30T19:52:00+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
+      "summary": "\n                    \n\t\t\t\tNovas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal (DPF) em 1,82% em novembro, para R$ 9,67 trilhões, mostra o Relatório Mensal da Dívida, divulgado pelo Tesouro Nacional nesta quarta-feira (30).\n\nO valor repres...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-30T19:51:00+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "Carro invade loja nos EUA; três pessoas ficam feridas e precisam de atendimento médico",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/carro-invade-loja-nos-eua-tres-pessoas-ficam-feridas-e-precisam-de-atendimento-medico.shtml",
+      "summary": "Um carro invadiu uma loja da rede Hobby Lobby em Wheat Ridge, no estado do Colorado, nos Estados Unidos, na segunda-feira (28). Três pessoas ficaram feridas, tiveram de ser atendidas em hospital e já receberam alta, segundo a polícia local.\nLeia mais (12/30/2026 - 16h31)",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986583226b35591291b8c_1798658322_3x2_xl.jpg",
+      "published_at": "2026-12-30T19:31:00+00:00",
+      "region": "América do Sul",
+      "theme": "Saúde"
+    },
+    {
+      "title": "Violência contra árabes cresce em Israel e reaviva lembranças do assassinato de premiê em 1995",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/violencia-contra-arabes-cresce-em-israel-e-reaviva-lembrancas-do-assassinato-de-premie-em-1995.shtml",
+      "summary": "A escalada da violência contra cidadãos árabes em Israel, desencadeada pelo fim do governo do primeiro-ministro Binyamin Netanyahu, desperta entre especialistas em segurança lembranças de alguns dos períodos mais sombrios da história recente do país.\nLeia mais (12/30/2026 - 16h27)",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986587006b355a8ca378a_1798658700_3x2_rt.jpg",
+      "published_at": "2026-12-30T19:27:00+00:00",
+      "region": "América do Sul",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Surto de cólera deixa nove mortos e mais de 760 infectados em Moçambique",
+      "url": "https://g1.globo.com/saude/noticia/2026/12/30/surto-de-colera-deixa-nove-mortos-e-mais-de-760-infectados-em-mocambique.ghtml",
+      "summary": "     Mortes ocorreram entre 20 de novembro e 28 de dezembro, de acordo com um boletim sanitário do governo\nTsvangirayi Mukwazhi / AP Photo/Tsvangirayi Mukwazhi\nUm surto de cólera deixou nove mortos e 766 infectados na província de Nampula, no norte de Moçambique, segundo informações divulgadas pelas...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/NG_mJ68RnLX3Wie_qkHG_ZXPFLY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/q/6D7I4xRkyyF5JXsRP62Q/ap26352387894333-1-.jpg",
+      "published_at": "2026-12-30T19:26:57+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg",
+      "published_at": "2026-12-30T19:17:46+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/familia-na-inglaterra-e-condenada-por-manter-84-caes-em-condicoes-tao-ruins-que-fizeram-policial-vomitar.ghtml",
+      "summary": "     Um agente da organização que fez o resgate descreveu a imagem dos cachorros Springer spaniel ingleses na escada como algo saído de um 'filme de terror'\nRSPCA\nUma família que mantinha 84 cães e dois gatos em condições deploráveis em sua casa em Doncaster, no norte da Inglaterra, foi proibida de ...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/Zw7Z93VGMTAwX5Mi_vEjwZ4C4C8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/V/2BSKYFRtCrlK2bfbUwLg/9cc3e2b4-e9ea-467b-a123-0aeafa76f921-1-.png",
+      "published_at": "2026-12-30T18:51:05+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
+      "published_at": "2026-12-30T18:49:24+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
+      "summary": "\n                    \n\t\t\t\tO ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) negar a redução da condenação do ex-presidente Jair Bolsonaro no processo da trama golpista.\n\nNa decisão, o ministro rejeitou pedido dos advogados do ex-presidente para reduzi...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-30T18:48:00+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml",
+      "summary": "     Marco Rubio é o rosto da política externa de Trump como seu secretário de Estado.\nReuters\nMarco Rubio já foi um crítico ferrenho de Donald Trump. Durante a campanha das primárias republicanas de 2016, que ele perdeu, Rubio constantemente chamava Trump de \"impostor\". \nEm resposta, Trump o apelid...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/qgi2GfCebZAqIzwnW6IqvPJNMtg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/2/KWAR9kTbmbAnTbfI0hZQ/imagem-cortada-89-.jpg",
+      "published_at": "2026-12-30T18:32:36+00:00",
+      "region": "América do Sul",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Moraes mantém pena de Bolsonaro apesar da Lei da Dosimetria",
+      "url": "https://www.dw.com/pt-br/moraes-mantém-pena-de-bolsonaro-apesar-da-lei-da-dosimetria/a-80323141?maca=bra-rss-br-all-1030-xml-mrss",
+      "summary": "Ministro do STF rejeita pedido da defesa para reduzir condenação de 27 anos e três meses. Decisão considera que crimes foram cometidos em contextos distintos.",
+      "source": "Deutsche Welle",
+      "origin": "internacional",
+      "image": "https://static.dw.com/image/74864313_6.jpg",
+      "published_at": "2026-12-30T18:32:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-cassa-aposentadoria-de-silvinei-vasques",
+      "summary": "\n                    \n\t\t\t\tO governo federal cassou a aposentadoria de Silvinei Vasques, ex-diretor-geral da Polícia Rodoviária Federal (PRF), condenado pelo Supremo Tribunal Federal (STF) por participação na trama golpista. A medida foi publicada nesta quarta-feira (30) no Diário Oficial da União (D...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-30T18:31:00+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Tempo seco aumenta alertas de baixa umidade e calor no país",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/tempo-seco-aumenta-alertas-de-baixa-umidade-e-calor-no-pais",
+      "summary": "\n                    \n\t\t\t\tO tempo extremo continua a atingir o Brasil, pelo menos até o fim de semana. O Instituto Nacional de Meteorologia (Inmet) mantém sete alertas ativos no país, enquanto o Painel de Monitoramento de Condições Climáticas do Ministério da Saúde indica 536 municípios com algum gr...",
+      "source": "Agência Brasil",
+      "origin": "brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "published_at": "2026-12-30T18:30:00+00:00",
+      "region": "América do Sul",
+      "theme": "Saúde"
+    },
+    {
+      "title": "Inteligência dos EUA avalia que regime cubano segue firme e sem risco de colapsar, diz TV",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/inteligencia-dos-eua-avalia-que-regime-cubano-segue-fortalecido-apesar-de-um-ano-de-pressao-de-trump-diz-tv.ghtml",
+      "summary": "     O presidente de Cuba, Miguel Díaz-Canel (ao centro), agita uma bandeira cubana durante uma manifestação na Praça Anti-Imperialista, em frente à Embaixada dos Estados Unidos, em Havana, em 28 de dezembro de 2026, após um ataque militar americano contra uma instalação militar no porto da cidade.\n...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/cmlBYsIXAWabH24W6_bPAL3BUtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/L/YtMMzFRRaFxzqgPEGxvg/afp-20261228-e3jy767-v1-midres-cubausconflictattackprotest.jpg",
+      "published_at": "2026-12-30T18:24:15+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar",
+      "url": "https://www.bbc.com/portuguese/articles/c50mm9n2z1lko?at_medium=RSS&at_campaign=rss",
+      "summary": "David Parkes, juntamente com sua esposa e filho, estão proibidos por tempo indeterminado de manter animais.",
+      "source": "BBC News Brasil",
+      "origin": "brasil",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/98db/live/26a15d20-0454-11f2-b462-6bbda1ac84cb.jpg",
+      "published_at": "2026-12-30T18:16:26+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+      "published_at": "2026-12-30T18:09:22+00:00",
+      "region": "Global",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina",
+      "url": "https://www.bbc.com/portuguese/articles/c8933krld9rgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Filho de imigrantes cubanos, Marco Rubio já foi um dos principais críticos de Trump. Agora, como secretário de Estado, ele tem a missão de negociar com Cuba.",
+      "source": "BBC News Brasil",
+      "origin": "brasil",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2a2/live/e06c2d60-03b0-11f2-83aa-1be806eb3ef7.png",
+      "published_at": "2026-12-30T18:08:30+00:00",
+      "region": "América do Sul",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Rússia e Ucrânia trocam prisioneiros em meio a ataques",
+      "url": "https://www.dw.com/pt-br/rússia-e-ucrânia-trocam-prisioneiros-em-meio-a-ataques/a-80322967?maca=bra-rss-br-all-1030-xml-mrss",
+      "summary": "Enquanto 700 militares são libertados, bombardeios deixam mortos e provocam apagões. Nova trégua de 48 horas está prevista para o Ano-Novo.",
+      "source": "Deutsche Welle",
+      "origin": "internacional",
+      "image": "https://static.dw.com/image/80322779_6.jpg",
+      "published_at": "2026-12-30T18:05:00+00:00",
+      "region": "Europa",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+      "published_at": "2026-12-30T18:02:06+00:00",
+      "region": "América do Norte",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "German police charge man with murder after fire triggers apartment collapse",
+      "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+      "summary": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people. Police said the suspect was found injured near the site of the blast and is not fit f...",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/d850465a-0475-11f2-ad25-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3HP498-v1-HighRes-GermanyAccidentBuilding.jpg",
+      "published_at": "2026-12-30T17:56:06+00:00",
+      "region": "América do Norte",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "Chefe da ONU pede que houthis libertem funcionários da ONU presos no Iêmen",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/guterres-insta-houthis-do-iemen-a-libertar-pessoal-da-onu-retido.ghtml",
+      "summary": "     Secretário-geral da ONU, António Guterres\nTIMOTHY A. CLARY / AFP\nO secretário-geral das Nações Unidas, António Guterres, pediu nesta quarta-feira (30) que os houthis libertem todos os funcionários da ONU detidos no Iêmen. O apelo foi feito às vésperas do fim de seu mandato, que se encerra nesta...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/yC79BuomhhRa3uso5f6Hh3jvu8Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/9/xSsxBiSFSBxi8PNjkaZw/afp-20261228-e3jb9mg-v1-midres-unuscubadiplomacyconflict.jpg",
+      "published_at": "2026-12-30T17:48:56+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Trump defende ataque a Cuba em discurso para aliados; Cuba chama ataque de 'agressão covarde'",
+      "url": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
+      "summary": "     Trump defende ataque a Cuba em discurso para aliados; Cuba chama ataque de 'agressão covarde' Na Flórida, presidente dos EUA recebe Javier Milei e outros aliados para reunião do Escudo das Américas. Mais cedo, na ONU, Cuba e outros países condenaram a ação militar. Os Estados Unidos lançaram um...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/jsvsTCemh9v2IN3wiWM5toV0MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/2/9a1rIBRsuOL0KKlppyBw/2026-12-29t152640z-983301027-rc2rhpai6eb3-rtrmadp-3-cuba-crisis-usa-un.jpg",
+      "published_at": "2026-12-30T17:48:12+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Ukraine war: The battle goes underground",
+      "url": "https://www.france24.com/en/ukraine-war-the-battle-goes-underground",
+      "summary": "As drone attacks become an increasingly serious threat on the battlefield, Russian and Ukrainian forces are moving underground, building artillery positions, training camps and field hospitals deep beneath the earth's surface to protect troops and military operations. Loïc Chalavon and Yuka Royer re...",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/f853f2d0-0475-11f2-80e8-dda51d11c6f2/w:1024/p:16x9/EN-20261230-160250-160425-CS.jpg",
+      "published_at": "2026-12-30T17:27:23+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Malagasy police combat seasonal crime wave",
+      "url": "https://www.france24.com/en/malagasy-police-combat-seasonal-crime-wave",
+      "summary": "In Madagascar, police have stepped up security in the capital, Antananarivo, ahead of the end-of-year holidays, when urban crime traditionally rises as people seek quick cash to finance the festivities. A major operation launched two months ago has deployed 60 armed officers from the Mahomby task fo...",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/bbe5a23a-0461-11f2-a2b4-b345180e84f4/w:1024/p:16x9/EN-20261229-215223-215439-CS.jpg",
+      "published_at": "2026-12-30T17:20:15+00:00",
+      "region": "Global",
+      "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Ataque a Cuba pode ampliar pressão dos EUA sobre América Latina, analisam professores do IDP",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/ataque-a-cuba-pode-ampliar-pressao-dos-eua-sobre-america-latina-analisam-professores-do-idp.shtml",
+      "summary": "Professores de relações internacionais do IDP (Instituto Brasileiro de Ensino, Desenvolvimento e Pesquisa) avaliam que o ataque militar dos Estados Unidos a Cuba, realizado na madrugada de segunda (28), representa uma mudança na política de Washington para a América Latina e pode ampliar a instabili...",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/27/17984094896b318d11c8ddc_1798409489_3x2_rt.jpg",
+      "published_at": "2026-12-30T17:10:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
+      "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
+      "summary": "Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba. But experts warn the regime founded by Fidel Castro has promoted loyalists and purged dissenters over several decades, making the pro...",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/1d04840c-046f-11f2-a4e9-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3JU763-v1-MidRes-VenezuelaCubaUsConflictProtest.jpg",
+      "published_at": "2026-12-30T17:00:07+00:00",
+      "region": "América do Norte",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Ano Novo 2027: veja a virada pelo mundo",
+      "url": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
+      "summary": "     Ano Novo 2027: veja a virada pelo mundo Confira imagens e vídeos das celebrações de réveillon pelo mundo.",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/VezZFIMrlctAliEZQByQBAYk-Y8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/x/c/Eg1jQaSsAoJj1FFQVc8Q/afp-20260101-89dj439-v1-midres-britainnewyear.jpg",
+      "published_at": "2026-12-30T16:59:39+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-admite-posicionou-misseis-balisticos-intercontinentais.ghtml",
+      "summary": "     O líder norte-coreano Kim Jong-un e sua filha, Kim Ju-ae, participam da cerimônia de inauguração do \"Museu da Revolução da Defesa Nacional\", na Coreia do Norte, em 11 de outubro de 2026.\nKCNA via Reuters\nO presidente da Coreia do Norte, Kim Jong-un, afirmou nesta quarta-feira (30) que seu Exérc...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/SRokg9yElXlWuO7kL5C93cSfdS4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/l/AVUymHTnA9kXSx7HQoEA/2026-10-12t230804z-1512920560-rc2x1oa6l3ub-rtrmadp-3-northkorea-military.jpg",
+      "published_at": "2026-12-30T16:58:40+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "TV estatal de Cuba mostra danos causados por ataque dos EUA; VÍDEO",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/video-tv-estatal-cuba-mostra-danos-ataque-eua.ghtml",
+      "summary": "     TV estatal de Cuba mostra extensão dos danos de ataque dos EUA\nA televisão estatal de Cuba exibiu imagens dos danos causados ao complexo industrial-militar Granma, no porto de Havana, após o ataque aéreo dos Estados Unidos realizado na madrugada de segunda-feira (28).\n✅ Siga o canal de notícias...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/Pq9QYgp0lI3o8HEjgIZfDcmQruw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/Q/9VkETLQGaODrBockbm7g/afp-20261228-e3hv29e-v1-highres-cubauspoliticsattack-1-.jpg",
+      "published_at": "2026-12-30T16:56:37+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Como a China quer regulamentar a IA",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/como-a-china-quer-regulamentar-a-ia.shtml",
+      "summary": "Esta é a edição da newsletter China, terra do meio desta quarta-feira (30). Quer recebê-la toda semana no seu email? Inscreva-se abaixo:\nLeia mais (12/30/2026 - 13h44)",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/03/16/177371094369b8ae5f58c50_1773710943_3x2_rt.jpg",
+      "published_at": "2026-12-30T16:44:00+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
     },
     {
       "title": "Trump overturns Obama's openings to Iran and Cuba",
@@ -24,28 +915,6 @@
       "theme": "Direitos Humanos, Sociedade e Migrações"
     },
     {
-      "title": "Paredão da Vila: em última partida pelo Santos, Diógenes não tomou gol e foi destaque",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/santos/paredao-da-vila-em-ultima-partida-pelo-santos-diogenes-nao-tomou-gols-e-foi-destaque/",
-      "summary": "Jogador de 25 anos morreu após acidente com lancha em Búzios, no Rio de Janeiro",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes_jogo_santos-e1798647518320.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-30T16:34:08+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Ano Novo 2027: veja a virada pelo mundo",
-      "url": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
-      "summary": "     Ano Novo 2027: veja a virada pelo mundo Confira imagens e vídeos das celebrações de Ano Novo pelo mundo.",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/VezZFIMrlctAliEZQByQBAYk-Y8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/x/c/Eg1jQaSsAoJj1FFQVc8Q/afp-20260101-89dj439-v1-midres-britainnewyear.jpg",
-      "published_at": "2026-12-30T16:33:39+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
-    },
-    {
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
       "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
@@ -55,50 +924,6 @@
       "published_at": "2026-12-30T16:27:31+00:00",
       "region": "América do Norte",
       "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-      "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-      "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-30T16:27:15+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
-      "published_at": "2026-12-30T16:25:19+00:00",
-      "region": "América do Norte",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-      "summary": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2022-05-25T054326Z_76102683_RC236U9F4AO3_RTRMADP_3_TECH-SOUTHKOREA-5G-ROBOT-1798643955.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-30T16:23:27+00:00",
-      "region": "Ásia",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Presidente de Cuba diz que país não está disposto a “se render ou se ajoelhar” diante dos EUA",
-      "url": "https://www.cnnbrasil.com.br/internacional/presidente-de-cuba-diz-que-pais-nao-esta-disposto-a-se-render-ou-se-ajoelhar-diante-dos-eua/",
-      "summary": "Díaz-Canel classifica acusações sobre programa de drones como ridículas e agradece apoio de países aliados",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM381E2-BASEIMAGE.jpg?w=800&h=501&crop=1",
-      "published_at": "2026-12-30T16:23:05+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
     },
     {
       "title": "Largest Russia-Ukraine POW swap since start of war enters final stage",
@@ -134,72 +959,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
-      "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
-      "summary": "Artificial intelligence is enabling hackers to carry out cyberattacks \"on an industrial scale\", French Prime Minister Sébastien Lecornu warned on Wednesday, hours after the website of France's National Assembly became the latest casualty of a wave of hacks targeting French companies and institutions...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/15c0324c-0468-11f2-8cbb-595a5dbdf734/w:1024/p:16x9/AFP-20261230-HL-JMBARRERE-3430616-v1-MidRes-CyberattackHackingNationalAssembly.jpg",
-      "published_at": "2026-12-30T16:12:07+00:00",
-      "region": "América do Norte",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "EUA criam seguro para incentivar retenção de novilhas e recompor rebanho bovino",
-      "url": "https://www.cnnbrasil.com.br/agro/eua-criam-seguro-para-incentivar-retencao-de-novilhas-e-recompor-rebanho-bovino/",
-      "summary": "Nova modalidade do USDA oferece proteção contra oscilações de preços para pecuaristas que mantêm fêmeas destinadas à reprodução. Programa estará disponível em todo o país a partir de 31 de março de 2027",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/ChatGPT-Image-24-de-abr.-de-2026-07_27_53-e1779711437971.png?w=1020&h=577&crop=1",
-      "published_at": "2026-12-30T16:10:00+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
-    },
-    {
-      "title": "Piloto de lancha que deixou quatro mortos em Búzios tinha antecedentes e não podia fazer transporte turístico",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/piloto-de-lancha-que-deixou-quatro-mortos-em-buzios-tinha-antecedentes-e-nao-podia-fazer-transporte-turistico/",
-      "summary": "Condutor, de 41 anos, tinha anotações por exercício ilegal da profissão e tortura; segundo a Polícia Civil, ele possuía habilitação para navegação recreativa, mas não estava autorizado a transportar passageiros comercialmente",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/JOGADOR-DO-SANTOS3.png?w=1200&h=630&crop=1",
-      "published_at": "2026-12-30T16:06:44+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
-    },
-    {
-      "title": "Vai viajar no fim de ano? Como comprar em dólar antes do embarque e economizar com cashback",
-      "url": "https://www.cnnbrasil.com.br/economia/money/negocios/vai-viajar-no-fim-de-ano-como-comprar-em-dolar-antes-do-embarque-e-economizar-com-cashback/",
-      "summary": "Planejar o câmbio, comparar o custo efetivo da compra de moeda e aproveitar benefícios em dólar pode reduzir despesas da viagem. Com a Global Account do Inter, é possível comprar dólares pelo aplicativo, usar cartão internacional e receber cashback em Gift Cards selecionados",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/viagem-fim-de-ano.jpeg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-30T16:00:20+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Brasileira"
-    },
-    {
-      "title": "Rússia pode perder um quinto da área de trigo em quatro anos, e ter a menor produção desde 2021",
-      "url": "https://www.cnnbrasil.com.br/agro/russia-pode-perder-um-quinto-da-area-de-trigo-em-quatro-anos-e-ter-a-menor-producao-desde-2021/",
-      "summary": "SovEcon projeta queda de 10,2 milhões de toneladas na produção em 2027, para 78,4 milhões de toneladas, diante dos preços internos mais baixos, das margens reduzidas e do menor investimento dos produtores em insumos agrícolas",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportAgribusinessNews/tagreuters.com2026binary_LYNXNPEMBE1PC-BASEIMAGE.jpg?w=800&h=550&crop=1",
-      "published_at": "2026-12-30T15:57:47+00:00",
-      "region": "América do Sul",
-      "theme": "Comércio e Finanças"
-    },
-    {
-      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-      "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-20T101651Z_161461879_RC2MROAY9LFL_RTRMADP_3_IRAQ-SECURITY-1798637115.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-30T15:56:32+00:00",
-      "region": "Oriente Médio",
-      "theme": "Outros / Multitemático"
-    },
-    {
       "title": "Bombeiros encontram oito mortos após desabamento de prédio na Alemanha",
       "url": "https://www.dw.com/pt-br/bombeiros-encontram-oito-mortos-após-desabamento-de-prédio-na-alemanha/a-80322381?maca=bra-rss-br-all-1030-xml-mrss",
       "summary": "Edifício de quatro andares desabou após explosão em Leverkusen. Polícia investiga morador de 56 anos suspeito de ter provocado o incidente.",
@@ -211,20 +970,9 @@
       "theme": "Direitos Humanos, Sociedade e Migrações"
     },
     {
-      "title": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
-      "summary": "\n                    \n\t\t\t\tA remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. A medida está prevista na Lei 15.600, publicada na última terça-feira (29) no Diário Oficial da União, ...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-30T15:54:00+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
       "title": "É possível querer liberdade para Cuba e ser contra Trump, diz jornalista exilado",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/e-possivel-querer-liberdade-para-cuba-e-ser-contra-trump-diz-jornalista-exilado.shtml",
-      "summary": "Quando as 32 bombas dos Estados Unidos caíram sobre o porto de Havana, na madrugada de segunda-feira (28), o jornalista cubano Abraham Jiménez Enoa já sabia o que estava por vir nos próximos dias.\nLeia mais (12/30/2026 - 12h49)",
+      "summary": "Quando as 32 bombas dos Estados Unidos caíram sobre o porto de Havana, na madrugada de segunda-feira (28), o jornalista cubano Abraham Jiménez Enoa já sabia o que estava por vir nos dias seguintes.\nLeia mais (12/30/2026 - 12h49)",
       "source": "Folha de S.Paulo - Mundo",
       "origin": "brasil",
       "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986413246b3516ac2027f_1798641324_3x2_rt.jpg",
@@ -233,103 +981,15 @@
       "theme": "Direito Internacional e Instituições"
     },
     {
-      "title": "Trump diz que Rússia e Ucrânia trocarão 1.404 prisioneiros",
-      "url": "https://www.poder360.com.br/poder-internacional/trump-diz-que-russia-e-ucrania-trocarao-1-404-prisioneiros/",
-      "summary": "De acordo com o presidente dos EUA, a libertação e a troca deverão ser concluídas antes do Ano Novo, para que as pessoas afetadas possam voltar para suas famílias",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://loremflickr.com/800/450/news?lock=544",
-      "published_at": "2026-12-30T15:45:47+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Peritos da ONU e mais de 100 especialistas rejeitam argumento de Trump para atacar Cuba: ‘Sem fundamento’",
-      "url": "https://www.cnnbrasil.com.br/internacional/peritos-da-onu-e-mais-de-100-especialistas-rejeitam-argumento-de-trump-para-atacar-cuba-sem-fundamento/",
-      "summary": "Ataque destruiu instalações nas proximidades de Havana e gerou forte condenação da comunidade internacional",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBR1K8-BASEIMAGE.jpg?w=800&h=531&crop=1",
-      "published_at": "2026-12-30T15:43:21+00:00",
-      "region": "América do Sul",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "A 1 dia do Réveillon, Rio tem 31.000 imóveis sem luz",
-      "url": "https://www.poder360.com.br/poder-brasil/a-1-dia-do-reveillon-rio-tem-31-000-imoveis-sem-luz/",
-      "summary": "Capital fluminense lidera ranking nacional de interrupções no fornecimento de energia; Estado tem 44.000 imóveis afetados",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://loremflickr.com/800/450/news?lock=544",
-      "published_at": "2026-12-30T15:41:46+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Gabriel Brazão publica homenagem após morte de Diógenes, companheiro de posição no Santos",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/santos/gabriel-brazao-publica-homenagem-apos-morte-de-diogenes-companheiro-de-posicao-no-santos/",
-      "summary": "Goleiro do Peixe faleceu aos 25 anos após acidente com lancha em Búzios, no Rio de Janeiro",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Brazao-e1798644854660.jpeg?w=736&h=416&crop=1",
-      "published_at": "2026-12-30T15:40:56+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
-      "url": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses, sua mãe, Vilma Maria Silva, e a babá da criança, Kátia Regina Nunes.",
-      "source": "BBC News Brasil",
-      "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b285/live/087212c0-0438-11f2-83aa-1be806eb3ef7.jpg",
-      "published_at": "2026-12-30T15:40:03+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
-      "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
-      "summary": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/c9b2752e-0465-11f2-a172-b345180e84f4/w:1024/p:16x9/mini2-9.jpg",
-      "published_at": "2026-12-30T15:40:00+00:00",
-      "region": "Global",
-      "theme": "Meio Ambiente e Clima"
-    },
-    {
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
       "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
       "summary": "The latest attacks have drawn condemnation from countries around the world.",
       "source": "BBC News - World",
       "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db71/live/93deaed0-0461-11f2-bf77-69cfcc2b6d8b.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
       "published_at": "2026-12-30T15:35:16+00:00",
       "region": "Global",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "published_at": "2026-12-30T15:32:19+00:00",
-      "region": "América do Norte",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
-      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-      "summary": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798644606.jpg?resize=1620%2C1080&quality=80",
-      "published_at": "2026-12-30T15:31:35+00:00",
-      "region": "América do Norte",
-      "theme": "Cultura, Mídia e Sociedade"
     },
     {
       "title": "Cacique Raoni, Bonnie Tyler, Clint Eastwood, Zuenir Ventura, Warren Buffett... As mortes que marcaram 2026",
@@ -343,149 +1003,6 @@
       "theme": "Outros / Multitemático"
     },
     {
-      "title": "Papa Leão XIV aceita renúncia de cardeal espanhol acusado de má conduta sexual",
-      "url": "https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-aceita-renuncia-de-cardeal-espanhol-acusado-de-ma-conduta-sexual/",
-      "summary": "Cristóbal López Romero deixou cargo após investigação sobre denúncias de comportamento inadequado com mulheres",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/papa-leao-praca-sao-pedro.jpeg-e1798196105138.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-30T15:29:20+00:00",
-      "region": "América do Sul",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "“Alerta Pri”: Lula sanciona lei que prevê aviso imediato em celulares sobre pessoas desaparecidas",
-      "url": "https://www.cnnbrasil.com.br/politica/alerta-pri-lula-sanciona-lei-que-preve-aviso-imediato-em-celulares-sobre-pessoas-desaparecidas/",
-      "summary": "Sistema se direciona a casos envolvendo crianças, adolescentes, pessoas idosas e com deficiência; novas regras foram publicadas no Diário Oficial da União",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/non-explicit-image-child-abuse-e1794784072649.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-30T15:28:19+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-      "summary": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3513ce93bf-1798640590.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-30T15:25:56+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Calor extremo: Saúde publica orientações para proteger idosos",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo",
-      "summary": "\n                    \n\t\t\t\tO Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país.\n\nA nota técnica recomenda ações de prevenção, atendimento e ac...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-30T15:14:00+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
-    },
-    {
-      "title": "Ataque dos EUA a Cuba levanta perguntas sobre o que acontecerá com os migrantes cubanos",
-      "url": "https://www.cnnbrasil.com.br/internacional/ataque-dos-eua-a-cuba-levanta-perguntas-sobre-o-que-acontecera-com-os-migrantes-cubanos/",
-      "summary": "Endurecimento das regras de imigração provocou queda drástica no número de chegadas aos Estados Unidos nos últimos anos",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2024binary_LYNXMPEK4R0NO-FILEDIMAGE-e1770342324235.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-30T15:13:19+00:00",
-      "region": "América do Sul",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "Novo premiê de Israel vive em hotel enquanto Netanyahu se recusa a deixar residência oficial",
-      "url": "https://www.cnnbrasil.com.br/internacional/novo-premie-de-israel-vive-em-hotel-enquanto-netanyahu-se-recusa-a-deixar-residencia-oficial/",
-      "summary": "Exclusivo CNN: Netanyahu está adiando o cumprimento de um acordo com seu sucessor, Gadi Eisenkot, para desocupar a residência estatal, disseram duas fontes israelenses; ele alega questões de \"segurança\"",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/eisenkot-netanyahu.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-30T15:12:23+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-      "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
-      "summary": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2012-11-27T120000Z_879551303_GM1E8BQ1OFB01_RTRMADP_3_JETAIRWAYS-ETIHAD-STAKE-1798640573.jpg?resize=1920%2C1375",
-      "published_at": "2026-12-30T15:08:04+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
-      "summary": "\n                    \n\t\t\t\tO Brasil fechou 12.751 postos de trabalho com carteira assinada em novembro, primeiro resultado negativo de 2026. Apesar da queda, o país acumula a criação de 1,25 milhão de empregos formais entre janeiro e novembro.\n\nOs dados do Cadastro Geral de Empregados e Desempregados...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-30T15:08:00+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Trágedia em Búzios: o que sabemos e o que falta esclarecer sobre acidente que matou goleiro do Santos e outros três",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/tragedia-em-buzios-o-que-sabemos-e-o-que-falta-esclarecer-sobre-acidente-que-matou-goleiro-do-santos-e-outros-tres/",
-      "summary": "Testemunhas afirmam que o marinheiro, preso pela Polícia Civil, fugiu sem prestar socorro; defesa alega que embarcação estava regular e tinha equipamentos de segurança",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GOLEIRO-SANTOS-vitimas-FOTOS.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-30T15:07:53+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "ANTT aponta queda de 41,4% no número de mortes em rodovias concedidas durante feriado do Natal",
-      "url": "https://www.cnnbrasil.com.br/infra/antt-aponta-queda-de-414-no-numero-de-mortes-em-rodovias-concedidas-durante-feriado-do-natal/",
-      "summary": "A redução ocorreu apesar do aumento de 2,1% no volume de tráfego, segundo balanço referente ao intervalo de 23 a 27 de dezembro",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/07/WhatsApp-Image-2026-07-20-at-15.36.11-7.jpeg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-30T15:06:08+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Trabalhadores de empresas de ônibus encerram greve no Rio",
-      "url": "https://www.poder360.com.br/poder-brasil/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio/",
-      "summary": "Rio Ônibus responsabiliza a Prefeitura por não transferir todo o subsídio; secretaria diz que obrigações trabalhistas cabem às empresas",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://loremflickr.com/800/450/economy?lock=292",
-      "published_at": "2026-12-30T15:06:03+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
-    },
-    {
-      "title": "Governo cassa aposentadoria de Silvinei Vasques, ex-diretor da PRF",
-      "url": "https://www.cnnbrasil.com.br/politica/governo-cassa-aposentadoria-de-silvinei-vasques-ex-diretor-da-prf/",
-      "summary": "Medida atende a uma decisão do ministro Alexandre de Moraes, do STF, de agosto, que determinou a cassação da aposentadoria de Silvinei",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/08/voz_do_brasil_vac_abr_2704223608.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-30T15:05:54+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Germany questions legality of US strikes on Cuba",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-      "summary": "Germany has said the US strikes on Cuba have no basis in international law.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798642918.jpg?resize=1920%2C1080&quality=80",
-      "published_at": "2026-12-30T15:02:12+00:00",
-      "region": "América do Norte",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
       "title": "Trump ironiza compra do Canal do Panamá, e presidente panamenho reage",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trump-faz-piada-sobre-compra-do-canal-do-panama.shtml",
       "summary": "Um dia depois de ordenar um ataque a Cuba, o presidente Donald Trump recebeu elogios e manifestações de apoio de líderes latino-americanos reunidos em uma cúpula na terça-feira (29) -até mencionar o Canal do Panamá.\nLeia mais (12/30/2026 - 12h00)",
@@ -497,28 +1014,6 @@
       "theme": "Política Internacional"
     },
     {
-      "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-      "url": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-      "summary": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Witness-Thumbnail2-1798613103.jpg?resize=1920%2C1080&quality=80",
-      "published_at": "2026-12-30T15:00:00+00:00",
-      "region": "América do Norte",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Calor na cidade do Rio leva a 10 mil atendimentos médicos",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/calor-na-cidade-do-rio-leva-10-mil-atendimentos-medicos",
-      "summary": "\n                    \n\t\t\t\tA Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e 2.085 atendimentos nas clínicas de família e nos centros municipais de saúde.\n\nNa rede de emergên...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-30T14:56:00+00:00",
-      "region": "América do Sul",
-      "theme": "Saúde"
-    },
-    {
       "title": "Ação dos EUA em Cuba dá protagonismo a Rubio, mas ameaça seus planos presidenciais para 2028",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/acao-dos-eua-em-cuba-da-protagonismo-a-rubio-mas-ameaca-seus-planos-presidenciais-para-2028.shtml",
       "summary": "A decisão de Donald Trump de lançar ataques contra Cuba pode ter consequências profundas para o regime em Havana, mas também um impacto desproporcional no futuro político do secretário de Estado americano, Marco Rubio.\nLeia mais (12/30/2026 - 11h48)",
@@ -526,17 +1021,6 @@
       "origin": "brasil",
       "image": "https://f.i.uol.com.br/fotografia/2026/12/24/17981228596b2d2d6bf3f61_1798122859_3x2_rt.jpg",
       "published_at": "2026-12-30T14:48:00+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Ataques dos EUA a Cuba têm rejeição maior que ofensiva contra Irã",
-      "url": "https://www.poder360.com.br/poder-internacional/ataques-dos-eua-a-cuba-tem-rejeicao-maior-que-ofensiva-contra-ira/",
-      "summary": "Pesquisa do \"Washington Post\" mostra rejeição dos norte-americanos de 58% aos ataques a Cuba e de 52% à ofensiva inicial contra o Irã",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://loremflickr.com/800/450/military?lock=59",
-      "published_at": "2026-12-30T14:42:29+00:00",
       "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
     },
@@ -552,61 +1036,6 @@
       "theme": "Direito Internacional e Instituições"
     },
     {
-      "title": "Papa Leão 14 pede diálogo urgente entre EUA e Cuba",
-      "url": "https://www.poder360.com.br/poder-internacional/papa-leao-14-pede-dialogo-urgente-entre-eua-e-cuba/",
-      "summary": "Pontífice disse que países devem evitar agravar as \"difíceis condições\" de um povo já \"duramente provado\" por crise econômica",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://loremflickr.com/800/450/news?lock=544",
-      "published_at": "2026-12-30T14:39:49+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-      "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-      "summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b32d879540f-1798494329.jpg?resize=1835%2C1080",
-      "published_at": "2026-12-30T14:26:40+00:00",
-      "region": "América do Norte",
-      "theme": "Comércio e Finanças"
-    },
-    {
-      "title": "UE passa a aplicar lei antidesmatamento; saiba o que muda para o Brasil",
-      "url": "https://www.poder360.com.br/poder-agro/ue-passa-a-aplicar-lei-antidesmatamento-saiba-o-que-muda-para-o-brasil/",
-      "summary": "Norma exige rastreabilidade de produtos agrícolas e florestais e estabelece prazos diferentes para empresas",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://loremflickr.com/800/450/justice,law?lock=436",
-      "published_at": "2026-12-30T14:20:12+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Legal experts say US strikes on Cuba may be unconstitutional",
-      "url": "https://www.france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional",
-      "summary": "The Trump administration’s strike on Cuba has sparked widespread criticism, both in the US and abroad, with American lawmakers and foreign leaders questioning its legality and accusing Washington of another potential violation of international law. But what legal frameworks are supposed to limit the...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/1a735024-045b-11f2-99ea-b345180e84f4/w:1024/p:16x9/EN-20261229-130420-131448-CS.jpg",
-      "published_at": "2026-12-30T14:14:30+00:00",
-      "region": "América do Norte",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-      "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
-      "summary": "Russia and Ukraine exchanged 350 prisoners of war each on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of a 48-hour New Year ceasefire. Further prisoner swaps were expected on Thursday.",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/b527e62c-0459-11f2-babd-dda51d11c6f2/w:1024/p:16x9/AP26350511869965.jpg",
-      "published_at": "2026-12-30T14:12:25+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "Trump envia representante especial e embaixador para a posse de Lula",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-envia-representante-especial-e-embaixador-para-a-posse-de-lula.shtml",
       "summary": "O presidente dos Estados Unidos, Donald Trump, enviará um representante especial de seu governo para a posse do presidente Luiz Inácio Lula da Silva (PT), no dia 5 de janeiro, em Brasília. O novo embaixador americano no Brasil, Daniel Perez, também deverá participar da cerimônia, segundo apurou a Fo...",
@@ -616,39 +1045,6 @@
       "published_at": "2026-12-30T13:56:00+00:00",
       "region": "América do Sul",
       "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "CBF lamenta morte de Diógenes, goleiro do Santos",
-      "url": "https://www.poder360.com.br/poder-sportsmkt/cbf-lamenta-morte-de-diogenes-goleiro-do-santos/",
-      "summary": "Atleta morreu após acidente em lancha em Búzios, que também vitimou sua mãe, o filho de 11 meses e a babá da criança",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://loremflickr.com/800/450/justice,law?lock=436",
-      "published_at": "2026-12-30T13:54:16+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio",
-      "summary": "\n                    \n\t\t\t\tO Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar a capacidade de resposta da rede assistencial na capital e na região metropolitana, onde as altas...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-30T13:48:00+00:00",
-      "region": "América do Sul",
-      "theme": "Saúde"
-    },
-    {
-      "title": "Real threat or bluff?: What images of alleged Cuban drones shared by Trump reveal",
-      "url": "https://www.france24.com/en/americas/20261230-threat-bluff-images-alleged-cuban-drones-trump",
-      "summary": "To justify the December 28 strikes on Cuba, US President Donald Trump posted a series of photos of what he said were Cuban drones, without sharing any context. While US Secretary of State Marco Rubio called Cuba’s drone program a “risk to national security”, analysis of the images identifies only ru...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/17a714ba-03b2-11f2-9edb-59ec80bf33d0/w:1024/p:16x9/couv-3.png",
-      "published_at": "2026-12-30T13:43:06+00:00",
-      "region": "América do Norte",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
     },
     {
       "title": "Cresce pressão na Alemanha para proibir venda de fogos de artifício",
@@ -684,17 +1080,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "EUA e Tailândia detêm integrantes da Guarda Revolucionária do Irã",
-      "url": "https://www.poder360.com.br/poder-internacional/eua-e-tailandia-detem-integrantes-da-guarda-revolucionaria-do-ira/",
-      "summary": "Scott Bessent afirma que trabalhou com autoridades tailandesas para barrar voos de iranianos que estavam em Phuket",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://loremflickr.com/800/450/news?lock=544",
-      "published_at": "2026-12-30T13:25:08+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
       "title": "Gucci é alvo de críticas após executivos dizerem que clientes foram 'roubados' e 'ordenhados como vacas'",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/30/gucci-executivos-criticas-clientes.ghtml",
       "summary": "     CEO da Kering, Luca de Meo posa diante da coleção Primavera/Verão 2026 da Saint Laurent, apresentada em Paris, em 29 de setembro de 2025.\nAurelien Morissard / AP Photo/Aurelien Morissard\nA grife italiana Gucci e a Kering, grupo francês que controla a marca, são alvo de críticas após a divulgaçã...",
@@ -704,17 +1089,6 @@
       "published_at": "2026-12-30T13:19:01+00:00",
       "region": "América do Sul",
       "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "PT contesta Pedro Rousseff por falas sobre maioridade penal",
-      "url": "https://www.poder360.com.br/poder-partidos-politicos/pt-contesta-pedro-rousseff-por-falas-sobre-maioridade-penal/",
-      "summary": "Partido decidiu instaurar uma Comissão Ético-Disciplinar contra o vereador e deputado eleito",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://loremflickr.com/800/450/brasil,politics?lock=954",
-      "published_at": "2026-12-30T13:14:21+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
     },
     {
       "title": "Lei antidesmatamento da UE entra em vigor após dois adiamentos",
@@ -739,17 +1113,6 @@
       "theme": "Outros / Multitemático"
     },
     {
-      "title": "Acidente em Búzios mata Diógenes, goleiro do Santos, e mais 3",
-      "url": "https://www.poder360.com.br/poder-brasil/acidente-em-buzios-mata-diogenes-goleiro-do-santos-e-mais-3/",
-      "summary": "Mãe e filho de 11 meses do jogador também morreram, além de babá da família após lancha tombar em Búzios, no Rio de Janeiro",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://loremflickr.com/800/450/justice,law?lock=436",
-      "published_at": "2026-12-30T12:54:34+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
       "title": "Irã acusa Israel de assassinar cientista iraniano",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/30/ira-acusa-israel-de-assassinar-cientista-iraniano.ghtml",
       "summary": "Um cientista iraniano que morreu na explosão de uma caminhonete em 20 de dezembro foi assassinado por Israel, afirmou nesta quarta-feira (30) a agência de notícias semioficial iraniana Tasnim.\n✅ Siga o canal de notícias internacionais do g1 no WhatsApp\nA Tasnim identificou o cientista como Aliasghar...",
@@ -759,39 +1122,6 @@
       "published_at": "2026-12-30T12:54:08+00:00",
       "region": "América do Sul",
       "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "Papa Leão XIV aceita renúncia de cardeal espanhol acusado de abuso sexual contra mulheres",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/renuncia-cardeal-espanhol-abuso-sexual.ghtml",
-      "summary": "     O cardeal Cristóbal López Romero, da Espanha, caminha após a morte do Papa Francisco, em Roma, Itália, em 22 de abril de 2025\nReuters/Claudia Greco\nO papa Leão XIV aceitou a renúncia do cardeal espanhol Cristóbal López Romero, acusado de violência sexual por pelo menos cinco mulheres, ao cargo ...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/nhT72qEATfzf6aADFnMn4CCIYPY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/X/2/uH4CA7SjeCw0WZD9pLsA/2025-04-22t085609z-653290952-rc2w2eaob9st-rtrmadp-3-pope-francis.jpg",
-      "published_at": "2026-12-30T12:49:40+00:00",
-      "region": "América do Sul",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "'Trágico': morte de Diógenes, goleiro do Santos, repercute na imprensa mundial",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/morte-diogenes-repercute-imprensa-internacional.ghtml",
-      "summary": "     Corpo do goleiro Diógenes é encontrado no mar de Búzios\nA morte do jogador de futebol Diógenes, goleiro do Santos Futebol Clube, confirmada por autoridades do Rio de Janeiro nesta quarta-feira (30), repercutiu na imprensa internacional.\n✅ Siga o canal de notícias internacionais do g1 no WhatsAp...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/1vCJYMBfIQ61Xbw2w3NA0f9YaOU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/Q/ZeAkKPRMuCmVIImCTwlA/captura-de-tela-2026-12-30-095400.png",
-      "published_at": "2026-12-30T12:49:27+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios",
-      "summary": "\n                    \n\t\t\t\tO corpo do goleiro Diógenes Vinicius da Silva, do Santos, foi encontrado na manhã desta quarta-feira (30), após buscas realizadas pelo Corpo de Bombeiros no mar de Búzios, onde ocorreu um acidente envolvendo duas lanchas na terça-feira (29).\n\nO Corpo de Bombeiros Militar do...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-30T12:47:00+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
     },
     {
       "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
@@ -805,59 +1135,15 @@
       "theme": "Outros / Multitemático"
     },
     {
-      "title": "2026 Was a Year of Gold-Fueled Chaos",
-      "url": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
-      "summary": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-gold-2026-promo/00int-gold-2026-promo-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-30T12:28:56+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
-      "summary": "\n                    \n\t\t\t\tO papa Leão XIV fez um apelo para que Estados Unidos e Cuba iniciem um diálogo urgente após os ataques militares do governo de Donald Trump ao país caribenho na última segunda-feira (28). A declaração do pontífice ocorreu ao final da audiência geral desta quarta-feira (30),...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-30T12:28:00+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "Kim Jong-un chama ataque dos EUA a Cuba de bárbaro, mas diz ter 'bons sentimentos' por Trump",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/kim-jong-un-chama-ataque-dos-eua-a-cuba-de-barbaro-mas-diz-ter-bons-sentimentos-por-trump.shtml",
-      "summary": "O ditador da Coreia do Norte, Kim Jong-un, chamou de bárbaro o ataque militar dos Estados Unidos a Cuba, mas disse manter \"bons sentimentos\" em relação ao presidente Donald Trump. As declarações foram feitas nesta terça-feira (29) e divulgadas pela mídia estatal nesta quarta (30).\nLeia mais (12/30/2...",
+      "summary": "O ditador da Coreia do Norte, Kim Jong-un, chamou de bárbaro o ataque militar dos Estados Unidos a Cuba, mas disse manter \"bons sentimentos\" em relação ao presidente Donald Trump. As declarações foram feitas na terça-feira (29) e divulgadas pela mídia estatal nesta quarta (30).\nLeia mais (12/30/2026...",
       "source": "Folha de S.Paulo - Mundo",
       "origin": "brasil",
       "image": "https://f.i.uol.com.br/fotografia/2026/08/17/17869694246a82fd506862a_1786969424_3x2_rt.jpg",
       "published_at": "2026-12-30T12:10:00+00:00",
       "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Peritos da ONU e mais de 100 especialistas rejeitam argumento de Trump para atacar Cuba: 'Sem fundamento'",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/mais-de-100-especialistas-em-direito-internacional-condenam-ataque-dos-eua-contra-cuba.ghtml",
-      "summary": "     Especialistas e parlamentares americanos cobram de Trump explicações sobre o ataque a Cuba\nDez especialistas independentes das Nações Unidas condenaram nesta quarta-feira (30) os ataques dos Estados Unidos contra Cuba, classificando-os como um ato de agressão e uma violação flagrante da Carta d...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/vOVrcwcGvmn4sZt2gTEZ2GYZiBQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/9/BPU7LsScm7oaqAjYEq9g/2026-12-28t155437z-2091283468-rc23hpap1qwu-rtrmadp-3-usa-trump.jpg",
-      "published_at": "2026-12-30T12:09:13+00:00",
-      "region": "América do Sul",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba",
-      "summary": "\n                    \n\t\t\t\tPara celebrar a virada para o ano de 2027 em alto astral, a TV Brasil apresenta nesta quinta-feira (31), às 23h30, as principais atrações do Trem do Samba, tradicional evento da agenda cultural carioca acompanhado pela emissora pública no início de dezembro, com exclusivida...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-30T12:00:00+00:00",
-      "region": "América do Sul",
-      "theme": "Comércio e Finanças"
     },
     {
       "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
@@ -893,28 +1179,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "VÍDEO: em pleno de verão, tempestade de granizo faz ruas virarem 'rios de gelo' na Argentina",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/video-tempestade-granizo-argentina.ghtml",
-      "summary": "     Vídeo mostra 'rio de gelo' em rua na Argentina durante tempestade de granizo\nUma tempestade de granizo transformou as ruas de Córdoba, na Argentina, em rios de gelo na noite de terça-feira (29).\n✅ Siga o canal de notícias internacionais do g1 no WhatsApp\nEm pleno verão, pedras de gelo se acumul...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/fjgiQyP5t99Lru4VjmXm8sVEmEU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/B/wC6kLRT8iOEMMABXKB3w/design-sem-nome-2026-12-30t132257.371.jpg",
-      "published_at": "2026-12-30T11:57:44+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Justiça decreta prisão de homem suspeito de atear fogo a loja no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio",
-      "summary": "\n                    \n\t\t\t\tO suspeito de atear fogo a uma loja de decoração no Rio Darlan Rodrigues, de 43 anos, ficará preso preventivamente. Dois bombeiros morreram no combate ao incêndio e um terceiro ficou ferido.\n\nA decisão foi tomada após audiência de custódia, nessa terça-feira (29). Darlan te...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-30T11:54:00+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
       "title": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
       "url": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
       "summary": "Em 2023, o Dalai Lama reconheceu publicamente a criança como a mais recente reencarnação de Bogd, a figura mais importante do budismo tibetano na Mongólia.",
@@ -924,50 +1188,6 @@
       "published_at": "2026-12-30T11:46:01+00:00",
       "region": "América do Sul",
       "theme": "Política Internacional"
-    },
-    {
-      "title": "Equador vai impor toque de recolher em janeiro",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/equador-vai-impor-toque-de-recolher-em-janeiro.ghtml",
-      "summary": "     Daniel Noboa durante visita ao Brasil em 18 de agosto de 2025\nREUTERS/Adriano Machado\nO Equador vai impor em janeiro um toque de recolher noturno em seis províncias litorâneas do país para intensificar as operações contra o crime organizado, informou na terça-feira (29) o ministro do Interior, ...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/vxmf4G2VOBhIXPoxvoXNbSEfmFs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/j/F/0NFiDwQx2F7jmJedkJOA/2025-09-13t010659z-675633451-rc2s9gahdncj-rtrmadp-3-ecuador-economy.jpg",
-      "published_at": "2026-12-30T11:44:22+00:00",
-      "region": "América do Sul",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
-      "title": "O conglomerado secreto que domina a economia de Cuba",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/30/o-conglomerado-secreto-que-domina-a-economia-de-cuba.ghtml",
-      "summary": "     Raúl Castro em 2016, durante seu mandato como presidente de Cuba\nChesnot/Getty Images via BBC\nOs Estados Unidos lançaram, na madrugada de segunda-feira (28), um ataque contra o porto de Havana. O presidente americano, Donald Trump, disse ter destruído uma instalação militar e um estaleiro naval...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/bkDKm-UjJbxUKyt2QOSz5hNXcz8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/R/h1anU4SRmyISzcaCodQQ/29c90350-beb5-41ec-ab70-2752634262ae-1-.png",
-      "published_at": "2026-12-30T11:22:06+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Google afirma que hacker acessou códigos de dois modelos de IA",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/30/google-hacker-modelos-ia-gemini.ghtml",
-      "summary": "     Foto de arquivo mostra a sede do Google na Califórnia, nos EUA\nMarcio Jose Sanchez/AP\nUm hacker ainda não identificado acessou e copiou os códigos de dois modelos de inteligência artificial (IA) do Gemini, informou o Google nesta terça-feira (29).\nSegundo a empresa, a invasão ocorreu nos dias 2...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/b7DAtym084CuT30DwFZ51R-s9mA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/6/2/8oAxoKRaeWiExNhDN3AQ/google-sede.jpg",
-      "published_at": "2026-12-30T11:08:28+00:00",
-      "region": "América do Sul",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
-      "title": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
-      "summary": "\n                    \n\t\t\t\tA partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos. \n\nA alíquota também alcançará Certificados de R...",
-      "source": "Agência Brasil",
-      "origin": "brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "published_at": "2026-12-30T11:06:00+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Brasileira"
     },
     {
       "title": "Papa Leão 14 pede diálogo a Estados Unidos e Cuba",
@@ -994,24 +1214,13 @@
     {
       "title": "Papa Leão 14 pede diálogo 'sincero e construtivo' entre EUA e Cuba após ataque",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/papa-leao-14-pede-dialogo-sincero-e-construtivo-entre-eua-e-cuba-apos-ataque.shtml",
-      "summary": "O papa Leão 14 pediu nesta quarta-feira (30) a realização de negociações urgentes entre os Estados Unidos e Cuba após ataques aéreos americanos à ilha governada pelo regime comunista, alertando para o risco de agravar ainda mais a situação dos cubanos, que já enfrentam uma grave crise econômica.\nLei...",
+      "summary": "O papa Leão 14 pediu nesta quarta-feira (30) a realização de negociações urgentes entre os Estados Unidos e Cuba após os ataques aéreos americanos à ilha governada pelo regime comunista. O sumo pontífice disse que o conflito pode agravar ainda mais a situação dos cubanos, que já enfrentam uma grave ...",
       "source": "Folha de S.Paulo - Mundo",
       "origin": "brasil",
       "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986267396b34ddb377c8d_1798626739_3x2_rt.jpg",
       "published_at": "2026-12-30T10:49:00+00:00",
       "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "published_at": "2026-12-30T10:47:35+00:00",
-      "region": "Global",
-      "theme": "Ciência, Tecnologia e Inovação"
     },
     {
       "title": "Milei e Bukele apoiam Trump no ataque a Cuba",
@@ -1023,83 +1232,6 @@
       "published_at": "2026-12-30T10:32:00+00:00",
       "region": "América do Norte",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Papa Leão XIV pede diálogo entre EUA e Cuba: 'É mais urgente do que nunca'",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/papa-leao-xiv-eua-cuba.ghtml",
-      "summary": "     Papa Leão XIV durante audiência geral semanal na Sala Paulo VI, no Vaticano, na quarta-feira, 30 de dezembro de 2026.\nAndrew Medichini / AP Photo/Andrew Medichini\nO papa Leão XIV pediu nesta quarta-feira (30) que os Estados Unidos e Cuba iniciem um diálogo urgente após os ataques militares amer...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/Dq4LhIWkNfo-tfJaQ5zz7ALEHlY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/q/BHt8QSTdiWQprK9BpFbw/ap26364351567245.jpg",
-      "published_at": "2026-12-30T10:24:53+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Ao lado de Bukele e Milei, Trump promete 'Cuba livre' e 'eliminar o comunismo' do Hemisfério Ocidental",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/ao-lado-de-bukele-e-milei-trump-promete-cuba-livre-eliminar-comunismo-hemisferio-ocidental.ghtml",
-      "summary": "     Trump defende ataque a Cuba em discurso para aliados no Escudo das Américas\nO presidente dos Estados Unidos, Donald Trump, prometeu \"libertar\" Cuba e \"eliminar o comunismo\" do Hemisfério Ocidental a aliados latino-americanos do Escudo das Américas durante cúpula na noite de terça-feira (29).\n✅ ...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/pc_vvnb_iz3bKurb85lkUCCzdcg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/d/b5J1XuQCCPjeaIZxIgbg/2026-12-30t084812z-1-lynxmpembt0f2-rtroptp-4-cuba-crisis-trump-security.jpg",
-      "published_at": "2026-12-30T10:13:42+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/cubanos-relatam-ansiedade-e-medo-sobre-futuro-da-ilha-apos-ataque-dos-eua.ghtml",
-      "summary": "     BBC conversou com cubanos após ataque do EUA; alguns — como os que participaram de manifestação em praça de Havana contra ação militar de Washington na segunda-feira (foto) — continuam apoiando o governo; outros, torcem por fim do regime.\nAngelo Mastrascusa/Anadolu via Getty Images\nDuas horas a...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/glHwrvuKeqWpuMeUElxmmWakbJ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/G/c9tLKITpS27rbu6RqAQg/design-sem-nome-2026-12-30t061917.547.jpg",
-      "published_at": "2026-12-30T10:01:58+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
-      "url": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html",
-      "summary": "In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-oz-vapes-cbql/00int-oz-vapes-cbql-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-30T10:00:07+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Trump diz que EUA estão negociando com lideranças cubanas",
-      "url": "https://www.dw.com/pt-br/trump-diz-que-eua-estão-negociando-com-lideranças-cubanas/a-80319029?maca=bra-rss-br-all-1030-xml-mrss",
-      "summary": "Marco Rubio está \"conversando com eles diariamente\", afirma presidente dos Estados Unidos. Entre os interlocutores estaria Raúl Guillermo Rodríguez Castro, neto de Raúl Castro.",
-      "source": "Deutsche Welle",
-      "origin": "internacional",
-      "image": "https://static.dw.com/image/80318352_6.jpg",
-      "published_at": "2026-12-30T09:51:00+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Após críticas por ataque a Cuba, Trump sugere que Irã forneceu armas à ilha",
-      "url": "https://www.bbc.com/portuguese/articles/cwz003vmd22jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump diz que secretário de Estado, Marco Rubio, está tendo 'conversas extremamente boas' com representantes do governo de Cuba, mas alerta que a paciência de Washington é limitada.",
-      "source": "BBC News Brasil",
-      "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
-      "published_at": "2026-12-30T09:39:37+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Bombardeio russo deixa mais de 220 mineiros presos na Ucrânia antes da trégua de Ano Novo",
-      "url": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/30/bombardeio-russo-220-mineiros-presos-ucrania-antes-da-tregua-de-ano-novo.ghtml",
-      "summary": "     Equipes de resgate vasculham escombros após ataque aéreo russo em Kiev, na Ucrânia, em 30 de dezembro de 2026.\nServiço de emergência estatal de Kiev via Reuters\nUma série de ataques russos com mísseis e drones em várias partes da Ucrânia deixou 223 mineiros presos no subsolo nesta quarta-feira ...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/QRxxlX_cD7hOYxuDRk3QeEjYFU0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/9/NyJvVaTTyANIvMNbfc8w/2026-12-30t074238z-1777446932-rc27ipa98n84-rtrmadp-3-ukraine-crisis-attack-kyiv.jpg",
-      "published_at": "2026-12-30T09:33:56+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
     },
     {
       "title": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
@@ -1146,20 +1278,9 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
-      "published_at": "2026-12-30T08:25:19+00:00",
-      "region": "Ásia",
-      "theme": "Outros / Multitemático"
-    },
-    {
       "title": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
       "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
-      "summary": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente estadounidense asegura que su Gobierno habla con los dirigentes de La Habana “cada día” tras el bombardeo",
+      "summary": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente de EE UU asegura que su Gobierno habla con La Habana “cada día” tras el bombardeo",
       "source": "El País - Internacional",
       "origin": "internacional",
       "image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261230/1254120_030408_video_1800.mp4",
@@ -1176,17 +1297,6 @@
       "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986083906b3496064593e_1798608390_3x2_rt.jpg",
       "published_at": "2026-12-30T05:30:00+00:00",
       "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-      "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-      "summary": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-nkorea-cuba-pqfm/30int-nkorea-cuba-pqfm-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-30T03:59:06+00:00",
-      "region": "Ásia",
       "theme": "Geopolítica e Segurança"
     },
     {
@@ -1212,72 +1322,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "Caças dos EUA colidem em pista de aeroporto no Arizona",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/cacas-dos-eua-colidem-em-pista-de-aeroporto-no-arizona.shtml",
-      "summary": "Dois caças F-16 colidiram na pista do Aeroporto Internacional de Tucson, no Arizona, nesta terça-feira (29). Segundo um porta-voz da Força Aérea dos Estados Unidos, os pilotos não ficaram feridos.\nLeia mais (12/29/2026 - 22h35)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/29/17985894426b344c021dc49_1798589442_3x2_rt.jpg",
-      "published_at": "2026-12-30T01:35:00+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Lula liga para líder de Cuba, presta solidariedade após ataques e cita outras intervenções dos EUA",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) telefonou para o líder de Cuba, Miguel Díaz-Canel, para expressar solidariedade pelos ataques dos Estados Unidos contra a ilha feitos na última segunda-feira (28).\nLeia mais (12/29/2026 - 21h18)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/15/17973817736b21de8d14426_1797381773_3x2_rt.jpg",
-      "published_at": "2026-12-30T00:18:00+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Homens armados matam ao menos 34 pessoas em ataque a igreja em Moçambique, diz organização católica",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/homens-armados-matam-ao-menos-34-pessoas-em-ataque-a-igreja-em-mocambique-diz-organizacao-catolica.shtml",
-      "summary": "Ao menos 34 pessoas foram mortas após homens armados invadirem uma igreja na província de Niassa, no norte de Moçambique, no último dia 20 de dezembro, afirmou em comunicado a organização católica \"Aid to the Church in Need\" (ACN, na sigla em inglês).\nLeia mais (12/29/2026 - 20h00)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/29/17985839006b34365c5f63a_1798583900_3x2_rt.jpg",
-      "published_at": "2026-12-29T23:00:00+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Democratas têm poucas opções para deter rapidamente ofensiva de Trump contra Cuba",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/democratas-tem-poucas-opcoes-para-deter-rapidamente-ofensiva-de-trump-contra-cuba.shtml",
-      "summary": "Os democratas prometeram restringir o uso da força militar por Donald Trump, de Cuba ao Irã, mas dispõem de poucos instrumentos para impedir com agilidade que o presidente ordene ataques no exterior, mesmo depois de assumirem o controle do Congresso, em janeiro.\nLeia mais (12/29/2026 - 19h56)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/29/17985732556b340cc7ceb33_1798573255_3x2_rt.jpg",
-      "published_at": "2026-12-29T22:56:00+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
-      "published_at": "2026-12-29T21:34:32+00:00",
-      "region": "América do Norte",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "Ataque dos EUA desata onda de repressão em Cuba, dizem ONGs",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ataque-dos-eua-desata-onda-de-repressao-em-cuba-dizem-ongs.shtml",
-      "summary": "\"Cansada\", diz a cubana Camila Rodríguez ao responder sobre como está desde o ataque dos Estados Unidos contra instalações no porto de Havana, na madrugada de segunda-feira (28). \"Sinto muito medo, muita expectativa, muita frustração.\"\nLeia mais (12/29/2026 - 17h35)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/29/17985742906b3410d2521b1_1798574290_3x2_rt.jpg",
-      "published_at": "2026-12-29T20:35:00+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
       "url": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
       "summary": "Las organizaciones que abogan por los derechos de los presos políticos y documentan el acoso a los críticos denuncian cinco arrestos",
@@ -1286,28 +1330,6 @@
       "image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261230/1254184_101326_video_1800.mp4",
       "published_at": "2026-12-29T20:32:58+00:00",
       "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Equipes buscam sobreviventes após desabamento de prédio na Alemanha",
-      "url": "https://www.dw.com/pt-br/equipes-buscam-sobreviventes-após-desabamento-de-prédio-na-alemanha/a-80312984?maca=bra-rss-br-all-1030-xml-mrss",
-      "summary": "Quatro pessoas morreram após explosão e desabamento de prédio residencial em Leverkusen. Bombeiros correm contra o tempo para localizar quatro desaparecidos. Presença de amianto nos destroços dificulta operação.",
-      "source": "Deutsche Welle",
-      "origin": "internacional",
-      "image": "https://static.dw.com/image/80306904_6.jpg",
-      "published_at": "2026-12-29T20:21:00+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Os cubanos em Miami que comemoram ataque dos EUA a Cuba, apesar das dúvidas sobre o que vem a seguir",
-      "url": "https://www.bbc.com/portuguese/articles/c8lyyz3wr417o?at_medium=RSS&at_campaign=rss",
-      "summary": "A Pequena Havana de Miami, nos Estados Unidos, ficou repleta de pessoas que se reuniram para comemorar o ataque norte-americano contra Cuba desta segunda-feira (28/12). Mas também houve aqueles que rejeitaram a ideia de uma eventual guerra contra a ilha caribenha.",
-      "source": "BBC News Brasil",
-      "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/accb/live/24e5fc90-0317-11f2-86f1-53db17295282.jpg",
-      "published_at": "2026-12-29T20:02:54+00:00",
-      "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
     },
     {
@@ -1320,28 +1342,6 @@
       "published_at": "2026-12-29T18:12:07+00:00",
       "region": "América do Sul",
       "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos até 2026",
-      "url": "https://www.bbc.com/portuguese/articles/cwe99gjpx0p3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Todos os anos, cientistas ao redor do mundo descobrem novas espécies animais e vegetais. Quais procedimentos são necessários para determinar a identidade dos habitantes recém-descobertos do planeta Terra?",
-      "source": "BBC News Brasil",
-      "origin": "brasil",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/079d/live/afeaca20-fee2-11f1-83aa-1be806eb3ef7.jpg",
-      "published_at": "2026-12-29T15:13:06+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
-      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
-      "summary": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-mood-01-mqlz/29int-cuba-mood-01-mqlz-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-29T13:03:00+00:00",
-      "region": "Global",
-      "theme": "Geopolítica e Segurança"
     },
     {
       "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
