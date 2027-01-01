@@ -1,60 +1,511 @@
 {
-  "last_updated": "2027-01-01T01:03:24.935463+00:00",
+  "last_updated": "2027-01-01T09:04:17.885155+00:00",
   "articles": [
     {
-      "title": "Betting on the Cuba strike: What we know",
-      "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-      "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=1920%2C1440",
-      "published_at": "2027-01-01T00:58:06+00:00",
-      "region": "América do Norte",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
+      "title": "Saiba quais serão os feriados nacionais em 2027",
+      "url": "https://www.poder360.com.br/poder-brasil/saiba-quais-serao-os-feriados-nacionais-em-2027/",
+      "summary": "Calendário do governo federal tem 7 feriados em dias úteis e 3 aos sábados; veja oportunidades de emenda",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/12/feriado-pontos-facultativos-4-dez-2026-1-1200x675.png",
+      "published_at": "2027-01-01T09:00:23+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
     },
     {
-      "title": "A menos de três horas da virada, Copacabana tem imóveis sem energia há mais de cinco dias",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/a-menos-de-tres-horas-da-virada-copacabana-tem-imoveis-sem-energia-ha-mais-de-cinco-dias/",
-      "summary": "Bairro soma cerca de 1,9 mil unidades sem luz, segundo painel da Light; são mais de 20 mil na capital e mais de 31 mil em toda a área atendida pela empresa",
-      "source": "CNN Brasil",
+      "title": "Incentivos de R$ 5 bi a data centers vencem em 2027 e devem ficar sem uso",
+      "url": "https://www.poder360.com.br/poder-infra/incentivos-de-r-5-bi-a-data-centers-vencem-em-2027-e-devem-ficar-sem-uso/",
+      "summary": "Parte mais ampla das isenções do programa vence em 31 de dezembro, sem que decreto com regras tenha sido publicado",
+      "source": "Poder360",
       "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/WhatsApp-Image-2026-12-28-at-20.21.11-1-e1798764243500.jpeg?w=1200&h=630&crop=1",
-      "published_at": "2027-01-01T00:49:34+00:00",
+      "image": "https://static.poder360.com.br/uploads/2026/12/redata-lula-1-1200x675.jpg",
+      "published_at": "2027-01-01T09:00:12+00:00",
       "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "Revolução Cubana completa 68 anos após ofensiva dos EUA",
+      "url": "https://www.poder360.com.br/poder-internacional/revolucao-cubana-completa-68-anos-apos-ofensiva-dos-eua/",
+      "summary": "Governo comunista enfrenta apagões, escassez de combustíveis e perspectivas de retração econômica em 2027",
+      "source": "Poder360",
+      "origin": "brasil",
+      "image": "https://static.poder360.com.br/uploads/2026/12/bandeira-de-Cuba-1200x675.jpg",
+      "published_at": "2027-01-01T09:00:08+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+      "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+      "summary": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP27001218431083-1798792520.jpg?resize=1920%2C1440",
+      "published_at": "2027-01-01T08:43:39+00:00",
+      "region": "América do Norte",
       "theme": "Outros / Multitemático"
     },
     {
-      "title": "Trump pressiona por investigações federais sobre Cuba com base em lei da época da Guerra Fria",
-      "url": "https://www.cnnbrasil.com.br/internacional/trump-pressiona-por-investigacoes-federais-sobre-cuba-com-base-em-lei-da-epoca-da-guerra-fria/",
-      "summary": "Memorando divulgado pela Casa Branca insta \"investigação e aplicação da Lei de Controle Comunista contra pessoas e organizações envolvidas com o regime comunista cubano\"",
-      "source": "CNN Brasil",
+      "title": "Israeli attacks in Gaza kill 14, including two children",
+      "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+      "summary": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b376524-1798792484.jpg?resize=1920%2C1440",
+      "published_at": "2027-01-01T08:36:29+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Ataques de Israel matam nove pessoas em Gaza no primeiro dia do ano, diz Hamas",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ataques-de-israel-matam-nove-pessoas-em-gaza-no-primeiro-dia-do-ano-diz-hamas.shtml",
+      "summary": "Ataques israelenses na Faixa de Gaza deixaram nove mortos nesta sexta-feira (1º), segundo autoridades de saúde palestinas.\nLeia mais (01/01/2027 - 05h33)",
+      "source": "Folha de S.Paulo - Mundo",
       "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBT1EN-BASEIMAGE.jpg?w=800&h=534&crop=1",
-      "published_at": "2027-01-01T00:45:09+00:00",
+      "image": "https://f.i.uol.com.br/fotografia/2027/01/01/17987920576b37637958ed5_1798792057_3x2_rt.jpg",
+      "published_at": "2027-01-01T08:33:00+00:00",
       "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "Ano Novo 2027: veja a virada pelo mundo",
-      "url": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
-      "summary": "     Ano Novo 2027: veja a virada pelo mundo Confira imagens e vídeos das celebrações de réveillon pelo mundo.",
-      "source": "G1 - Mundo",
+      "title": "Filmes de 2027: “Vingadores”, “Shrek 5” e “Frozen 3” lideram estreias do ano",
+      "url": "https://www.cnnbrasil.com.br/pop/filmes-de-2027-vingadores-shrek-5-e-frozen-3-lideram-estreias-do-ano/",
+      "summary": "Confira datas de \"Zelda\", \"Sonic 4\", \"Star Wars\" e outros lançamentos de grandes franquias, sequências de animações e filmes de super-heróis nos cinemas",
+      "source": "CNN Brasil",
       "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/dX1nXd9p5L4og1pr9rRLxxLmV-U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/A/eM3DxITOy5HF5Q6qZncA/2026-12-31t230820z-1459997389-rc2ajpatjxlk-rtrmadp-3-new-year-germany-berlin.jpg",
-      "published_at": "2027-01-01T00:33:52+00:00",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/vingadores-shrek-5-frozen-3-filmes-2027.jpg?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T08:15:42+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "From Havana: Cuba on edge amid fears of another US attack",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798790741.jpg?resize=1920%2C1080&quality=80",
+      "published_at": "2027-01-01T08:12:45+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Iran to host foreign ministers of five nations for regional security talks",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/AA-20260504-41285112-41285102-SPOKESPERSON_FOR_THE_MINISTRY_OF_FOREIGN_AFFAIRS_OF_IRAN_ESMAIL_BAGHAEI-1777896643.jpg?resize=1920%2C1440",
+      "published_at": "2027-01-01T08:07:19+00:00",
+      "region": "América do Norte",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Por que algumas pessoas conseguem tirar você do sério? Entenda a psicologia das provocações",
+      "url": "https://www.cnnbrasil.com.br/saude/por-que-algumas-pessoas-conseguem-tirar-voce-do-serio-entenda-a-psicologia-das-provocacoes/",
+      "summary": "Ironias, críticas e comentários depreciativos podem explorar vulnerabilidades emocionais e desencadear conflitos; psicóloga Marta Lenci ajuda a reconhecer os gatilhos, regular as próprias reações e responder às provocações sem renunciar aos seus limites.",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/05/cansaco_esgotamento_atividade-e1653322294975.jpg?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T08:00:33+00:00",
       "region": "América do Sul",
       "theme": "Economia Internacional"
     },
     {
-      "title": "Kenya aid cuts deepen refugee hunger",
-      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-      "summary": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+      "title": "Veja as novas temporadas de séries para 2027 nos streamings",
+      "url": "https://www.cnnbrasil.com.br/pop/streaming/veja-as-novas-temporadas-de-series-para-2027-nos-streamings/",
+      "summary": "Primeiros semestre do ano terão estreias de novas temporadas em plataformas como HBO Max, Paramount+, Netflix e Disney+",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/novas-temporadas-series-estreiam-2027.jpg?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T08:00:12+00:00",
+      "region": "América do Sul",
+      "theme": "Ciência, Tecnologia e Inovação"
+    },
+    {
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "published_at": "2027-01-01T07:50:49+00:00",
+      "region": "Global",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+      "published_at": "2027-01-01T07:43:07+00:00",
+      "region": "América do Norte",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Setor vitivinícola projeta cenário desafiador para vendas em 2027",
+      "url": "https://www.cnnbrasil.com.br/agro/setor-vitivinicola-projeta-cenario-desafiador-para-vendas-em-2027/",
+      "summary": "Alta de impostos, juros elevados e maior concorrência europeia preocupam produtores brasileiros que acumulam estoques",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/08/vinho-faz-bem-e1785266046528.jpg?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T07:30:43+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Brasileira"
+    },
+    {
+      "title": "Janeiro Branco: campanha alerta para importância dos cuidados com a saúde mental",
+      "url": "https://www.cnnbrasil.com.br/saude/janeiro-branco-campanha-alerta-para-importancia-dos-cuidados-com-a-saude-mental/",
+      "summary": "Instituída por lei federal em 2023, mobilização busca incentivar o diálogo, combater o estigma e promover hábitos e ambientes saudáveis; campanha também chama atenção para a saúde mental no trabalho",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Laco-Branco-de-Consciencializacao.png?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T07:30:16+00:00",
+      "region": "América do Sul",
+      "theme": "Saúde"
+    },
+    {
+      "title": "Faixa presidencial: entenda rito e história na posse de presidentes",
+      "url": "https://www.cnnbrasil.com.br/politica/faixa-presidencial-entenda-rito-e-historia-na-posse-de-presidentes/",
+      "summary": "Criado em 1910 pelo presidente Hermes da Fonseca, adereço carrega mais de um século de tradição democrática na história do país",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/12/8b7q9780.150902.jpg?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T07:25:59+00:00",
+      "region": "América do Sul",
+      "theme": "Meio Ambiente e Clima"
+    },
+    {
+      "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+      "summary": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
       "source": "Al Jazeera English",
       "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WF11045830-0D6A6504-1798357156.jpg?resize=1920%2C1440",
-      "published_at": "2027-01-01T00:32:37+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20261231__2311751838__v1__HighRes__SanAntonioSpursVCharlotteHornets-1798784242.jpg?resize=1920%2C1440",
+      "published_at": "2027-01-01T07:19:03+00:00",
       "region": "Global",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+      "summary": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b375153ee98-1798787411.jpg?resize=1920%2C1440",
+      "published_at": "2027-01-01T07:10:41+00:00",
+      "region": "Oriente Médio",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Salário mínimo, aposentadoria, MEI e investimentos: O que muda a partir de 1º de janeiro de 2027",
+      "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/salario-minimo-aposentadoria-mei-e-investimentos-o-que-muda-a-partir-de-1o-de-janeiro-de-2027/",
+      "summary": "Novas regras incluem reajuste do piso nacional, ampliação da licença-paternidade, mudanças nas condições para aposentadoria e tributação de investimentos",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ChatGPT-Image-20-de-mai.-de-2026-21_23_33.png?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T07:10:35+00:00",
+      "region": "América do Sul",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b351622bab7-1798641186.jpg?resize=1920%2C1440",
+      "published_at": "2027-01-01T07:10:27+00:00",
+      "region": "África",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+      "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
+      "source": "Al Jazeera English",
+      "origin": "internacional",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b3750c2-1798787266.jpg?resize=1920%2C1440",
+      "published_at": "2027-01-01T07:08:24+00:00",
+      "region": "África",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "LCI, LCA, CRI e CRA passam a ter cobrança de 5% de IR a partir de hoje",
+      "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/lci-lca-cri-e-cra-passam-a-ter-cobranca-de-5-de-ir-a-partir-de-hoje/",
+      "summary": "Mudança encerra isenção para novas emissões de títulos de renda fixa; aplicações emitidas e integralizadas até quarta-feira (31) continuam livres do imposto",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2024binary_LYNXMPEK8Q0CX-FILEDIMAGE-e1740775717154.jpg?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T07:04:23+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "Produção de canola fica 16 vezes maior em seis anos e setor mira expansão em 2027",
+      "url": "https://www.cnnbrasil.com.br/agro/producao-de-canola-fica-16-vezes-maior-em-seis-anos-e-setor-mira-expansao-em-2027/",
+      "summary": "Mesmo com perdas climáticas, cultura preservou margens positivas nos cenários analisados pelo Itaú BBA; setor projeta alcançar 1 milhão de hectares até 2030",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportAgribusinessNews/tagreuters.com2026binary_LYNXMPEM8M1RE-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "published_at": "2027-01-01T07:00:29+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "Advogada teria usado sexo para espionar diplomatas dos EUA na China",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/advogada-teria-usado-sexo-para-espionar-diplomatas-dos-eua-na-china.shtml",
+      "summary": "O Departamento de Justiça vem investigando como uma advogada que trabalhava para um importante escritório de advocacia americano usou secretamente o cargo para tentar comprometer diplomatas dos Estados Unidos em Pequim, envolvendo-se sexualmente com eles a mando da inteligência chinesa, segundo pess...",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/31/17987252576b365e89db546_1798725257_3x2_rt.jpg",
+      "published_at": "2027-01-01T07:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Direito Internacional e Instituições"
+    },
+    {
+      "title": "Com Esplanada definida, Lula deve reunir aliados para discutir indicações a bancos públicos e agências reguladoras",
+      "url": "https://www.cnnbrasil.com.br/politica/com-esplanada-definida-lula-deve-reunir-aliados-para-discutir-indicacoes-a-bancos-publicos-e-agencias-reguladoras/",
+      "summary": "Republicanos espera ficar com o comando da Caixa, e o Banco do Brasil já teve nome indicado; PP e União Brasil negociam espaço em agências reguladoras",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportDomesticNews/tagreuters.com2026binary_LYNXMPEMBT1CE-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "published_at": "2027-01-01T06:30:56+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "France’s 2027 presidential election has the country and Europe on edge",
+      "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
+      "summary": "As the 2027 presidential election approaches, France seems to be considering a major shift in its political course. Between radical new agendas and a rejection of traditional parties, the election promises to be decisive well beyond the country’s borders as France's place in Europe and its role on t...",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/c3c205e0-fd61-11f1-a293-dda51d11c6f2/w:1024/p:16x9/mxxj9bxk.jfif",
+      "published_at": "2027-01-01T06:29:22+00:00",
+      "region": "Europa",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Análise: a “frágil torre de Jenga” que ainda segura os preços do petróleo",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/analise-a-fragil-torre-de-jenga-que-ainda-segura-os-precos-do-petroleo/",
+      "summary": "Guerra do Oriente Médio abalou confiança no Estreito de Ormuz e coloca sistema mundial de exportação de petróleo em dúvida",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Torre-Jenga-do-Petroleo-em-Alto-Mar.png?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T06:18:48+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+      "published_at": "2027-01-01T06:13:43+00:00",
+      "region": "América do Norte",
       "theme": "Direitos Humanos, Sociedade e Migrações"
+    },
+    {
+      "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+      "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+      "summary": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates.",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/e36fb8ec-05a9-11f2-ab92-c96e65c7c051/w:1024/p:16x9/2026-12-31T235119Z-356984875-RC2AJPAZ71KA-RTRMADP-3-NEW-YEAR-UKRAINE.jpg",
+      "published_at": "2027-01-01T06:10:28+00:00",
+      "region": "América do Norte",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Ano Novo 2027: veja a virada no Brasil e no mundo",
+      "url": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
+      "summary": "     Ano Novo 2027: veja a virada no Brasil e no mundo Confira imagens e vídeos das celebrações de réveillon pelo mundo.",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/yozUnTWqwIQ2ZSHtLFGrKXFuFWI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/o/B/BAWWhDR82EYsPFLcFj4g/01riotur2.jpeg",
+      "published_at": "2027-01-01T05:53:48+00:00",
+      "region": "América do Sul",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "Ano Novo 2027: festas agitam pontos famosos do Brasil",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/ano-novo-2027/",
+      "summary": "Celebrações em 11 capitais tinham expectativa de reunir mais de 13,4 milhões de pessoas, segundo levantamento do Ministério do Turismo",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/Ano-novo-Copacabana.jpg?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T05:02:20+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+      "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+      "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
+      "source": "The New York Times",
+      "origin": "internacional",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X.jpg",
+      "published_at": "2027-01-01T05:01:05+00:00",
+      "region": "Europa",
+      "theme": "Saúde"
+    },
+    {
+      "title": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
+      "url": "https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml",
+      "summary": "A China afirmou nesta sexta-feira (1º) que vai retaliar os Estados Unidos após o presidente Donald Trump sancionar uma lei que proíbe a venda de carros chineses no mercado americano pelo menos até 2042.\n🗒️Tem alguma sugestão de reportagem? Envie para o g1\nUm porta-voz do Ministério do Comércio chinê...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/0DF8JvbZYk2dFXopn_3FZQ5R65w=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/55/20/992055",
+      "published_at": "2027-01-01T04:37:12+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "¿Nos limitaremos a mirar en 2027?",
+      "url": "https://elpais.com/internacional/2027-01-01/nos-limitaremos-a-mirar-en-2027.html",
+      "summary": "Esta semana se han superado los 75.000 gazatíes muertos por fuego israelí desde octubre de 2023. Son cifras que ya nadie pone en duda, ni siquiera Israel",
+      "source": "El País - Internacional",
+      "origin": "internacional",
+      "image": "https://imagenes.elpais.com/resizer/v2/2YILTFTJONI5NHUFGB3BGZB56A.jpg?auth=c43de3be3c9ff7391f3f827c8ae6a38df8963d9f559455c1f6be8d014e6da07b",
+      "published_at": "2027-01-01T04:30:01+00:00",
+      "region": "Oriente Médio",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "published_at": "2027-01-01T04:10:27+00:00",
+      "region": "América do Norte",
+      "theme": "Comércio e Finanças"
+    },
+    {
+      "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+      "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+      "summary": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one year anniversary of a deadly fire that broke out in a bar killing 41 people gathered to celebrate the New Year. A criminal investigation into the incident is ongoing.",
+      "source": "France 24",
+      "origin": "internacional",
+      "image": "https://s.france24.com/media/display/aed3daae-0591-11f2-a67f-dda51d11c6f2/w:1024/p:16x9/2775cb2c1435672c92ac5599ee0771f995f9a4f0.jpg",
+      "published_at": "2027-01-01T03:16:07+00:00",
+      "region": "Global",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Mega da Virada 2026: Caixa sorteia hoje prêmio histórico de R$ 1 bilhão",
+      "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026/",
+      "summary": "Sorteio será realizado no Espaço da Sorte, localizado na Avenida Paulista, em São Paulo, às 11h",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/12/32685679468_20c3cb0ca6_o.jpg?w=738&h=415&crop=1",
+      "published_at": "2027-01-01T03:01:47+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Brasileira"
+    },
+    {
+      "title": "CNN Brasil estreia hoje parceria com Grupo SIM e será distribuída na TV aberta no Espírito Santo",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/cnn-brasil-estreia-hoje-parceria-com-grupo-sim-e-sera-distribuida-na-tv-aberta-no-espirito-santo/",
+      "summary": "Sinal da programação chega gratuitamente ao público capixaba nesta sexta-feira (1º), no canal 16.1",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/CARD_CNN_ESPIRITO_SANTO.png?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T03:01:26+00:00",
+      "region": "América do Sul",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Trump nomeia Lee Zeldin como embaixador interino dos EUA na ONU",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtml",
+      "summary": "     O presidente dos Estados Unidos, Donald Trump, anunciou nesta quinta-feira (31) que Lee Zeldin, responsável pela área ambiental de seu governo, também assumirá o cargo de embaixador interino dos Estados Unidos nas Nações Unidas, depois que Trump nomeou o atual representante como secretário de i...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/FodqlX2m-opan06lE5P5SY0-H90=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/6/R/2zv8HDS1WebaMgeAv1cw/2025-03-10t215011z-1630984538-rc28nca45spc-rtrmadp-3-usa-trump-dei-epa.jpg",
+      "published_at": "2027-01-01T02:58:25+00:00",
+      "region": "América do Sul",
+      "theme": "Política Internacional"
+    },
+    {
+      "title": "Avalanche deixa dezenas de mortos na Caxemira indiana",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/31/avalanche-deixa-dezenas-de-mortos-na-caxemira-indiana.ghtml",
+      "summary": "Mais de 65 pessoas morreram devido a uma avalanche de neve e rochas no povoado de Gund Gul Sheikh, no vale de Gurez, na parte da região da Caxemira administrada pela Índia, segundo informações divulgadas nesta quinta-feira (31) por autoridades locais.\n\"Mais de 65 vidas foram perdidas, e a retirada d...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/0DF8JvbZYk2dFXopn_3FZQ5R65w=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/55/20/992055",
+      "published_at": "2027-01-01T02:54:44+00:00",
+      "region": "América do Sul",
+      "theme": "Cultura, Mídia e Sociedade"
+    },
+    {
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+      "published_at": "2027-01-01T02:52:11+00:00",
+      "region": "Global",
+      "theme": "Outros / Multitemático"
+    },
+    {
+      "title": "Cuba aposta na resistência para frustrar plano de Trump de derrubar regime",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/cuba-aposta-na-resistencia-para-frustrar-plano-de-trump-de-derrubar-regime.shtml",
+      "summary": "A aposta de Washington é que a força militar pode fazer Havana ceder. Em vez disso, os dirigentes cubanos dão sinais de que preferem morrer lutando. \"Sempre fomos muito coerentes: se tivermos de pagar o preço mais alto, pagaremos\", disse nesta semana o embaixador de Cuba no México, Eugenio Martínez ...",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/31/17987420226b36a0063122d_1798742022_3x2_rt.jpg",
+      "published_at": "2027-01-01T02:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Eleições em 2027 testam avanço da ultradireita na Europa e continuidade de Milei",
+      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eleicoes-em-2027-testam-avanco-da-ultradireita-na-europa-e-continuidade-de-milei.shtml",
+      "summary": "As eleições de 2027 colocarão à prova a força da ultradireita na Europa, a capacidade de reação das forças progressistas e a coesão da União Europeia. França, Itália, Polônia, Finlândia e Grécia terão disputas nacionais, e cinco estados da Alemanha também irão às urnas.\nLeia mais (12/31/2026 - 23h00...",
+      "source": "Folha de S.Paulo - Mundo",
+      "origin": "brasil",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/23/17980552926b2c257c5cbc4_1798055292_3x2_rt.jpg",
+      "published_at": "2027-01-01T02:00:00+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Lei da Dosimetria permite diferentes interpretações, diz professora da FGV a respeito da decisão de Moraes sobre Bolsonaro",
+      "url": "https://www.cnnbrasil.com.br/politica/lei-da-dosimetria-permite-diferentes-interpretacoes-diz-professora-da-fgv-a-respeito-da-decisao-de-moraes-sobre-bolsonaro/",
+      "summary": "Luisa Moraes Abreu Ferreira, professora de Direito Penal da Fundação Getulio Vargas, analisa os fundamentos jurídicos utilizados pelo ministro e explica por que o enquadramento dos crimes foi determinante para a decisão",
+      "source": "CNN Brasil",
+      "origin": "brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/08/montagens-19.jpg?w=1200&h=630&crop=1",
+      "published_at": "2027-01-01T01:54:31+00:00",
+      "region": "América do Sul",
+      "theme": "Política Brasileira"
+    },
+    {
+      "title": "Explosão é ouvida em cidade no sul do Irã; origem é desconhecida",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/31/explosao-e-ouvida-em-cidade-no-sul-do-ira-origem-e-desconhecida.ghtml",
+      "summary": "     Embarcações no Estreito de Ormuz, perto da praia de Bandar Abbas, Irã, 27 de julho de 2026.\nRazieh Poudat/ISNA/via WANA (West Asia News Agency) via REUTERS\nUm som semelhante ao de uma explosão foi ouvido na cidade de Bandar Abbas, no sul do Irã, na madrugada desta sexta-feira (1º), noite de qui...",
+      "source": "G1 - Mundo",
+      "origin": "brasil",
+      "image": "https://s2-g1.glbimg.com/cqNSNIPEkg9r17qe8LP0pv6_qnE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/Y/sEMWewSyOsvWEqzBWiWQ/2026-07-27t110057z-1158583684-rc22mma6cybz-rtrmadp-3-iran-crisis.jpg",
+      "published_at": "2027-01-01T01:43:10+00:00",
+      "region": "América do Sul",
+      "theme": "Economia Internacional"
+    },
+    {
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "source": "BBC News - World",
+      "origin": "internacional",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+      "published_at": "2027-01-01T01:08:55+00:00",
+      "region": "América do Norte",
+      "theme": "Outros / Multitemático"
     },
     {
       "title": "Trump resgata lei anticomunista de 70 anos para reprimir apoiadores de Cuba nos EUA",
@@ -68,92 +519,15 @@
       "theme": "Direito Internacional e Instituições"
     },
     {
-      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-      "summary": "Trump says Canada has been &#039;ripping us off for years&#039; as he escalates tensions with the US&#039;s neighbour.",
-      "source": "Al Jazeera English",
+      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+      "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+      "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+      "source": "The New York Times",
       "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36e14a-1798758730.jpg?resize=1920%2C1440",
-      "published_at": "2027-01-01T00:17:15+00:00",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+      "published_at": "2027-01-01T00:21:34+00:00",
       "region": "América do Norte",
       "theme": "Comércio e Finanças"
-    },
-    {
-      "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-      "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36dd9a-1798757786.jpg?resize=1920%2C1440",
-      "published_at": "2027-01-01T00:16:17+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Danes brave icy North Sea for New Year’s Eve swim",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-      "summary": "Thousands gathered in Sondervig on Denmark&#039;s west coast for an annual New Year&#039;s Eve swim in the icy North Sea.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798761942.jpg?resize=1920%2C1080&quality=80",
-      "published_at": "2027-01-01T00:06:57+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "summary": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T102126Z_616490111_RC2WAPAJECW4_RTRMADP_3_IRAN-CRISIS-1798755736.jpg?resize=1920%2C1440",
-      "published_at": "2027-01-01T00:00:00+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-      "published_at": "2026-12-31T23:49:15+00:00",
-      "region": "América do Norte",
-      "theme": "Comércio e Finanças"
-    },
-    {
-      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-      "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-      "summary": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261231__E3Q29MM__v1__HighRes__ChinaPolitics-1798756025.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-31T23:47:25+00:00",
-      "region": "América do Norte",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
-      "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-      "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-      "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
-      "source": "Al Jazeera English",
-      "origin": "internacional",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/getty_694543237b-1766146851.jpg?resize=1920%2C1440",
-      "published_at": "2026-12-31T23:45:46+00:00",
-      "region": "América do Norte",
-      "theme": "Saúde"
-    },
-    {
-      "title": "Petróleo dispara na última sessão do ano, fecha em US$ 90 e acumula alta de 48% em 2026",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-dispara-na-ultima-sessao-do-ano-fecha-em-us-90-e-acumula-alta-de-48-em-2026/",
-      "summary": "Guerra no Oriente Médio e interrupção do fluxo de cargas pelo Estreito de Ormuz gerou gargalo na principal região fornecedora da commodity no mundo",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM4I1LJ-BASEIMAGE.jpg?w=800&h=533&crop=1",
-      "published_at": "2026-12-31T23:34:58+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
     },
     {
       "title": "Site e app da Caixa têm instabilidade nas apostas da Mega da Virada",
@@ -165,17 +539,6 @@
       "published_at": "2026-12-31T23:24:39+00:00",
       "region": "América do Sul",
       "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Atores de ‘The Wire’ se reúnem 20 anos depois e vizinha chama a polícia durante sessão de fotos; caso repercute nas redes",
-      "url": "https://www.cnnbrasil.com.br/pop/streaming/atores-de-the-wire-se-reunem-20-anos-depois-e-vizinha-chama-a-policia-durante-sessao-de-fotos-caso-repercute-nas-redes/",
-      "summary": "Quarteto de uma das principais séries da história se reencontrou para celebrar a quarta temporada da série da HBO; \"É assustador ter estranhos aqui\", alegou a vizinha ao grupo",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/montagem-duas-fotos-1200x675-1.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-31T23:08:42+00:00",
-      "region": "América do Sul",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
     },
     {
       "title": "Olavo Noleto será secretário-executivo da Secom",
@@ -200,17 +563,6 @@
       "theme": "Política Brasileira"
     },
     {
-      "title": "Inep divulga calendário de inscrições e provas do Enamed 2027",
-      "url": "https://www.cnnbrasil.com.br/saude/inep-divulga-calendario-de-inscricoes-e-provas-do-enamed-2027/",
-      "summary": "Exame de Medicina passará a ser aplicado semestralmente. A primeira edição está prevista para 16 de maio, enquanto a segunda deverá ocorrer em 12 de setembro",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/abdulai-sayni-craybH44oWU-unsplash-e1780004664992.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-31T22:45:02+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
       "title": "Em áudio, Lula diz que continuará “cuidando” de Wolney Queiroz",
       "url": "https://www.poder360.com.br/poder-governo/em-audio-lula-diz-que-continuara-cuidando-de-wolney-queiroz/",
       "summary": "Ministro não será reconduzido à Previdência Social; ministério será assumido por Paulo Pimenta",
@@ -231,17 +583,6 @@
       "published_at": "2026-12-31T22:42:24+00:00",
       "region": "América do Sul",
       "theme": "Economia Brasileira"
-    },
-    {
-      "title": "Trump impõe tarifas de 35% sobre automóveis do Canadá",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-impoe-tarifas-de-35-sobre-automoveis-do-canada/",
-      "summary": "Medida ameaça custos para motoristas norte-americanos; primeiro-ministro canadense, Mark Carney, já havia prometido aplicar tarifas de retaliação",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/2026-10-30T131156Z_1_LYNXNPEM9T1AI_RTROPTP_4_USA-TRUMP.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-31T22:29:35+00:00",
-      "region": "América do Sul",
-      "theme": "Política Internacional"
     },
     {
       "title": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
@@ -266,17 +607,6 @@
       "theme": "Direitos Humanos, Sociedade e Migrações"
     },
     {
-      "title": "Sarney recebe alta da UTI e é transferido para quarto; ex-presidente está estável e fazendo fisioterapia",
-      "url": "https://www.cnnbrasil.com.br/politica/sarney-recebe-alta-da-uti-e-e-transferido-para-quarto-ex-presidente-esta-estavel-e-fazendo-fisioterapia/",
-      "summary": "Ex-presidente está internado desde o último dia 17 com quadro de broncopneumonia e infecção urinária",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/03/SARNEY_2.png?w=1200&h=630&crop=1",
-      "published_at": "2026-12-31T21:57:14+00:00",
-      "region": "América do Sul",
-      "theme": "Cultura, Mídia e Sociedade"
-    },
-    {
       "title": "Daniel Vorcaro recebe alta e retorna à Papudinha",
       "url": "https://www.poder360.com.br/poder-saude/daniel-vorcaro-recebe-alta-e-retorna-a-papudinha/",
       "summary": "Empresário estava internado desde 2ª feira (28.dez); resultado da biópsia abdominal ainda não foi divulgado",
@@ -299,83 +629,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-      "published_at": "2026-12-31T21:46:27+00:00",
-      "region": "América do Norte",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Ações europeias encerram 2026 com quarto ganho anual consecutivo",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/acoes-europeias-encerram-2026-com-quarto-ganho-anual-consecutivo/",
-      "summary": "Índice pan-europeu STOXX 600 subiu 11,9% neste ano, superando o S&#038;P 500 de Wall Street pelo segundo ano consecutivo - apenas a quarta vez em seus 40 anos de história",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/07/2022-01-06T173220Z_1_LYNXMPEI050PZ_RTROPTP_4_BOLSAEUROPA-FECHA.webp?w=1200&h=630&crop=1",
-      "published_at": "2026-12-31T21:41:54+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
-    },
-    {
-      "title": "Acelen capta R$ 437 milhões com Bradesco via Ecoinvest para investir em biocombustíveis",
-      "url": "https://www.cnnbrasil.com.br/agro/acelen-capta-r-437-milhoes-com-bradesco-via-ecoinvest-para-investir-em-biocombustiveis/",
-      "summary": "Operação via EcoInvest complementa financiamento anunciado em maio para projeto de US$ 3 bilhões destinado à produção de combustíveis renováveis na Bahia",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/biorrefinaria-acelen.png?w=1200&h=630&crop=1",
-      "published_at": "2026-12-31T21:41:01+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "José Guimarães tem doador 100% compatível para tratar anemia",
-      "url": "https://www.poder360.com.br/poder-saude/jose-guimaraes-tem-doador-100-compativel-para-tratar-anemia/",
-      "summary": "Ministro está em São Paulo para exames pré-operatórios e deve passar por cirurgia no início de janeiro",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/11/ministro-Relacoes-Institucionais-Jose-Guimaraes-Senado-16out2026-1200x675.jpg",
-      "published_at": "2026-12-31T21:37:22+00:00",
-      "region": "América do Sul",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Wall Street tem quarta sessão seguida de queda e bolsas dos EUA fecham ano sob pressão",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/wall-street-tem-quarta-sessao-seguida-de-queda-e-bolsas-dos-eua-fecham-ano-sob-pressao/",
-      "summary": "Três principais índices de Wall Street registraram seus menores ganhos em quatro anos; 2026 foi marcado pela incerteza em torno da IA e política monetária mais restritiva",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM9L1EC-BASEIMAGE.jpg?w=800&h=533&crop=1",
-      "published_at": "2026-12-31T21:36:02+00:00",
-      "region": "América do Sul",
-      "theme": "Economia Internacional"
-    },
-    {
-      "title": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
-      "url": "https://www.poder360.com.br/poder-governo/marina-silva-e-alvo-de-criticas-nas-redes-apos-resposta-a-lula/",
-      "summary": "Ex-ministra contestou afirmação do presidente de que estaria cansada; Jorge Viana assumirá o Meio Ambiente no 4º mandato",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/12/MarinaSilva-preCOP-3.out_.2025-1200x675.jpg",
-      "published_at": "2026-12-31T21:30:26+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
-    },
-    {
-      "title": "Virginia Fonseca usa soro na veia após festas e gera alerta; álcool reduz a capacidade dos rins de reter água",
-      "url": "https://www.cnnbrasil.com.br/saude/virginia-fonseca-usa-soro-na-veia-apos-festas-e-gera-alerta-alcool-reduz-a-capacidade-dos-rins-de-reter-agua/",
-      "summary": "Influenciadora recorreu ao atendimento médico para recuperar energia, mas especialistas alertam sobre os perigos do uso indiscriminado de fluidos intravenosos",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Design-sem-nome-18.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-31T21:28:20+00:00",
-      "region": "América do Sul",
-      "theme": "Meio Ambiente e Clima"
-    },
-    {
       "title": "Paquistão diz que 45 militantes e 23 soldados foram mortos em dois confrontos",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/31/paquistao-diz-que-45-militantes-e-23-soldados-foram-mortos-em-dois-confrontos.ghtml",
       "summary": "As Forças Armadas do Paquistão informaram nesta quinta-feira (31) que 45 militantes foram mortos em dois confrontos distintos nas províncias de Baluchistão, no sudoeste do país, e de Khyber Pakhtunkhwa, no noroeste.\nUm total de 23 soldados paquistaneses morreram nessas operações, informou o Exército...",
@@ -385,17 +638,6 @@
       "published_at": "2026-12-31T21:15:47+00:00",
       "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Fernanda Machiavelli comemora permanência no governo Lula",
-      "url": "https://www.poder360.com.br/poder-gente/fernanda-machiavelli-comemora-permanencia-no-governo-lula/",
-      "summary": "Reconduzida ao Desenvolvimento Agrário no governo Lula 4, ministra celebra ao som de “Anunciação” e agradece confiança do presidente",
-      "source": "Poder360",
-      "origin": "brasil",
-      "image": "https://static.poder360.com.br/uploads/2026/03/fernanda-machiaveli.jpg",
-      "published_at": "2026-12-31T21:11:46+00:00",
-      "region": "América do Sul",
-      "theme": "Política Brasileira"
     },
     {
       "title": "'The toughest year for Cubans' - BBC reports from Havana",
@@ -420,17 +662,6 @@
       "theme": "Direito Internacional e Instituições"
     },
     {
-      "title": "Tragédia em Búzios: piloto de lancha que levava família de goleiro é transferido para presídio e passa por audiência de custódia",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/tragedia-em-buzios-piloto-de-lancha-que-levava-familia-de-goleiro-e-transferido-para-presidio-e-passa-por-audiencia-de-custodia/",
-      "summary": "Elialdo Paes da Silva passará por audiência prevista para ocorrer a partir das 13h desta sexta-feira (1°); condutor poderá responder por homicídio doloso ou omissão de socorro",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/JOGADOR-DO-SANTOS3.png?w=1200&h=630&crop=1",
-      "published_at": "2026-12-31T21:04:15+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
       "title": "Trump diz a TV que foi informado de risco de drones de Cuba atingirem seu resort em Mar-a-Lago",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-a-tv-que-foi-informado-de-risco-de-drones-de-cuba-atingirem-seu-resort-em-mar-a-lago.shtml",
       "summary": "O presidente dos Estados Unidos, Donald Trump, disse em entrevista à emissora americana NBC News nesta quinta-feira (31) ter sido informado de que drones de Cuba poderiam ter como alvo sua residência em Mar-a-Lago, na Flórida. As informações teriam vindo, segundo ele, de inteligência obtida por Isra...",
@@ -440,17 +671,6 @@
       "published_at": "2026-12-31T21:03:00+00:00",
       "region": "América do Sul",
       "theme": "Economia Internacional"
-    },
-    {
-      "title": "Rússia e Ucrânia se acusam de violação da trégua de Ano Novo",
-      "url": "https://www.cnnbrasil.com.br/internacional/russia-e-ucrania-se-acusam-de-violacao-da-tregua-de-ano-novo/",
-      "summary": "Moscou acusou Kiev de centenas de evidências ao longo da linha de frente, enquanto a Ucrânia afirmou que um ataque com drone russo atingiu um veículo civil na cidade de Kharkiv",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXMPEMBQ0C8-BASEIMAGE.jpg?w=800&h=533&crop=1",
-      "published_at": "2026-12-31T20:58:22+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
     },
     {
       "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
@@ -475,28 +695,6 @@
       "theme": "Cultura, Mídia e Sociedade"
     },
     {
-      "title": "BRF pede ao Cade aval para comprar duas fábricas de nutrição animal da Cargill",
-      "url": "https://www.cnnbrasil.com.br/agro/brf-pede-ao-cade-aval-para-comprar-duas-fabricas-de-nutricao-animal-da-cargill/",
-      "summary": "Operação envolve unidades no Paraná e prevê aquisição integral da empresa responsável pelos ativos; negócio ainda depende de aprovação do órgão antitruste",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/08/4666_93EA73DF5AA28B1F-2.jpg?w=1200&h=630&crop=1",
-      "published_at": "2026-12-31T20:47:47+00:00",
-      "region": "América do Sul",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Daniel Vorcaro recebe alta hospitalar e volta para a Papudinha",
-      "url": "https://www.cnnbrasil.com.br/politica/daniel-vorcaro-recebe-alta-hospitalar-nesta-quinta-feira-31/",
-      "summary": "Ex-banqueiro estava internado desde segunda-feira (28) e ainda aguarda resultado de biópsia",
-      "source": "CNN Brasil",
-      "origin": "brasil",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/12/WhatsApp-Image-2025-12-31-at-15.37.48.jpeg?w=620&h=304&crop=1",
-      "published_at": "2026-12-31T20:45:33+00:00",
-      "region": "América do Sul",
-      "theme": "Saúde"
-    },
-    {
       "title": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-diz-ter-sido-informado-de-que-drones-de-cuba-poderiam-ter-como-alvo-sua-propriedade-afirma-nbc.ghtml",
       "summary": "     Trump defende ataque a Cuba em discurso para aliados no Escudo das Américas\nO presidente dos Estados Unidos, Donald Trump, disse à NBC News nesta quinta-feira (31) que foi informado, com base na inteligência israelense, de que drones vindos de Cuba poderiam ter como alvo sua propriedade no sul ...",
@@ -504,6 +702,17 @@
       "origin": "brasil",
       "image": "https://s2-g1.glbimg.com/vOVrcwcGvmn4sZt2gTEZ2GYZiBQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/9/BPU7LsScm7oaqAjYEq9g/2026-12-28t155437z-2091283468-rc23hpap1qwu-rtrmadp-3-usa-trump.jpg",
       "published_at": "2026-12-31T20:44:03+00:00",
+      "region": "América do Sul",
+      "theme": "Geopolítica e Segurança"
+    },
+    {
+      "title": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+      "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
+      "summary": "Rodríguez sopesaba dimitir antes. El ataque estadounidense del día 3 frenó los planes del autócrata",
+      "source": "El País - Internacional",
+      "origin": "internacional",
+      "image": "https://imagenes.elpais.com/resizer/v2/Y7FABIHFGJFVRHNNGDYOCTXI7A.jpg?auth=d120a6b3f9c35c30c77bdddd20689cb3417feb33a788406a7457ddbe0d210c3c",
+      "published_at": "2026-12-31T20:42:03+00:00",
       "region": "América do Sul",
       "theme": "Geopolítica e Segurança"
     },
@@ -579,7 +788,7 @@
       "summary": "",
       "source": "France 24",
       "origin": "internacional",
-      "image": "https://loremflickr.com/800/450/news?lock=484",
+      "image": "https://loremflickr.com/800/450/news?lock=605",
       "published_at": "2026-12-31T18:58:36+00:00",
       "region": "Europa",
       "theme": "Outros / Multitemático"
@@ -662,17 +871,6 @@
       "theme": "Cultura, Mídia e Sociedade"
     },
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-      "published_at": "2026-12-31T17:53:40+00:00",
-      "region": "Global",
-      "theme": "Outros / Multitemático"
-    },
-    {
       "title": "Quem entra e quem sai da Esplanada no novo governo Lula",
       "url": "https://www.dw.com/pt-br/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula/a-80326670?maca=bra-rss-br-all-1030-xml-mrss",
       "summary": "Presidente amplia espaço do PT e do Centrão para garantir apoio no Congresso. Nova equipe terá 41 ministros, com Marina Silva e Fernando Haddad de fora e menor participação feminina no quarto mandato do petista.",
@@ -693,17 +891,6 @@
       "published_at": "2026-12-31T17:12:00+00:00",
       "region": "América do Sul",
       "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
-      "published_at": "2026-12-31T17:09:13+00:00",
-      "region": "Global",
-      "theme": "Outros / Multitemático"
     },
     {
       "title": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
@@ -772,17 +959,6 @@
       "theme": "Outros / Multitemático"
     },
     {
-      "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-      "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory",
-      "summary": "Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been caused by a “technical malfunction”, his later remarks to Russia...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/9b853d1c-0398-11f2-a585-b345180e84f4/w:1024/p:16x9/img-poutine-missile-finlande.jpg",
-      "published_at": "2026-12-31T16:26:03+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
       "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025",
       "summary": "\n                    \n\t\t\t\tA Agência Nacional de Vigilância Sanitária (Anvisa) autorizou nesta quinta-feira (31) a comercialização, a distribuição e o uso de lava-louças (detergentes) e desinfetantes da marca Ypê produzidos a partir de janeiro de 2025. Os produtos haviam sido suspensos em maio. \n\nEm ...",
@@ -803,17 +979,6 @@
       "published_at": "2026-12-31T16:08:00+00:00",
       "region": "América do Sul",
       "theme": "Política Internacional"
-    },
-    {
-      "title": "From the capture of Maduro to French students protests: The events that defined 2026",
-      "url": "https://www.france24.com/en/video/20261231-from-the-capture-of-maduro-to-french-students-protests-the-events-that-defined-2026",
-      "summary": "Conflicts, natural disasters, elections, cyberattacks... to name a few. As the year draws to a close, FRANCE 24 brings you a roundup of some of the significant events that made the headlines in 2026.",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/2d81ac5a-0533-11f2-8fbc-dda51d11c6f2/w:1024/p:16x9/EN-20261231-160737-161116-CS.jpg",
-      "published_at": "2026-12-31T16:06:17+00:00",
-      "region": "América do Sul",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
     },
     {
       "title": "Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza",
@@ -915,17 +1080,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "Madagascar: Children with autism left without adequate support",
-      "url": "https://www.france24.com/en/video/20261231-madagascar-children-with-autism-left-without-adequate-support",
-      "summary": "In Madagascar, children with autism or attention deficit disorders are rarely diagnosed, and even less likely to receive the support they need. Their differences are often misunderstood and mistaken for signs of madness. Specialised classes remain scarce in state schools: according to the Court of A...",
-      "source": "France 24",
-      "origin": "internacional",
-      "image": "https://s.france24.com/media/display/fd219906-052a-11f2-9fd8-c96e65c7c051/w:1024/p:16x9/EN-20261230-215018-215254-CS.jpg",
-      "published_at": "2026-12-31T15:08:23+00:00",
-      "region": "Global",
-      "theme": "Outros / Multitemático"
-    },
-    {
       "title": "Por que gostamos tanto de resoluções de Ano Novo (e como fazer as suas passarem de janeiro)",
       "url": "https://www.bbc.com/portuguese/articles/c674431nxee3o?at_medium=RSS&at_campaign=rss",
       "summary": "A ciência reconhece que datas como o Ano Novo dão um impulso real para fazer mudanças; mas manter a promessa depende mais do que se faz depois dela.",
@@ -1025,81 +1179,15 @@
       "theme": "Cultura, Mídia e Sociedade"
     },
     {
-      "title": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo mundo",
+      "title": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo Brasil e mundo",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/31/ano-novo-2027-fotos-e-videos.ghtml",
-      "summary": "     Agora no g1\nAs comemorações do Ano Novo 2027 acontecem pelo mundo todo. A virada teve início às 7h pelo horário de Brasília, em Kiribati, no Pacífico. Às 8h, a Nova Zelândia deu as boas-vindas a 2027 com uma impressionante queima de fogos na Sky Tower. \nDuas horas depois, às 10h, a Austrália ce...",
+      "summary": "     Queima de fogos do Réveillon 2027 em Copacabana\nReprodução/TV Globo\nO ano de 2027 já chegou ao Brasil e a diversos países ao redor do mundo. As comemorações começaram às 7h desta quinta (31), pelo horário de Brasília, em Kiribati, no Pacífico. Às 8h, a Nova Zelândia deu as boas-vindas ao novo a...",
       "source": "G1 - Mundo",
       "origin": "brasil",
       "image": "https://s2-g1.glbimg.com/S0Iv-m2O-m_zoLvYnoswvMnIMj4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/u/CkqyhaT4W1QwrEdkqoJQ/gemini-generated-gif-35e0b0981c8151d4.gif",
       "published_at": "2026-12-31T13:06:50+00:00",
       "region": "América do Sul",
-      "theme": "Economia Internacional"
-    },
-    {
-      "title": "Milei usa IA para retocar foto sua com Trump e vira alvo de memes nas redes sociais; VEJA",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/31/milei-gafe-foto-trump-ia-memes.ghtml",
-      "summary": "     Foto retocada com IA que o presidente da Argentina, Javier Milei, compartilhou ao lado dos presidentes dos Estados Unidos, Donald Trump, e de El Salvador, Nayib Bukele, em 30 de dezembro de 2026.\nDivulgação/Javier Milei\nO presidente da Argentina, Javier Milei, cometeu uma gafe ao compartilhar n...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/TZJK0nIlttcT7RszSm5tLsKdycs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/d/rw0HqhSmuCkKBAeWQ79w/design-sem-nome-2026-12-31t102110.673.jpg",
-      "published_at": "2026-12-31T13:04:57+00:00",
-      "region": "América do Sul",
-      "theme": "Ciência, Tecnologia e Inovação"
-    },
-    {
-      "title": "EUA investigam advogada suspeita de seduzir diplomatas em operação de espionagem a serviço da China, diz New York Times",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/31/eua-investigam-advogada-suspeita-de-seduzir-diplomatas-em-operacao-de-espionagem-a-servico-da-china-diz-new-york-times.ghtml",
-      "summary": "     Donald Trump e Xi Jinping durante encontro em Pequim em 14 de maio de 2026\nBRENDAN SMIALOWSKI/Pool via REUTERS\nO Departamento de Justiça dos Estados Unidos investiga uma advogada chinesa suspeita de usar relacionamentos sexuais e amorosos com diplomatas americanos em Pequim para obter informaçõ...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/vRA6Wf2ktUoooKSnYBnjgTv6zZk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/i/Mbzx9FTBALM6HVl61clw/2026-05-14t055339z-1241814886-rc2t8laxb7fg-rtrmadp-3-china-usa.jpg",
-      "published_at": "2026-12-31T13:00:57+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
-      "title": "Tour Bus Crash in Turkey Kills at Least 23",
-      "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-      "summary": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-turkey-bus-fzvt/31int-turkey-bus-fzvt-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-31T13:00:22+00:00",
-      "region": "América do Norte",
-      "theme": "Outros / Multitemático"
-    },
-    {
-      "title": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/31/cuba-liberta-lider-opositor.ghtml",
-      "summary": "     Manuel Cuesta Morua, líder opositor cubano e integrante do Conselho para a Transição Democrática em Cuba (CTDC). Foto de agosto de 2026.\nYamil Lage/AFP\nO governo cubano libertou na quarta-feira (30) o opositor Manuel Cuesta, conhecido por sua forte liderança na dissidência da ilha. Cuesta havia...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/fD4aEXyAX7TDJWQg642QlS7DpzE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/o/V7ZNMoQxSYnxAFym1T7Q/afp-20261229-e3kx3kf-v1-highres-filescubausconflictdissident-1-.jpg",
-      "published_at": "2026-12-31T12:44:37+00:00",
-      "region": "América do Sul",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
-      "published_at": "2026-12-31T12:33:17+00:00",
-      "region": "América do Norte",
-      "theme": "Direitos Humanos, Sociedade e Migrações"
-    },
-    {
-      "title": "Trump sanciona lei de segurança aérea após pior acidente de avião nos EUA em mais de 20 anos",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-sanciona-lei-de-seguranca-aerea-nos-eua-apos-colisao-fatal-entre-aeronaves.ghtml",
-      "summary": "     Momento em que helicóptero militar e avião da American Airlines colidem de frente, em janeiro de 2025.\nReprodução/ g1\nO presidente dos Estados Unidos, Donald Trump, sancionou uma lei de segurança aérea que exigirá que aviões de passageiros sejam equipados com tecnologia capaz de identificar aer...",
-      "source": "G1 - Mundo",
-      "origin": "brasil",
-      "image": "https://s2-g1.glbimg.com/dTW2OaCLQoLEJf6I8BDmkyzxrkk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/1/k/bqkz3qQMu3331blaP7Ow/globo-canal-5-20250130-1800-frame-272798.jpeg",
-      "published_at": "2026-12-31T12:04:41+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
+      "theme": "Comércio e Finanças"
     },
     {
       "title": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
@@ -1212,17 +1300,6 @@
       "theme": "Ciência, Tecnologia e Inovação"
     },
     {
-      "title": "Diez cubanos, diez miradas sobre el ataque: “¿Entran los Estados Unidos o continúan los dictadores en el poder?”",
-      "url": "https://elpais.com/us/2026-12-31/diez-cubanos-diez-miradas-sobre-el-ataque-entran-los-estados-unidos-o-continuan-los-dictadores-en-el-poder.html",
-      "summary": "EL PAÍS entrevistó a una decena de cubanos, de varias generaciones y en varias ciudades, para entender los matices y criterios sobre el reciente ataque orquestado por Trump",
-      "source": "El País - Internacional",
-      "origin": "internacional",
-      "image": "https://imagenes.elpais.com/resizer/v2/MB6QBWSPZFFVTIAHRXTJ4J4UJ4.jpg?auth=eeafa198341c40f5921048edf66551ebece1c096f798259d4f69e00d99b09b1e",
-      "published_at": "2026-12-31T09:30:00+00:00",
-      "region": "América do Norte",
-      "theme": "Geopolítica e Segurança"
-    },
-    {
       "title": "Ônibus cai de penhasco e deixa ao menos 23 mortos na Turquia",
       "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/onibus-cai-de-penhasco-e-deixa-ao-menos-23-mortos-na-turquia.shtml",
       "summary": "Ao menos 23 pessoas morreram e outras 25 ficaram feridas após um ônibus de turismo sair da pista e cair de um penhasco de cerca de 50 metros na província de Erzurum, no leste da Turquia, nesta quinta-feira (31).\nLeia mais (12/31/2026 - 05h59)",
@@ -1245,17 +1322,6 @@
       "theme": "Direito Internacional e Instituições"
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "source": "BBC News - World",
-      "origin": "internacional",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
-      "published_at": "2026-12-31T07:20:23+00:00",
-      "region": "América do Norte",
-      "theme": "Economia Internacional"
-    },
-    {
       "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
       "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
       "summary": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
@@ -1265,17 +1331,6 @@
       "published_at": "2026-12-31T05:01:20+00:00",
       "region": "América do Norte",
       "theme": "Política Internacional"
-    },
-    {
-      "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
-      "url": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
-      "summary": "As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.",
-      "source": "The New York Times",
-      "origin": "internacional",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-scotland-wildfire-01-bckv/15int-uk-scotland-wildfire-01-bckv-mediumSquareAt3X.jpg",
-      "published_at": "2026-12-31T05:01:10+00:00",
-      "region": "Global",
-      "theme": "Meio Ambiente e Clima"
     },
     {
       "title": "Cuba, un pueblo en lucha por sobrevivir",
@@ -1311,39 +1366,6 @@
       "theme": "Geopolítica e Segurança"
     },
     {
-      "title": "Como entender o mundo de 2026? Jornalistas da Folha indicam o que ler, ver e ouvir para digerir este ano",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/como-entender-o-mundo-de-2026-jornalistas-da-folha-indicam-o-que-ler-ver-e-ouvir-para-digerir-este-ano.shtml",
-      "summary": "Um ano complicado no cenário internacional. Difícil apontar qual o último que não foi, é verdade. A Folha convidou colunistas, correspondentes, repórteres e editores para indicar obras que expliquem (ou ao menos tentem explicar) temas importantes deste 2026.\nLeia mais (12/30/2026 - 23h00)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/09/30/17908009356abd7427db10a_1790800935_3x2_rt.jpg",
-      "published_at": "2026-12-31T02:00:00+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Netanyahu se recusa a deixar residência oficial, e novo premiê de Israel se abriga em hotel",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-se-recusa-a-deixar-residencia-oficial-e-novo-premie-de-israel-se-abriga-em-hotel.shtml",
-      "summary": "Gadi Eisenkot pode ter conseguido destituir Binyamin Netanyahu do cargo de primeiro-ministro de Israel, mas, quase três semanas depois de assumir o posto, ainda não conseguiu fazer com que seu antecessor deixe a residência oficial do chefe de governo, segundo informações da imprensa israelense.\nLeia...",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986736686b3595041019d_1798673668_3x2_rt.jpg",
-      "published_at": "2026-12-31T02:00:00+00:00",
-      "region": "América do Sul",
-      "theme": "Política Internacional"
-    },
-    {
-      "title": "Destino de Cuba ainda depende da política eleitoral nos EUA",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/destino-de-cuba-ainda-depende-da-politica-eleitoral-nos-eua.shtml",
-      "summary": "O bombardeio da madrugada de segunda-feira (28) em Havana deixou claro que Cuba continua sendo uma questão de política doméstica para os Estados Unidos. A partir do próximo domingo (3), quando os democratas assumirem maioria folgada na Câmara e no Senado, vamos saber se a indignação demonstrada pelo...",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986713466b358bf236473_1798671346_3x2_rt.jpg",
-      "published_at": "2026-12-31T02:00:00+00:00",
-      "region": "América do Sul",
-      "theme": "Direito Internacional e Instituições"
-    },
-    {
       "title": "O que se sabe da morte de Diógenes, goleiro do Santos, em acidente de lancha que deixou outras 3 vítimas",
       "url": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
       "summary": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
@@ -1353,17 +1375,6 @@
       "published_at": "2026-12-31T01:10:16+00:00",
       "region": "América do Sul",
       "theme": "Direito Internacional e Instituições"
-    },
-    {
-      "title": "Lula diz que Trump mente ao justificar ataque dos EUA a Cuba",
-      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-diz-que-trump-mente-ao-justificar-ataque-dos-eua-a-cuba.shtml",
-      "summary": "O presidente Lula (PT) acusou Donald Trump, presidente dos Estados Unidos, de mentir ao justificar que o ataque à Cuba, na segunda (28), ocorreu para destruir instalações militares na capital, Havana.\nLeia mais (12/30/2026 - 19h45)",
-      "source": "Folha de S.Paulo - Mundo",
-      "origin": "brasil",
-      "image": "https://f.i.uol.com.br/fotografia/2026/12/15/17973622606b219254cb094_1797362260_3x2_rt.jpg",
-      "published_at": "2026-12-30T22:45:00+00:00",
-      "region": "América do Sul",
-      "theme": "Geopolítica e Segurança"
     },
     {
       "title": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
@@ -1474,17 +1485,6 @@
       "published_at": "2026-12-27T18:32:20+00:00",
       "region": "América do Sul",
       "theme": "Meio Ambiente e Clima"
-    },
-    {
-      "title": "Israel pugna por cambiar de rumbo",
-      "url": "https://elpais.com/internacional/2026-12-27/israel-pugna-por-cambiar-de-rumbo.html",
-      "summary": "Nadie promueve tan intensamente la idea de que se trata de un viraje radical como Netanyahu, mientras Eisenkot se mueve con pies de plomo",
-      "source": "El País - Internacional",
-      "origin": "internacional",
-      "image": "https://imagenes.elpais.com/resizer/v2/6TW7NB67UBN6LHT7RN62XZJYNI.jpg?auth=4689383a58c8e08ccef437a4f68f556a2c0bc464896595ddd373ec7b278159df",
-      "published_at": "2026-12-27T07:37:38+00:00",
-      "region": "Oriente Médio",
-      "theme": "Política Internacional"
     },
     {
       "title": "Incêndio em lar de idosos em Santa Catarina: o que se sabe sobre a tragédia que deixou 14 mortos",
